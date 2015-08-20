@@ -2,3 +2,4 @@
 * Use ``-d start,end`` instead of ``-d start end``
 * Use ``-x lat`` instead of ``-x locationLat`` (same for lon and elev)
 * Change definition of bias to (fcst - obs) instead of (obs - fcst)
+* Find a way to pass plot-specific options (that only some plots need)
