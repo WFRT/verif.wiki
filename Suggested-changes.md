@@ -5,3 +5,4 @@
 * Find a way to pass plot-specific options (that only some plots need)
 * Rename ``Common.py`` to ``Util.py``
 * Flip the red-white-blue colorscheme for bias such that blue are the lower values (better for temperature)
+* Add a verbose option -v to show debugging information
