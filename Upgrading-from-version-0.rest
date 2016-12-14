@@ -1,4 +1,4 @@
-There are several changes to version 1. If you have prepared input files tha tworked with v0.4.0,
+There are several changes to version 1. If you have prepared input files that worked with v0.4.0,
 then they should still work with v1.0.
 
 However, several command-line options have changed as well as the definition of some metrics.
