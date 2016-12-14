@@ -5,6 +5,7 @@ However, several command-line options have changed as well as the definition of 
 
 Changes to command-line options
 -------------------------------
+- ``-x date`` has been changed to ``-x time``
 - ``-llrange`` has been changed to ``-latrange`` and ``-lonrange``
 - ``-x locationLat`` has been changed cwtoby ``-x lat``
 - ``-x locationLon`` has been changed to ``-x lon``
