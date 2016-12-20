@@ -16,5 +16,5 @@ Changes to command-line options
 
 Changes to metrics
 ------------------
-- ``-m bias`` now means (obs - fcst), which is a more conventional than (fcst - obs).
+- ``-m bias`` now means (fcst - obs), which is a more conventional than (obs - fcst).
 - ``-m ef`` now shows fraction not percent
