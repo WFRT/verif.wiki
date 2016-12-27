@@ -3,7 +3,7 @@ Metrics and Outputs
 There are two ways to create a new metric that are recognized by verif's -m option. This is done by
 creating new subclasses in Metric.py or Output.py.
 
-1) **Metric**: This class represents any metric that can be computed from a set of forecasts
+1. **Metric**: This class represents any metric that can be computed from a set of forecasts
    and observation pairs, regardless of how this set has been put together. This allows the user to
    choose how to stratify the results, i.e. as a function of leadtime, date, location, etc. Most
    scores can be implemented in this framework.
@@ -22,7 +22,7 @@ creating new subclasses in Metric.py or Output.py.
    New subclass added to Metric.py will automatically be accesible by verif's -m option. Use the
    class name converted to lower case.
 
-2) **Output**: This class represents any plot that can be generated based on the input data. The
+2. **Output**: This class represents any plot that can be generated based on the input data. The
    **Default** output will plot scores for any Metric as a function of leadtime, date, etc. However,
    specialized plots can be made such as the reliability diagram. This plot does not fit into the
    standard framework for a Metric and has therefore been implemented in this more general class.
@@ -49,37 +49,40 @@ the data in the raw input files.
 
 Releasing a new version
 -----------------------
-1) Commit your changes.
-2) Determine the new tag. Use "git tag" to find the latest tag and increment according to
+1. Commit your changes.
+
+2. Determine the new tag. Use "git tag" to find the latest tag and increment according to
    http://semver.org/. The tag should be in the form v0.1.1.
-3) Edit verif/Version.py to indicate the new version (without the v-prefix). This value is used
+
+3. Edit verif/Version.py to indicate the new version (without the v-prefix). This value is used
    by verif --version.
-4) Update the debian changelog by putting in the version number and filling in a description
+
+4. Update the debian changelog by putting in the version number and filling in a description
    of the new release.
 
   .. code-block:: bash
 
      dch -i
 
-5) Run the test suite and make sure there are no failures.
+5. Run the test suite and make sure there are no failures.
 
   .. code-block:: bash
 
     nosetests
 
-6) Commit the release information
+6. Commit the release information
 
   .. code-block:: bash
 
     git commit debian/changelog verif/Version.py
 
-7) Tag the version in git (using the previously determined tag)
+7. Tag the version in git (using the previously determined tag)
 
   .. code-block:: bash
 
      git tag <tag including the v-prefix>
 
-8) Push the release to the repository
+8. Push the release to the repository
 
   .. code-block:: bash
 
