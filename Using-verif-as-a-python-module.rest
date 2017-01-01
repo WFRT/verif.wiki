@@ -1,9 +1,9 @@
 verif can also be used as a module within python.
 
-Reusing metrics
+Using metrics
 ---------------
 
-Example computing ETS for a set of observations and forecasts exceeding 2.0:
+Here is an example computing a simple deterministic score, such as mean absolute error:
 
 .. code-block:: python
 
@@ -17,15 +17,22 @@ Example computing ETS for a set of observations and forecasts exceeding 2.0:
    obs = np.random.randn(100,20,5)
    fcst = obs + np.random.randn(100,20,5)*0.2 + 0.3
 
+   metric = verif.metric.Mae()
+   score = metric.compute_from_obs_fcst(obs, fcst)
+   print score
+
+This will work for any metric that is a subclass of verif.metric.ObsFcstBased. The next example computes the score for a metric based on a 2x2 contingency table, and will work for any metric that is a subclass of verif.metric.Contingency. This example computes the Equitable Threat Score for a set of observations and forecasts exceeding 2.0:
+
+.. code-block:: python
+
    metric = verif.metric.Ets()
    # Set up the interval [2.0, infinity]
    interval = verif.interval.Interval(2.0, np.inf, True, True)
 
-   ets = metric.compute_from_obs_fcst(obs, fcst, interval)
+   score = metric.compute_from_obs_fcst(obs, fcst, interval)
+   print score
 
-This will work for any metric class that is a subclass of Contingency
-
-Reusing plots
+Using plots
 -------------
 
 .. code-block:: python
