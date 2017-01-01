@@ -54,8 +54,8 @@ Releasing a new version
 2. Determine the new tag. Use "git tag" to find the latest tag and increment according to
    http://semver.org/. The tag should be in the form v0.1.1.
 
-3. Edit verif/Version.py to indicate the new version (without the v-prefix). This value is used
-   by verif --version.
+3. Edit verif/version.py to indicate the new version (without the v-prefix). This value is used
+   by ``verif --version``.
 
 4. Update the debian changelog by putting in the version number and filling in a description
    of the new release.
