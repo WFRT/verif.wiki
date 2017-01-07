@@ -6,4 +6,4 @@ To add tab completion abilities to the verif command, follow this proceedure:
 
 3) Move ``verif.sh`` into wherever bash completion scripts are kept (e.g. ``/etc/bash_completion.d`` or call the script in your ``~/.bashrc`` file
 
-Now hitting TAB twice after typing ``verif`` on the command-line will show the available command-line options.
+Now hitting TAB twice after typing ``verif`` on the command-line will show the available command-line options. This will also tab complete metrics after typing ``-m``.
