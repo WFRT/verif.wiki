@@ -1,0 +1,39 @@
+**Average forecast and observation**
+
+The first graph shows the average observed and forecasted values. By default, this is shown as a function of lead-time where data is averaged across all locations and forecast dates.
+
+.. code-block:: bash
+
+   verif examples/raw.nc examples/cal.nc -m obsfcst
+
+However, Verif can aggregate values across other dimensions as well, such as:
+
+.. code-block:: bash
+
+   verif examples/raw.nc examples/cal.nc -m obsfcst -x date
+   verif examples/raw.nc examples/cal.nc -m obsfcst -x week
+   verif examples/raw.nc examples/cal.nc -m obsfcst -x month
+   verif examples/raw.nc examples/cal.nc -m obsfcst -x location
+   verif examples/raw.nc examples/cal.nc -m obsfcst -x lat
+
+**Other aggregating functions**
+
+By default, the average is taken when aggregating data across dimensions. However, many other functions are available:
+
+.. code-block:: bash
+
+   verif examples/raw.nc examples/cal.nc -m obsfcst -agg median
+   verif examples/raw.nc examples/cal.nc -m obsfcst -agg max -x location
+   verif examples/raw.nc examples/cal.nc -m obsfcst -agg std -x month
+
+**Subsetting data**
+
+The dataset contains many locations, lead-times, and forecast dates. Statistics can be computed on a subset, by using the -l, -o, and -d options:
+
+.. code-block:: bash
+
+   verif examples/raw.nc examples/cal.nc -m obsfcst -l 18700
+   verif examples/raw.nc examples/cal.nc -m obsfcst -o 12,18,36
+   verif examples/raw.nc examples/cal.nc -m obsfcst -d 20160101:20161031
+
+The first line selects only data for the location with an id of 18700. The second selects lead-times 12, 18 and 36 (in this case these two lead-times represent precipitation during the daytime only). The third selects forecast dates in October 2016. Lists of numbers can be created by separating numbers with commas and ranges of numbers using colons. 
