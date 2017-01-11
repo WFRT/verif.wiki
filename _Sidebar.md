@@ -1,6 +1,6 @@
 **Tutorial**
 * [[Introduction|https://github.com/WFRT/verif/wiki]]
-* [[Precipitation example]]
+* [[Example dataset]]
 
 **Using my own data**
 
