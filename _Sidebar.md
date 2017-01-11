@@ -5,15 +5,17 @@
 * [[Probabilistic scores]]
 * [[Plotting options]]
 * [[Advanced options]]
-
-**Using my own data**
-
 * [[Arranging my own data]]
 
 **Advanced**
 * [[Tab completion]]
 * [[Using Verif with R]]
 * [[Using Verif as a module]]
+
+**Description of all metrics**
+* [[Deterministic]]
+* [[Threshold-based]]
+* [[Probabilistic]]
 
 **Developing**
 
