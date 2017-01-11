@@ -1,6 +1,9 @@
-**Using Verif**
+**Tutorial**
 * [[Introduction|https://github.com/WFRT/verif/wiki]]
 * [[Precipitation example]]
+
+**Using my own data**
+
 * [[Arranging my own data]]
 
 **Advanced**
