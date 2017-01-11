@@ -3,6 +3,7 @@
 * [[Example dataset]]
 * [[Deterministic scores]]
 * [[Probabilistic scores]]
+* [[Plotting options]]
 * [[Advanced options]]
 
 **Using my own data**
