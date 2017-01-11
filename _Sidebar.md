@@ -1,5 +1,5 @@
 **Using Verif**
-* [[General information]]
+* [[Introduction|https://github.com/WFRT/verif/wiki]]
 * [[Precipitation example]]
 * [[Arranging my own data]]
 
