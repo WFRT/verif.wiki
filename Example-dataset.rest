@@ -2,4 +2,4 @@ The example files included in Verif are include data from the operational weathe
 
 Download the two example files found here: [[https://github.com/WFRT/verif/tree/master/examples/]].
 
-The dataset include 6 hour precipitation for the time period October-December 2016 and for lead-times 6 to 36 hours.
+The dataset includes 6 hour precipitation for the Oct-Dec 2016 and for lead-times 6 to 36 hours.
