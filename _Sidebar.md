@@ -1,6 +1,5 @@
 * [[Home|https://github.com/WFRT/verif/wiki]]
-* [[Step-by-step tutorial]]
-  - [[Introduction]]
+* [[Tutorial]]
   - [[Basic usage]]
   - [[Deterministic scores]]
   - [[Threshold scores]]
@@ -17,11 +16,9 @@
   - [[Using Verif as a module]]
 
 * Developing
-
   - [[Developer notes]]
 
 * Change log
-
   - [[Version 1.0.0]]
   - [[Version 0.4.0]]
   - [[Version 0.3.0]]
