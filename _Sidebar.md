@@ -1,4 +1,4 @@
-**Tutorial**
+**Step-by-step tutorial**
 * [[Introduction|https://github.com/WFRT/verif/wiki]]
 * [[Example dataset]]
 * [[Basics]]
