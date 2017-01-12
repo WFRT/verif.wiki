@@ -10,11 +10,11 @@ The easiest option is to put your data into a text file that looks like this:
    20150101 0        180       50.3    -120.3   150      0.2      -1.2   0.992 -2.1
 
 Any lines starting with '#' can be metadata (currently variable: and units: are recognized). After
-that is a header line that must describe the data columns below. The following attributes are
+that is a header line that must describe the data columns below. The following column names are
 recognized:
 
-* date (in YYYYMMDD)
-* unixtime (in seconds since 1970-01-01 00:00:00 +00:00)
+* date (forecast initialization date in YYYYMMDD)
+* unixtime (forecast initialization time in seconds since 1970-01-01 00:00:00 +00:00)
 * leadtime (forecast lead time in hours)
 * location (station identifier)
 * lat (in degrees)
@@ -35,3 +35,7 @@ ensemble mean (or any other method to reduce the ensemble to a deterministic for
 
 For compatibility reason, 'offset' can be used instead of 'leadtime', 'id instead of 'location', and
 'elev' instead of 'altitude'.
+
+NetCDF-based input
+------------------
+
