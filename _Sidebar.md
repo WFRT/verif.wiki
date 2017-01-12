@@ -9,7 +9,7 @@
 * [[Arranging my own data]]
 * [[List of metrics]]
 
-**Advanced**
+**Other**
 * [[Tab completion]]
 * [[Using Verif with R]]
 * [[Using Verif as a module]]
