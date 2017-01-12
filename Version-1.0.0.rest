@@ -9,21 +9,22 @@ New metrics
 - -m leps
 - -m nsec
 
-New options
+New Features
 -----------
 
-- -ls
-- -maptype
-- -xticklabels
-- -xticks
-- -yticklabels
-- -yticks
-- -type csv
-- -aspect
-- -x week
-- -lx
-- -q
 - Added a new Netcdf-based input format
+- Allow forecasts to be initialized at times other than 00 UTC
+- -ls to specify line styles
+- -maptype to specify background map
+- -xticklabels to set x-axis tick labels
+- -xticks to set x-axis tick positions
+- -yticklabels to set y-axis tick labels
+- -yticks to set y-axis tick positions
+- -type csv to output comma-separated values
+- -aspect to set the aspect ratio of the axes
+- -x week to aggregate data by week
+- -lx to remove location ids
+- -q to specify quantiles (in -m invreliability for example)
 
 Changed metrics
 ---------------
