@@ -14,11 +14,6 @@
 * [[Using Verif with R]]
 * [[Using Verif as a module]]
 
-**Description of all metrics**
-* [[Deterministic]]
-* [[Threshold-based]]
-* [[Probabilistic]]
-
 **Developing**
 
 * [[Developer notes]]
