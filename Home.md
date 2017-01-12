@@ -1,1 +1,1 @@
-This wiki provides a step-by-step tutorial on how to use Verif. Click [[Introduction]] to get started.
+This wiki provides a step-by-step tutorial on how to use Verif as well as a few other pages.
