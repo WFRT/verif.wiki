@@ -1,0 +1,46 @@
+
+New metrics
+-----------
+
+- -m alphaindex
+- -m performance
+- -m discrimination
+- -m dscore
+- -m leps
+- -m nsec
+
+New options
+-----------
+
+- -ls
+- -maptype
+- -xticklabels
+- -xticks
+- -yticklabels
+- -yticks
+- -type csv
+- -aspect
+- -x week
+- -lx
+- -q
+- Added a new Netcdf-based input format
+
+Changed metrics
+---------------
+
+- -m bias now means (fcst - obs)
+- -m ef no shows fraction, not percent
+
+Changed options
+---------------
+
+- Changed -x date to -x time
+- Changed -llrange to -latrange and -lonrange
+- Changed -x locationLat to -x lat
+- Changed -x locationLon to -x lon
+- Changed -x locationElev to -x elev
+- Changed -x locationId to -x id
+- Changed -x none to -x no
+- Changed -ct to -agg
+- Changed -d start end to -d start:end
+- Changed -sat to -maptype sat
