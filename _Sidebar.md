@@ -7,6 +7,7 @@
 * [[Plotting options]]
 * [[Advanced options]]
 * [[Arranging my own data]]
+* [[List of metrics]]
 
 **Advanced**
 * [[Tab completion]]
@@ -25,5 +26,3 @@
 **Other**
 
 * [[Changes from v0.4.0]]
-
-* [[All metrics]]
