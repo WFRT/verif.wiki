@@ -1,3 +1,4 @@
+* [[Home|https://github.com/WFRT/verif/wiki]]
 * [[Step-by-step tutorial]]
   - [[Introduction]]
   - [[Basic usage]]
