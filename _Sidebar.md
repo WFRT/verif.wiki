@@ -1,6 +1,7 @@
 **Tutorial**
 * [[Introduction|https://github.com/WFRT/verif/wiki]]
 * [[Example dataset]]
+* [[Basics]]
 * [[Deterministic scores]]
 * [[Probabilistic scores]]
 * [[Plotting options]]
