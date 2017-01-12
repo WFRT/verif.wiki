@@ -43,3 +43,19 @@ Other subsetting options include -latrange, -lonrange -elevrange. For example th
 .. code-block:: bash
 
    verif raw.nc cal.nc -m obsfcst -latrange 50,60 -lonrange 4,6 -elevrange 0,50
+
+Other output formats
+--------------------
+
+By default, Verif plots graphs, however you can use the -type options to plot data on a map or export to text. To plot the average observed values on a map use:
+
+.. code-block:: bash
+
+   verif raw.nc cal.nc -m obs -type map
+
+Maps automatically imply -x location (as values are aggregated for each location), though this does not need to be specified. Note that not every metric specified by -m (such as -m obsfcst) supports the map option. To create formatted text output (type -text) or comma-separated output (type -csv), use:
+
+.. code-block:: bash
+
+   verif raw.nc cal.nc -m obsfcst -type text
+   verif raw.nc cal.nc -m obsfcst -type csv
