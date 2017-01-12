@@ -5,6 +5,7 @@
 * [[Threshold scores]]
 * [[Probabilistic scores]]
 * [[Plotting options]]
+* [[More about maps]]
 * [[Advanced options]]
 * [[Arranging my own data]]
 * [[List of metrics]]
