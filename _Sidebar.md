@@ -2,6 +2,7 @@
 * [[Introduction]]
 * [[Basic usage]]
 * [[Deterministic scores]]
+* [[Threshold scores]]
 * [[Probabilistic scores]]
 * [[Plotting options]]
 * [[Advanced options]]
