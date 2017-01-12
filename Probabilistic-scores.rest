@@ -1,0 +1,24 @@
+Probabilistic scores use the CDF and quantile information stored in the input files.
+
+Brier score
+-----------
+
+.. code-block:: bash
+
+   verif raw.nc cal.nc -m bs -x threshold
+
+
+Reliability diagram
+-------------------
+
+The reliability diagram requires a single threshold, which must be specified using -r. Note that only thresholds which are available in the input file can be used. These can be determined by running:
+
+.. code-block:: bash
+
+   verif raw.nc cal.nc --list-thresholds
+
+To see a reliability diagram for the 0.5 mm threshold, use:
+
+.. code-block:: bash
+
+   verif raw.nc cal.nc -m reliability -r 0.5
