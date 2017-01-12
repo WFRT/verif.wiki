@@ -1,0 +1,33 @@
+
+Standard scores
+---------------
+
+Some basic metrics are:
+
+.. code-block:: bash
+
+   verif raw.nc cal.nc -m bias
+   verif raw.nc cal.nc -m mbias
+   verif raw.nc cal.nc -m mae
+   verif raw.nc cal.nc -m rmse
+
+Threshold-based scores
+----------------------
+
+.. code-block:: bash
+
+   verif raw.nc cal.nc -m hit
+
+For contingency metrics, the default axis is forecast threshold. The thresholds are automatically selected, but can be specified by using the -r flag:
+
+.. code-block:: bash
+
+   verif raw.nc cal.nc -m hit -r 0:0.5:20
+
+If a different axis is specified, then verif shows the average hit rate across all thresholds, for example:
+
+.. code-block:: bash
+
+   verif raw.nc cal.nc -m hit -r 0:0.5:20 -x leadtime
+
+Note that if any of the thresholds yield undefined values (for example if if the denominator in the hitrate calculation is 0), then the average will also be undefined.
