@@ -1,26 +1,26 @@
-**Step-by-step tutorial**
-* [[Introduction]]
-* [[Basic usage]]
-* [[Deterministic scores]]
-* [[Threshold scores]]
-* [[Probabilistic scores]]
-* [[Plotting options]]
-* [[More about maps]]
-* [[Advanced options]]
-* [[Arranging my own data]]
-* [[List of metrics]]
+* [[Step-by-step tutorial]]
+  - [[Introduction]]
+  - [[Basic usage]]
+  - [[Deterministic scores]]
+  - [[Threshold scores]]
+  - [[Probabilistic scores]]
+  - [[Plotting options]]
+  - [[More about maps]]
+  - [[Advanced options]]
+  - [[Arranging my own data]]
+  - [[List of metrics]]
 
-**Other**
-* [[Tab completion]]
-* [[Using Verif with R]]
-* [[Using Verif as a module]]
+* Other
+  - [[Tab completion]]
+  - [[Using Verif with R]]
+  - [[Using Verif as a module]]
 
-**Developing**
+* Developing
 
-* [[Developer notes]]
+  - [[Developer notes]]
 
-**Change log**
+* Change log
 
-* [[Version 1.0.0]]
-* [[Version 0.4.0]]
-* [[Version 0.3.0]]
+  - [[Version 1.0.0]]
+  - [[Version 0.4.0]]
+  - [[Version 0.3.0]]
