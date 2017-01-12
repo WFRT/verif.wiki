@@ -1,6 +1,6 @@
 **Step-by-step tutorial**
 * [[Introduction]]
-* [[Basics]]
+* [[Basic usage]]
 * [[Deterministic scores]]
 * [[Probabilistic scores]]
 * [[Plotting options]]
