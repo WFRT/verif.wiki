@@ -1,3 +1,8 @@
+For example for a threshold of 20 mm, the observations and forecasts can be categorized into hit, false alarm, miss, and correct rejection:
+[[images/scatter.jpg]]
+
+In general, better forecasts have fewer false alarms and misses.
+
 .. code-block:: bash
 
    verif raw.nc cal.nc -m hit
