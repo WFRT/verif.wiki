@@ -24,3 +24,10 @@ Correlation
    verif raw.nc cal.nc -m rankcorr
    verif raw.nc cal.nc -m kendallcorr
 
+Taylor diagram
+--------------
+
+The Taylor diagram combines information about correlation, standard error, and RMSE into one diagram:
+
+.. code-block:: bash
+   verif raw.nc cal.nc -m taylor
