@@ -22,3 +22,5 @@ To see a reliability diagram for the 0.5 mm threshold, use:
 .. code-block:: bash
 
    verif raw.nc cal.nc -m reliability -r 0.5
+
+As mentioned earlier, -b below can be used to show the reliability diagram for observations below the threshold instead.
