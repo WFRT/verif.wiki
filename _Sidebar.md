@@ -1,5 +1,6 @@
 * [[Home|https://github.com/WFRT/verif/wiki]]
-* [[Tutorial]]
+* Tutorial
+  - [[Introduction]]
   - [[Basic usage]]
   - [[Deterministic scores]]
   - [[Threshold scores]]
