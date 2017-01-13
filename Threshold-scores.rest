@@ -1,19 +1,19 @@
 For example for a threshold of 20 mm, the observations and forecasts can be categorized into hit, false alarm, miss, and correct rejection:
 [[images/scatter.jpg]]
 
-In general, better forecasts have fewer false alarms and misses. Numerous metrics exist that use the values of a, b, c, and d. A commonly used one is hit rate, which is the fraction of observed events that were indeed forecasted (a / (a+c)):
+In general, better forecasts have fewer false alarms and misses. Numerous metrics exist that use the values of a, b, c, and d. A commonly used one is hit-rate, which is the fraction of observed events that were indeed forecasted (a / (a+c)):
 
 .. code-block:: bash
 
    verif raw.nc cal.nc -m hit
 
-For contingency metrics, the default axis is forecast threshold. The thresholds are automatically selected, but can be specified by using the -r flag:
+For contingency metrics, the default axis is forecast threshold. Verif computes computes a, b, c, and d and then the hit-rate for each threshold. The thresholds are automatically selected, but can be specified by using the -r flag:
 
 .. code-block:: bash
 
    verif raw.nc cal.nc -m hit -r 0:0.5:20
 
-If a different axis is specified, then verif shows the average hit rate across all thresholds, for example:
+If a different axis is specified, then verif shows the average hit-rate across all thresholds, for example:
 
 .. code-block:: bash
 
