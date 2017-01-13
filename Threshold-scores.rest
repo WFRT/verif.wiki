@@ -15,3 +15,13 @@ If a different axis is specified, then verif shows the average hit rate across a
    verif raw.nc cal.nc -m hit -r 0:0.5:20 -x leadtime
 
 Note that if any of the thresholds yield undefined values (for example if if the denominator in the hitrate calculation is 0), then the average will also be undefined.
+
+Interval types
+--------------
+For these scores the default is to define an event as exceeding a threshold. The -b option can be used to define how events are defined. Using -b below means that event occurs if the observation is below the threshold. Other options are -b below= (X <= threshold) and -b above=. The default is -b above.
+
+For metrics that have multiple thresholds, -b within forces Verif to consider the region between each consecutive pair as an event. Notice that the points on the graphs are now plotted in the middle of each bin, instead of at each threshold. -b =within means (lower <= X < upper) and -b within= and -b =within= are also defined.
+
+.. code-block:: bash
+
+   verif raw.nc cal.nc -m hit -r 0:0.5:20 -b within
