@@ -13,6 +13,14 @@ Error
 -----
 
 .. code-block:: bash
-
    verif raw.nc cal.nc -m mae
    verif raw.nc cal.nc -m rmse
+
+Correlation
+-----------
+
+.. code-block:: bash
+   verif raw.nc cal.nc -m corr
+   verif raw.nc cal.nc -m rankcorr
+   verif raw.nc cal.nc -m kendallcorr
+
