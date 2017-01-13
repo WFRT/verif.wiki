@@ -7,7 +7,7 @@ The main option controlling what type of plot is produced is -m. The first metri
 This opens a graphical display with:
 
 .. image:: images/obsfcst.png
-   :width: 250px
+   :width: 200px
 
 Specifying x-axis dimension
 ---------------------------
