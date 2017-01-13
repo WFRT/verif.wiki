@@ -18,7 +18,7 @@ Axis limits
 
 Axes are automatically scaled to contained the data, however they can be overridden by -xlim and ylim
 
-. code-block:: bash
+.. code-block:: bash
 
    verif raw.nc cal.nc -m obsfcst -xlim 20,30 -ylim 0,2
 
