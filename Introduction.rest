@@ -1,6 +1,6 @@
 This tutorial aims to cover most of the command-line flags in Verif.
 
-Example files
+Download example files
 -------------
 To do the tutorial you need to download two example files: A [[raw|https://github.com/WFRT/verif/raw/example/examples/raw.nc]] and [[calibrated|https://github.com/WFRT/verif/raw/example/examples/cal.nc]] file.
 
