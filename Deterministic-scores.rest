@@ -1,12 +1,18 @@
 
-Standard scores
----------------
+Bias
+----
 
-Some basic metrics are:
+Bias is a standard way to check correspondence between observations and forecasts. For precipitation multiplicative bias (-m mbias) is likely more relevant.
 
 .. code-block:: bash
 
    verif raw.nc cal.nc -m bias
    verif raw.nc cal.nc -m mbias
+
+Error
+-----
+
+.. code-block:: bash
+
    verif raw.nc cal.nc -m mae
    verif raw.nc cal.nc -m rmse
