@@ -1,4 +1,4 @@
-The option controlling what type of plot is produced is -m. The first metric is -m obsfcst, which graphs observations and forecasts together. By default, this is shown as a function of lead-time where data is averaged across all locations and forecast dates.
+The main option controlling what type of plot is produced is -m. The first metric is -m obsfcst, which graphs observations and forecasts together. By default, this is shown as a function of lead-time where data is averaged across all locations and forecast dates.
 
 .. code-block:: bash
 
@@ -13,6 +13,9 @@ However, Verif can aggregate values across other dimensions as well, such as:
    verif raw.nc cal.nc -m obsfcst -x month
    verif raw.nc cal.nc -m obsfcst -x location
    verif raw.nc cal.nc -m obsfcst -x lat
+   verif raw.nc cal.nc -m obsfcst -x no
+
+The option -x no specifies no aggregation dimension, meaning that all values are aggregated into one number. The plot turns into a bar graph, with one bar for each input.
 
 Other aggregating functions
 ---------------------------
