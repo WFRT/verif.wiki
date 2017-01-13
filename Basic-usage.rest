@@ -4,6 +4,9 @@ The main option controlling what type of plot is produced is -m. The first metri
 
    verif raw.nc cal.nc -m obsfcst
 
+This opens a graphical display with:
+[[images/obsfcst.png]]
+
 Specifying x-axis dimension
 ---------------------------
 
