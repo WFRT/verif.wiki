@@ -1,7 +1,7 @@
 For example for a threshold of 20 mm, the observations and forecasts can be categorized into hit, false alarm, miss, and correct rejection:
 [[images/scatter.jpg]]
 
-In general, better forecasts have fewer false alarms and misses.
+In general, better forecasts have fewer false alarms and misses. Numerous metrics exist that use the values of a, b, c, and d. A commonly used one is hit rate, which is the fraction of observed events that were indeed forecasted (a / (a+c)):
 
 .. code-block:: bash
 
