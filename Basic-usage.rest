@@ -4,6 +4,9 @@ The main option controlling what type of plot is produced is -m. The first metri
 
    verif raw.nc cal.nc -m obsfcst
 
+Specifying x-axis dimension
+---------------------------
+
 However, Verif can aggregate values across other dimensions as well, such as:
 
 .. code-block:: bash
