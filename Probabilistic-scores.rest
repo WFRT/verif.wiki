@@ -24,3 +24,14 @@ To see a reliability diagram for the 0.5 mm threshold, use:
    verif raw.nc cal.nc -m reliability -r 0.5
 
 As mentioned earlier, -b below can be used to show the reliability diagram for observations below the threshold instead.
+
+PIT-histogram
+-------------
+
+The PIT histogram shows if the observation tends to fall evenly across different quantiles in the forecast distributions. It is analogous to the rank histogram for ensembles. Use the following to plot the PIT-histogram:
+
+.. code-block:: bash
+
+   verif raw.nc cal.nc -m pithist
+
+The -r option sets the edges for the bins.
