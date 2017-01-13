@@ -1,4 +1,4 @@
-This tutorial aims to cover most of the command-line flags in Verif. You will run Verif on two example files that have been made for this tutorial. Download the two example files found here [[https://github.com/WFRT/verif/tree/master/examples/]] so that you can use them in the tutorial.
+This tutorial aims to cover most of the command-line flags in Verif. You will run Verif on two example files that have been made for this tutorial. Download the two example files found here [[https://github.com/WFRT/verif/tree/example/examples/]] so that you can use them in the tutorial.
 
 The example files include data from the operational weather forecasts produced jointly by the Norwegian Meteorological Institute (MET) and Swedish Meteorolical and Hydrological Institute (SMHI). Forecasts are from the 10-member MetCoOp ensemble, which is based on the AROME weather model at 2.5 km resolution. Observations come from a subset of MET's weather stations across Norway. The dataset includes 6 hour precipitation for the Oct-Dec 2016 and for lead-times 6 to 36 hours.
 
