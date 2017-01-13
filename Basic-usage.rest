@@ -20,8 +20,8 @@ However, Verif can aggregate values across other dimensions as well, such as:
 
 The option -x no specifies no aggregation dimension, meaning that all values are aggregated into one number. The plot turns into a bar graph, with one bar for each input.
 
-Other aggregating functions
----------------------------
+Specifying aggregating function
+-------------------------------
 
 By default, the average is taken when aggregating data across dimensions. However, many other functions are available:
 
