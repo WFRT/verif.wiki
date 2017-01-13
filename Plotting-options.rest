@@ -13,6 +13,17 @@ The legend strings provided will be applied to the files in the order they are l
 
 Other legend-specific options are -legloc and -legfs, which sets where on the graph to place the legend and what font-size to use respectively.
 
+Axis limits
+-----------
+
+Axes are automatically scaled to contained the data, however they can be overridden by -xlim and ylim
+
+. code-block:: bash
+
+   verif raw.nc cal.nc -m obsfcst -xlim 20,30 -ylim 0,2
+
+The axes can be transformed to a logarithmic scale using -xlog and -ylog.
+
 Line colors and styles
 ----------------------
 
