@@ -36,6 +36,8 @@ By default, the average is taken when aggregating data across dimensions. Howeve
    verif raw.nc cal.nc -m obsfcst -agg max -x location
    verif raw.nc cal.nc -m obsfcst -agg std -x month
 
+Note that not every metric supports this option.
+
 Subsetting data
 ---------------
 
