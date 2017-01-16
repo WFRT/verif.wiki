@@ -31,3 +31,5 @@ The Taylor diagram combines information about correlation, standard error, and R
 
 .. code-block:: bash
    verif raw.nc cal.nc -m taylor
+
+When multiple points are plotted (for example one for each leadtime), then the variances are normalized to 1, so that only one observation point needs to be drawn.
