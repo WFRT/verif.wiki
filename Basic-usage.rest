@@ -70,7 +70,11 @@ By default, Verif plots graphs, however you can use the -type options to plot da
 
    verif raw.nc cal.nc -m obs -type map
 
-Maps automatically imply -x location (as values are aggregated for each location), though this does not need to be specified. Note that not every metric specified by -m (such as -m obsfcst) supports the map option. To create formatted text output (type -text) or comma-separated output (type -csv), use:
+Maps automatically imply -x location (as values are aggregated for each location), though this does not need to be specified. Note that not every metric specified by -m (such as -m obsfcst) supports the map option. More info about the map option can be found here_.
+
+.. _here: https://github.com/WFRT/verif/wiki/More-about-maps
+
+To create formatted text output (type -text) or comma-separated output (type -csv), use:
 
 .. code-block:: bash
 
