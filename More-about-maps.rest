@@ -16,7 +16,7 @@ Background map
 
 To add a background map, use -maptype. Use -maptype simple to add coastline, lakes, and country boundaries. Use -maptype sat and topo to show satellite image or topographic image (full list of options_, e.g. -maptype World_Street_Map).
 
-.. _options: http://server.arcgisonline.com/arcgis/rest/services .
+.. _options: http://server.arcgisonline.com/arcgis/rest/services
 
 Aspect ratio
 ------------
