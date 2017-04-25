@@ -2,7 +2,7 @@ The main option controlling what type of plot is produced is -m. The first metri
 
 The plot can be adjusted interactively (list of shortcuts_)
 
-.. _shortcuts: https://matplotlib.org/users/navigation_toolbar.html#navigation-keyboard-shortcuts for a list of shortcuts
+.. _shortcuts: https://matplotlib.org/users/navigation_toolbar.html#navigation-keyboard-shortcuts
 
 .. code-block:: bash
 
