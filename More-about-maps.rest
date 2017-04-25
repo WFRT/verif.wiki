@@ -3,7 +3,9 @@ The -type map option introduced earlier has several useful options.
 Colors
 ------
 
-Firstly, the colors can be set using -cmap. Some useful ones include RdBu, with is a red-white-blue colorscheme. For a full list of all schemes, check out http://matplotlib.org/1.3.0/examples/color/colormaps_reference.html. In general, to reverse a colorscheme, add on _r, such as RdBu_r. To adjust the colorscale to be between 0 and 3, use -clim 0,3.
+Firstly, the colors can be set using -cmap. Some useful ones include RdBu, with is a red-white-blue colorscheme (full list of schemes_). In general, to reverse a colorscheme, add on _r, such as RdBu_r. To adjust the colorscale to be between 0 and 3, use -clim 0,3.
+
+.. _schemes:  http://matplotlib.org/1.3.0/examples/color/colormaps_reference.html
 
 .. code-block:: bash
 
@@ -12,7 +14,9 @@ Firstly, the colors can be set using -cmap. Some useful ones include RdBu, with 
 Background map
 --------------
 
-To add a background map, use -maptype. Use -maptype simple to add coastline, lakes, and country boundaries. Use -maptype sat and topo to show satellite image or topographic image. Check http://server.arcgisonline.com/arcgis/rest/services for more options (e.g. -maptype World_Street_Map).
+To add a background map, use -maptype. Use -maptype simple to add coastline, lakes, and country boundaries. Use -maptype sat and topo to show satellite image or topographic image (full list of options_, e.g. -maptype World_Street_Map).
+
+.. _options: http://server.arcgisonline.com/arcgis/rest/services .
 
 Aspect ratio
 ------------
