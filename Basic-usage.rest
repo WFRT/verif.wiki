@@ -91,8 +91,8 @@ To create formatted text output (type -text) or comma-separated output (type -cs
    verif raw.nc cal.nc -m obsfcst -type text
    verif raw.nc cal.nc -m obsfcst -type csv
 
-Saving the image
-----------------
+Saving a plot as in image
+-------------------------
 By default, the plot is shown in a graphical window that pops up. Verif can also save the image directly to file using the -f flag:
 
 .. code-block:: bash
