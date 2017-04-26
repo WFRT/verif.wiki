@@ -5,6 +5,7 @@
   - [[Deterministic scores]]
   - [[Threshold scores]]
   - [[Probabilistic scores]]
+  - [[Special diagrams]]
   - [[Plotting options]]
   - [[More about maps]]
   - [[Advanced options]]
