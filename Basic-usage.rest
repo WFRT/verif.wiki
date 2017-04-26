@@ -69,7 +69,7 @@ Other subsetting options include -latrange, -lonrange -elevrange. For example th
 
 .. code-block:: bash
 
-   verif raw.nc cal.nc -m obsfcst -latrange 50,60 -lonrange 4,6 -elevrange 0,50
+   verif raw.nc cal.nc -m obsfcst -latrange 50,70 -lonrange 4,6 -elevrange 0,50
 
 Other output formats (map, text, and csv)
 -----------------------------------------
