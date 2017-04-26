@@ -19,7 +19,6 @@ This opens a graphical display like this:
 .. image:: images/obsfcst.png
    :width: 200px
 
-
 The plot can be adjusted interactively (check out this list of shortcuts_).
 
 .. _shortcuts: https://matplotlib.org/users/navigation_toolbar.html#navigation-keyboard-shortcuts
@@ -27,7 +26,7 @@ The plot can be adjusted interactively (check out this list of shortcuts_).
 Specifying x-axis dimension
 ---------------------------
 
-However, Verif can aggregate values across other dimensions as well, such as:
+Verif can also aggregate values across other dimensions as well, such as:
 
 .. code-block:: bash
 
@@ -38,7 +37,7 @@ However, Verif can aggregate values across other dimensions as well, such as:
    verif raw.nc cal.nc -m obsfcst -x lat
    verif raw.nc cal.nc -m obsfcst -x no
 
-The option -x no specifies no aggregation dimension, meaning that all values are aggregated into one number. The plot turns into a bar graph, with one bar for each input.
+For example, if -x date is selected, then the average observation is computed across all lead-times and locations separately for each forecast initialization date. The option -x no specifies no aggregation dimension, meaning that all values are aggregated into one number. The plot turns into a bar graph, with one bar for each input.
 
 Specifying aggregating function
 -------------------------------
