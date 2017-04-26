@@ -101,4 +101,4 @@ By default, the plot is shown in a graphical window that pops up. Verif can also
 
 The file extension determines what type of image is saved. Verif will recognize standard file types such as pdf, gif, jpeg, png, eps, ps, svg, and tiff. The size of the figure is set by -fs width,heigh (in inches). The default resolution is 100 dots per inch, but this can be overridden by the -dpi flag.
 
-When -type text or -type csv is chosen, then -f will write the text to file. Any file extension can be used as this is not used.
+When -type text or -type csv is chosen, then -f will write the text to file. Any file extension can be used as the extension is not used to determine how to write the file.
