@@ -22,6 +22,7 @@ recognized:
 * location (station identifier)
 * lat (in degrees)
 * lon (in degrees)
+* altitude (in meters)
 * obs (observations)
 * fcst (deterministic forecast)
 * p<number> (cumulative probability for a specific threshold, e.g. p10 is the CDF at 10 degrees)
