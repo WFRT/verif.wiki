@@ -71,8 +71,8 @@ Other subsetting options include -latrange, -lonrange -elevrange. For example th
 
    verif raw.nc cal.nc -m obsfcst -latrange 50,60 -lonrange 4,6 -elevrange 0,50
 
-Other output formats (maps and text)
-------------------------------------
+Other output formats (map, text, and csv)
+-----------------------------------------
 
 By default, Verif plots graphs, however you can use the -type options to plot data on a map or export to text. To plot the average observed values on a map use:
 
