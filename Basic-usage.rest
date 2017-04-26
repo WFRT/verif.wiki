@@ -14,7 +14,7 @@ The first diagram we will look at is -m obsfcst, which graphs observations and f
 
    verif raw.nc cal.nc -m obsfcst
 
-This opens a graphical display with:
+This opens a graphical display like this:
 
 .. image:: images/obsfcst.png
    :width: 200px
