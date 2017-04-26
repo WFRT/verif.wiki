@@ -8,7 +8,7 @@ where **files** refer to one or more specially formatted input files with foreca
 
 This tutorial will cover most of the metrics and options found in verif. Many of the metrics supported by verif are described in detail on the `WWRP/WGNE Joint Working Group on Forecast Verification Research website <http://www.cawcr.gov.au/projects/verification/>`_.
 
-The first metric we will look at is -m obsfcst, which graphs observations and forecasts together. By default, this is shown as a function of lead-time where data is averaged across all locations and forecast dates.
+The first diagram we will look at is -m obsfcst, which graphs observations and forecasts together. By default, this is shown as a function of lead-time where data is averaged across all locations and forecast dates.
 
 .. code-block:: bash
 
