@@ -19,7 +19,8 @@ This opens a graphical display like this:
 .. image:: images/obsfcst.png
    :width: 200px
 
-The plot can be adjusted interactively (check out this list of shortcuts_)
+
+The plot can be adjusted interactively (check out this list of shortcuts_).
 
 .. _shortcuts: https://matplotlib.org/users/navigation_toolbar.html#navigation-keyboard-shortcuts
 
