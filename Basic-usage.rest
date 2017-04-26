@@ -1,3 +1,5 @@
+Verif is a command-line tool, which takes specially formatted files as input as well as a large number of options to display different types of verification scores.
+
 The main option controlling what type of plot is produced is -m. The first metric is -m obsfcst, which graphs observations and forecasts together. By default, this is shown as a function of lead-time where data is averaged across all locations and forecast dates.
 
 .. code-block:: bash
