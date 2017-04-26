@@ -1,0 +1,7 @@
+A number of the diagrams specified by -m ar diagrams that combine several regular metrics.
+
+Taylor diagram
+--------------
+
+Performance diagram
+-------------------
