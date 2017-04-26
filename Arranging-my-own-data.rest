@@ -33,9 +33,8 @@ the file will likely have many rows with repeated values of leadtime/location/la
 station and lead time information is missing, then Verif assumes they are all for the same
 station and lead time. The columns can be in any order.
 
-Deterministic forecasts will only have "obs" and "fcst", however probabilistic forecasts can provide
-any number of cumulative probabilities. For probabilistic forecasts, "fcst" could represent the
-ensemble mean (or any other method to reduce the ensemble to a deterministic forecast).
+Deterministic forecast files will only have "obs" and "fcst", however probabilistic forecasts can provide
+any number of cumulative probabilities. In addition to the p<number> and q<number> columns, the files can still contain a "fcst", which could be the ensemble mean or any other method to reduce the ensemble to a deterministic forecast.
 
 For compatibility reason, 'offset' can be used instead of 'leadtime', 'id instead of 'location', and
 'elev' instead of 'altitude'.
