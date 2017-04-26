@@ -23,13 +23,3 @@ Correlation
    verif raw.nc cal.nc -m corr
    verif raw.nc cal.nc -m rankcorr
    verif raw.nc cal.nc -m kendallcorr
-
-Taylor diagram
---------------
-
-The Taylor diagram combines information about correlation, standard error, and RMSE into one diagram:
-
-.. code-block:: bash
-   verif raw.nc cal.nc -m taylor
-
-When multiple points are plotted (for example one for each leadtime), then the variances are normalized to 1, so that only one observation point needs to be drawn.
