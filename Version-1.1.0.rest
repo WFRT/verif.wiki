@@ -2,4 +2,9 @@
 
 New features
 ------------
-- ``-x month``
+- ``-x leadtimeday``
+
+New metrics
+------------
+- ``-m autocorr`` to show autocorrelation of error in space or time
+- ``-m fss`` to show fractional skill score
