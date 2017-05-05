@@ -12,7 +12,7 @@ Changes to command-line options
 - ``-x locationElev`` has been changed to ``-x elev``
 - ``-x locationId`` has been changed to ``-x location`` (replacing the old -x location)
 - ``-ct`` has been changed to ``-agg``
-- ``-d start end`` has been changed to ``-d start:end`` or any other way to represent a list of numbers in verif
+- ``-d start end`` has been changed to ``-d start:end`` or any other way to represent a list of numbers in Verif
 - ``-sat`` has been changed to ``-maptype sat`` to allow for other types of map layers
 
 Changes to metrics
