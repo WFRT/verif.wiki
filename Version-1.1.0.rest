@@ -14,6 +14,6 @@ New metrics
 - ``-m pithistslope`` to show slope of the pit histogram
 - ``-m pithistshape`` to show the shape of the pit histogram (e.g. U-shape)
 
-Changes
--------
+Changes to metrics
+------------------
 - Rename ``-m pitdev`` to ``-m pithistdev``
