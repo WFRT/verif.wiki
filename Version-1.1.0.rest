@@ -3,8 +3,17 @@
 New features
 ------------
 - ``-x leadtimeday``
+- ``-x timeofday``
+- ``-x timeofyear``
+- ``-x day``
 
 New metrics
 ------------
 - ``-m autocorr`` to show autocorrelation of error in space or time
-- ``-m fss`` to show fractional skill score
+- ``-m fss`` to show fractions skill score
+- ``-m pithistslope`` to show slope of the pit histogram
+- ``-m pithistshape`` to show the shape of the pit histogram (e.g. U-shape)
+
+Changes
+-------
+- Rename ``-m pitdev`` to ``-m pithistdev``
