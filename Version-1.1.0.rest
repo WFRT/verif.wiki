@@ -16,4 +16,4 @@ New metrics
 
 Changes to metrics
 ------------------
-- Rename ``-m pitdev`` to ``-m pithistdev``
+- Renamed ``-m pitdev`` to ``-m pithistdev``
