@@ -6,6 +6,8 @@ Verif is a command-line tool, which is run as follows:
    
 where **files** refer to one or more specially formatted input files with forecast and observation data, **metric** is one of over 80 verification metrics and diagrams, and **options** are a combination of over 50 different flags that modify the output plot.
 
+Verif works with 3 dimensional data. One dimension relates to the **initialization time** of the forecasts. Forecasts can be initialized several times a day. The second dimension relates to the forecast **lead time**, that is how many hours into the future the forecast is valid for relative to the initialization time. Finally, the **location** dimension represents a set of locations in space. This can either be a set of point locations, or a 2D grid of locations serialized into a single dimension.
+
 This tutorial will cover most of the metrics and options found in verif. Many of the metrics supported by verif are described in detail on the `WWRP/WGNE Joint Working Group on Forecast Verification Research website <http://www.cawcr.gov.au/projects/verification/>`_.
 
 The first diagram we will look at is -m obsfcst, which graphs observations and forecasts together. By default, this is shown as a function of lead-time where data is averaged across all locations and forecast dates.
