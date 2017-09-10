@@ -24,7 +24,7 @@ Aspect ratio
 The projection used, may skew the map in certain areas of the world. Use -aspect to force a certain aspect ratio. For example -aspect 2 will create a narrower, taller map.
 
 Projection (v1.1.0)
------------------
+-------------------
 
 To change the projection, a proj4_ string can be supplied:
 
@@ -32,4 +32,4 @@ To change the projection, a proj4_ string can be supplied:
 
 .. code-block:: bash
 
-   verif raw.nc cal.nc -m obs -type map -proj "+proj=latlon +lat_0=63 +lon_0=15 +lat_1=63 +lat_2=63 +no_defs +R=6.371e+07"
+   verif raw.nc cal.nc -m obs -type map -maptype simple -proj "+proj=latlon +lat_0=63 +lon_0=15 +lat_1=63 +lat_2=63 +no_defs +R=6.371e+07"
