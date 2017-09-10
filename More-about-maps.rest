@@ -23,8 +23,8 @@ Aspect ratio
 
 The projection used, may skew the map in certain areas of the world. Use -aspect to force a certain aspect ratio. For example -aspect 2 will create a narrower, taller map.
 
-Projection
-----------
+Projection (v1.1)
+-----------------
 
 To change the projection, a proj4_ string can be supplied:
 
