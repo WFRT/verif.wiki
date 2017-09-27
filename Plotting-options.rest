@@ -41,7 +41,21 @@ The lines are cycled through a set of predefined colors and styles. These can be
 
 Colors can be specified by name, a red/green/blue triplet, or a number between 0 and 1 (gives various shades of grey). For line styles, both a marker and line can be specified. o- means a solid line with a circle, s-- means squares on a dashed line. If no line is provided then only the marker will appear (e.g. s means just a square).
 
-Axis labels:
+Font sizes
+----------
+
+There are three types of font sizes that can be specified:
+
+- -legfs is used for the legend
+- -labfs is used for the x and y axis labels
+- -tickfs is used for the axis tick labels
+
+.. code-block:: bash
+
+   verif raw.nc cal.nc -m obsfcst -legfs 20 -labfs 8 -tickfs 15
+
+Axis labels
+-----------
 
 To override the default axes labels, use -xlabel and -ylabel. To set the label on the colorbar when -type map is used, use -clabel.
 
