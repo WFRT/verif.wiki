@@ -41,7 +41,7 @@ The lines are cycled through a set of predefined colors and styles. These can be
 
 Colors can be specified by name, a red/green/blue triplet, or a number between 0 and 1 (gives various shades of grey). For line styles, both a marker and line can be specified. o- means a solid line with a circle, s-- means squares on a dashed line. If no line is provided then only the marker will appear (e.g. s means just a square).
 
-Axis tikcs
+Axis ticks
 ----------
 
 To override the default placements of ticks on the x and y-axis, use -xticks and -yticks respectively:
