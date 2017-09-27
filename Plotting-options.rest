@@ -24,6 +24,12 @@ Axes are automatically scaled to contained the data, however they can be overrid
 
 The axes can be transformed to a logarithmic scale using -xlog and -ylog.
 
+To set the x-axis limits when the x-axis is a date, use the YYYYMMDD format for specifying the limits, for example:
+
+.. code-block:: bash
+
+   verif raw.nc cal.nc -m obsfcst -x time -xlim 20161101,20161130
+
 Line colors and styles
 ----------------------
 
