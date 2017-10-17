@@ -4,4 +4,4 @@ In some cases, it can be useful to verify forecasts for accumulated values. For 
 
    scripts/accumulate my_file.nc my_accumulated_file.nc -w 24
 
-Verif can then be run on the new file. Both deterministic forecasts and observations have been accumulated. However, since not enough information is available in the files, the probabilistic forecasts have not been altered.
+Verif can then be run on the new file. Both deterministic forecasts and observations have been accumulated. However, since not enough information is available in the files, the probabilistic forecasts are not included in the output file.
