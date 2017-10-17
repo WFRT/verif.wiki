@@ -13,7 +13,7 @@
 * Other
   - [[Tab completion]]
   - [[Using Verif with R]]
-  - [[Accumulating variables]]
+  - [[Useful scripts]]
   - [[Using Verif as a module]]
 * Developing
   - [[Developer notes]]
