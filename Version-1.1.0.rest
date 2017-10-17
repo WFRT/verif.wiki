@@ -5,7 +5,6 @@ New features
 - Allow reading of OpenDAP files directly
 - ``-x leadtimeday``
 - ``-x timeofday``
-- ``-x timeofyear``
 - ``-x dayofyear``
 - ``-x monthofyear``
 - ``-x dayofmonth``
