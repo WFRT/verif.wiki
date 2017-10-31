@@ -1,5 +1,15 @@
-Metrics, such as correlation, can give high values even for unskillful forecasts whenever there is a strong seasonal, diurnal, or spatial variability in the variable (see `Hamill and Juras 2006 <https://www.esrl.noaa.gov/psd/people/tom.hamill/skill_overforecast_QJ_v2.pdf>`_ for more details). One way to overcome this issue is to compute the anomaly correlation. This is done by subtracting climatological values from the observations and forecasts. In Verif this is achieved using the ``-c`` option.
+Metrics, such as correlation, can give high values even for unskillful forecasts whenever there is a strong seasonal, diurnal, or spatial variability in the variable (see `Hamill and Juras 2006 <https://www.esrl.noaa.gov/psd/people/tom.hamill/skill_overforecast_QJ_v2.pdf>`_ for more details).
+
+One way to overcome this issue is to compute the anomaly correlation. This is done by subtracting climatological values from the observations and forecasts. In Verif this is achieved using the ``-c`` option. This option requires a climatology file, which is simply a Verif file with climatology stored in the forecast variable.
 
 .. code-block::bash
 
   verif raw.nc cal -m corr -c clim.nc
+
+This option can be combined with most metrics, however for many, such as MAE, it will have no effect, since both forecast and observations have the same value subtracted. Only metrics that are dependent on the full distribution of values will be affected by ``-c``.
+
+The ETS can also be combined with this option and will show the skill of a system predicting deviations from climatology:
+
+.. code-block::bash
+
+  verif raw.nc cal -m ets -r -5:0.1:5 -c clim.nc
