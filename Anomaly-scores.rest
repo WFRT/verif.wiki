@@ -1,0 +1,5 @@
+Metrics, such as correlation, can give high values even for unskillful forecasts whenever there is a strong seasonal, diurnal, or spatial variability in the variable (see `Hamill and Juras 2006 <https://www.esrl.noaa.gov/psd/people/tom.hamill/skill_overforecast_QJ_v2.pdf>`_ for more details). One way to overcome this issue is to compute the anomaly correlation. This is done by subtracting climatological values from the observations and forecasts. In Verif this is achieved using the ``-c`` option.
+
+.. code-block::bash
+
+  verif raw.nc cal -m corr -c clim.nc
