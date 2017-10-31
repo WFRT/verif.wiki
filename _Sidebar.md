@@ -7,7 +7,7 @@
   - [[Special diagrams]]
   - [[Plotting options]]
   - [[More about maps]]
-  - [[Advanced options]]
+  - [[Anomaly scores]]
   - [[Arranging my own data]]
   - [[List of metrics]]
 * Other
