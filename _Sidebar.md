@@ -10,6 +10,7 @@
   - [[Anomaly scores]]
   - [[Arranging my own data]]
   - [[List of metrics]]
+* Examples
 * Other
   - [[Tab completion]]
   - [[Using Verif with R]]
