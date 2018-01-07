@@ -3,6 +3,7 @@
 New features
 ------------
 - Allow reading of OpenDAP files directly
+- Read arbitrary fields (such as pre-computed CRPS) from file
 - ``-x leadtimeday``
 - ``-x timeofday``
 - ``-x dayofyear``
