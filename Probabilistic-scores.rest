@@ -1,13 +1,5 @@
 Probabilistic scores use the CDF and quantile information stored in the input files.
 
-Brier score
------------
-
-.. code-block:: bash
-
-   verif raw.nc cal.nc -m bs -x threshold
-
-
 Reliability diagram
 -------------------
 
@@ -24,6 +16,22 @@ To see a reliability diagram for the 0.5 mm threshold, use:
    verif raw.nc cal.nc -m reliability -r 0.5
 
 As mentioned earlier, -b below can be used to show the reliability diagram for observations below the threshold instead.
+
+Brier score
+-----------
+
+.. code-block:: bash
+
+   verif raw.nc cal.nc -m bs -x threshold
+
+The Brier score decomposed into reliability, resolution, and uncertainty terms can be computed using:
+
+.. code-block:: bash
+
+   verif raw.nc cal.nc -m bsrel -x 0
+   verif raw.nc cal.nc -m bsres -x 0
+   verif raw.nc cal.nc -m bsunc -x 0
+
 
 PIT-histogram
 -------------
