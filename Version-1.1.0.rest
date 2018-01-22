@@ -2,7 +2,7 @@
 
 New features
 ------------
-- Allow reading of OpenDAP files directly
+- Allow reading of OpenDAP files directly, meaning that verif can read files directly from a remote OpenDAP server.
 - Read arbitrary fields (such as pre-computed CRPS) from file
 - ``-x leadtimeday``
 - ``-x timeofday``
