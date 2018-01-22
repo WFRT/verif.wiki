@@ -69,7 +69,7 @@ Axis ticks
 
 To override the default placements of ticks on the x and y-axis, use -xticks and -yticks respectively:
 
-.. code-block: bash
+.. code-block:: bash
 
    verif raw.nc cal.nc -m obsfcst -xticks 1:5,11,20
 
