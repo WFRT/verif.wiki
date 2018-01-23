@@ -1,13 +1,13 @@
 Threshold-based metrics evaluate forecasts based on their ability to predict the exceedance or non-exceedance of a threshold. For example for a threshold of 20 mm, observations and forecasts can be categorized into hit, false alarm, miss, and correct rejection:
 [[images/scatter.jpg]]
 
-In general, better forecasts have more hits and correct rejections and fewer false alarms and misses. Numerous metrics exist that use the values of a, b, c, and d. A commonly used one is hit-rate, which is the fraction of observed events that were indeed forecasted (a / (a+c)):
+The thresholding creates a contingency table with values of a, b, c, and d. In general, better forecasts have more hits (a) and correct rejections (d) and fewer false alarms (b) and misses (d). Numerous metrics exist that use the values of a, b, c, and d. The A commonly used one is hit-rate, which is the fraction of observed events that were indeed forecasted (a / (a+c)):
 
 .. code-block:: bash
 
    verif raw.nc cal.nc -m hit
 
-For contingency metrics, the default axis is forecast threshold. Verif computes computes a, b, c, and d and then the hit-rate for each threshold. The thresholds are automatically selected, but can be specified by using the -r flag:
+This shows the hit rate as the threshold is varied. Notice that the default x-axis is threshold, which is always the case for metrics that use the contingency table. The thresholds used in the figure are automatically selected, but can be specified by using the -r flag:
 
 .. code-block:: bash
 
