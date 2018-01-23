@@ -1,7 +1,7 @@
 Threshold-based metrics evaluate forecasts based on their ability to predict the exceedance or non-exceedance of a threshold. For example for a threshold of 20 mm, observations and forecasts can be categorized into hit, false alarm, miss, and correct rejection:
 [[images/scatter.jpg]]
 
-In general, better forecasts have fewer false alarms and misses. Numerous metrics exist that use the values of a, b, c, and d. A commonly used one is hit-rate, which is the fraction of observed events that were indeed forecasted (a / (a+c)):
+In general, better forecasts have more hits and correct rejections and fewer false alarms and misses. Numerous metrics exist that use the values of a, b, c, and d. A commonly used one is hit-rate, which is the fraction of observed events that were indeed forecasted (a / (a+c)):
 
 .. code-block:: bash
 
