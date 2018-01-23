@@ -7,6 +7,8 @@ The thresholding creates a contingency table with values of a, b, c, and d. In g
 
    verif raw.nc cal.nc -m hit
 
+[[images/hit.png]]
+
 This shows the hit rate as the threshold is varied. Notice that the default x-axis is threshold, which is always the case for metrics that use the contingency table. The thresholds used in the figure are automatically selected, but can be specified by using the -r flag:
 
 .. code-block:: bash
