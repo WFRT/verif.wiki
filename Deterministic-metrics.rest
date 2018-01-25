@@ -1,7 +1,7 @@
 Deterministic metrics compute scores based on the observation and (deterministic) forecast fields from the input files.
 
-Bias
-----
+Forecast errors
+---------------
 
 Bias is a standard way to check correspondence between observations and forecasts. For precipitation multiplicative bias (-m mbias) is likely more relevant.
 
@@ -10,8 +10,7 @@ Bias is a standard way to check correspondence between observations and forecast
    verif raw.nc cal.nc -m bias
    verif raw.nc cal.nc -m mbias
 
-Error
------
+
 
 .. code-block:: bash
 
@@ -28,3 +27,8 @@ Three types of correlation are supported:
    verif raw.nc cal.nc -m corr
    verif raw.nc cal.nc -m rankcorr
    verif raw.nc cal.nc -m kendallcorr
+
+Distribution
+------------
+
+Scatter plots and quantile-quantile plots.
