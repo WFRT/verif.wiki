@@ -1,9 +1,9 @@
 * Tutorial
   - [[Introduction|https://github.com/WFRT/verif/wiki]]
   - [[Basic usage]]
-  - [[Deterministic scores]]
-  - [[Threshold scores]]
-  - [[Probabilistic scores]]
+  - [[Deterministic metrics]]
+  - [[Threshold metrics]]
+  - [[Probabilistic metrics]]
   - [[Special diagrams]]
   - [[Plotting options]]
   - [[More about maps]]
