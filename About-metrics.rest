@@ -1,0 +1,2 @@
+Verif supports three categories of metrics
+
