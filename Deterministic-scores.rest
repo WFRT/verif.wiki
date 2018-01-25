@@ -1,3 +1,4 @@
+Deterministic metrics compute scores based on the observation and (deterministic) forecast fields from the input files.
 
 Bias
 ----
