@@ -1,5 +1,10 @@
 A number of the diagrams specified by -m are diagrams that combine several regular metrics.
 
+Distribution
+------------
+
+Scatter plots and quantile-quantile plots.
+
 Taylor diagram
 --------------
 
