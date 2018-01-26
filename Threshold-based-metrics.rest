@@ -33,4 +33,6 @@ For metrics that have multiple thresholds, -b within forces Verif to consider th
 
 .. code-block:: bash
 
-   verif raw.nc cal.nc -m hit -r 0:0.5:20 -b within
+   verif raw.nc cal.nc -m threat -r 0:30 -b within
+
+[[images/threat_within.png]]
