@@ -9,13 +9,13 @@ The following metrics and diagrams require one or more thresholds or quantiles, 
 Reliability diagram
 -------------------
 
-The reliability diagram requires a single threshold, which must be specified using ``-r``. To see a reliability diagram for the 0.5 mm threshold, use:
+The reliability diagram requires a single threshold, which must be specified using ``-r``.  To see a reliability diagram for the 2 mm threshold, use:
 
 .. code-block:: bash
 
-   verif raw.nc cal.nc -m reliability -r 0.5
+   verif raw.nc cal.nc -m reliability -r 2
 
-[[images/reliability.png]]
+[[images/reliability2.png]]
 
 As mentioned earlier, ``-b below`` can be used to show the reliability diagram for observations below the threshold instead.
 
