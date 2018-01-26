@@ -4,12 +4,12 @@ Probabilistic metrics use the CDF and quantile information stored in the input f
 
    verif raw.nc cal.nc --list-thresholds --list-quantiles
 
-The following metrics and diagrams require one or more thresholds or quantiles, which are specified using -r and -q respectively.
+The following metrics and diagrams require one or more thresholds or quantiles, which are specified using ``-r`` and ``-q`` respectively.
 
 Reliability diagram
 -------------------
 
-The reliability diagram requires a single threshold, which must be specified using -r. To see a reliability diagram for the 0.5 mm threshold, use:
+The reliability diagram requires a single threshold, which must be specified using ``-r``. To see a reliability diagram for the 0.5 mm threshold, use:
 
 .. code-block:: bash
 
@@ -17,7 +17,7 @@ The reliability diagram requires a single threshold, which must be specified usi
 
 [[images/reliability.png]]
 
-As mentioned earlier, -b below can be used to show the reliability diagram for observations below the threshold instead.
+As mentioned earlier, ``-b below`` can be used to show the reliability diagram for observations below the threshold instead.
 
 Brier score
 -----------
