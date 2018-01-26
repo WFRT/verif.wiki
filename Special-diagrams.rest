@@ -29,13 +29,15 @@ The ``-sp`` (show perfect) flag adds the gray diagonal line showing where lines 
 Conditional plot
 ----------------
 
-The conditional plot (``-m cond``) shows the average forecast value issued for different observations and vice versa.
+The conditional plot (``-m cond``) shows the average forecast value issued for different observations and vice versa. To compute the F|O line, observations are first placed into bins (whose edges are determined automatically, or using ``-r``). Then for each bin, the average forecast value corresponding to the observations in the bin is computed. A different aggregator than the average can be specified using ``-agg``. The same procedure is used for the O|F line, except that forecasts are binned.
 
 .. code-block:: bash
 
-   verif raw.nc cal.nc -m cond -sp
+   verif raw.nc cal.nc -m cond -sp -r 0:10,12:2:20,25,30
 
 [[images/cond.png]]
+
+Verif tries to use appropriate thresholds, however in some cases it might be necessary to override these with ``-r``, as is done above.
 
 Taylor diagram
 --------------
