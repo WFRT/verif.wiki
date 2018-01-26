@@ -15,6 +15,8 @@ The reliability diagram requires a single threshold, which must be specified usi
 
    verif raw.nc cal.nc -m reliability -r 0.5
 
+[[images/reliability.png]]
+
 As mentioned earlier, -b below can be used to show the reliability diagram for observations below the threshold instead.
 
 Brier score
@@ -32,6 +34,14 @@ The Brier score decomposed into reliability, resolution, and uncertainty terms c
    verif raw.nc cal.nc -m bsres -r 0.5
    verif raw.nc cal.nc -m bsunc -r 0.5
 
+Economic value
+--------------
+
+.. code-block:: bash
+
+   verif raw.nc cal.nc -m economicvalue -r 0.5
+
+[[images/economic.png]]
 
 PIT-histogram
 -------------
