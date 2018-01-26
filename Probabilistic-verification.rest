@@ -54,7 +54,7 @@ The PIT histogram shows if the observation tends to fall evenly across different
 
 [[images/pithist.png]]
 
-The ``-r`` option sets the edges for the bins.
+The ``-r`` option sets the edges for the bins. NOTE: The PIT histogram requires the pit field be present in the input files.
 
 CRPS
 ----
