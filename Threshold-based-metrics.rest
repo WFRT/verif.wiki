@@ -1,27 +1,29 @@
 Threshold-based metrics evaluate forecasts based on their ability to predict the exceedance or non-exceedance of a threshold. For example for a threshold of 20 mm, observations and forecasts can be categorized into hit, false alarm, miss, and correct rejection:
 [[images/scatter.jpg]]
 
-The thresholding creates a contingency table with values of a, b, c, and d. In general, better forecasts have more hits (a) and correct rejections (d) and fewer false alarms (b) and misses (d). Numerous metrics exist that use the values of a, b, c, and d. The A commonly used one is hit-rate, which is the fraction of observed events that were indeed forecasted (a / (a+c)):
+The thresholding creates a contingency table with values of a, b, c, and d. In general, better forecasts have more hits (a) and correct rejections (d) and fewer false alarms (b) and misses (d). Numerous metrics exist that use the values of a, b, c, and d. The A commonly used one is the threat score, which rewards hits and correct rejections and penalizes false alarms and misses. It is given by the equation a / (a + b + c).
 
 .. code-block:: bash
 
-   verif raw.nc cal.nc -m hit
+   verif raw.nc cal.nc -m threat
 
-[[images/hit.png]]
+[[images/threat.png]]
 
-This shows the hit rate as the threshold is varied. Notice that the default x-axis is threshold, which is always the case for metrics that use the contingency table. The thresholds used in the figure are automatically selected, but can be specified by using the -r flag:
-
-.. code-block:: bash
-
-   verif raw.nc cal.nc -m hit -r 0:0.5:20
-
-If a different axis is specified, then verif shows the average hit-rate across all thresholds, for example:
+This shows the threat score as the threshold is varied. Notice that the default x-axis is threshold, which is always the case for metrics that use the contingency table. The thresholds used in the figure are automatically selected, but can be specified by using the -r flag:
 
 .. code-block:: bash
 
-   verif raw.nc cal.nc -m hit -r 0:0.5:20 -x leadtime
+   verif raw.nc cal.nc -m threat -r 0:30
 
-The same is true if the score is shown on a map. Note that if any of the thresholds yield undefined values (for example if if the denominator in the hitrate calculation is 0), then the average will also be undefined.
+If a different axis is specified, then verif shows the average threat score across all thresholds, for example:
+
+.. code-block:: bash
+
+   verif raw.nc cal.nc -m threat -r 0:30 -x leadtime
+
+[[images/threat2.png]]
+
+The same is true if the score is shown on a map. Note that if any of the thresholds yield undefined values (for example if if the denominator in the threat score calculation is 0), then the average will also be undefined.
 
 Interval types
 --------------
