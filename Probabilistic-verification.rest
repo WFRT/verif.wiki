@@ -67,7 +67,7 @@ The spread of a forecast's distribution should be an indicator of how skillful t
 
 .. code-block:: bash
 
-   verif raw.nc cal.nc -m spreadskill
+   verif raw.nc cal.nc -m spreadskill -sp
 
 [[images/spread_skill.png]]
 
