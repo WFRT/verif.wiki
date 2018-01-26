@@ -52,7 +52,9 @@ The PIT histogram shows if the observation tends to fall evenly across different
 
    verif raw.nc cal.nc -m pithist
 
-The -r option sets the edges for the bins.
+[[images/pithist.png]]
+
+The ``-r`` option sets the edges for the bins.
 
 CRPS
 ----
