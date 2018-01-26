@@ -65,7 +65,6 @@ Discrimination diagram
 
 [[images/discrimination2.png]]
 
-
 CRPS
 ----
 
