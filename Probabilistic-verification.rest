@@ -65,9 +65,11 @@ Spread-skill diagram
 
 .. code-block:: bash
 
-   verif raw.nc cal.nc -m spreadskill
+   verif raw.nc cal.nc -m spreadskill -sp
 
 [[images/spread_skill.png]]
+
+Verif uses the quantile information in the files. As spread it will use the width of the largest quantiles available. In this case it is the width between the 10th and 90th percentile. As skill, Verif uses the RMSE of the median of the distribution. To change which quantiles are used, use ``-q``. As with some other metrics, this diagram bins the x-axis, and the edges can be specified using ``-r``.
 
 Discrimination diagram
 ----------------------
