@@ -21,6 +21,7 @@ The black lines show the distribution (in terms of percentiles) of the observati
 
 [[images/qq.png]]
 
+The ``-sp`` (show perfect) flag adds the gray diagonal line showing where lines would end up if the observations and forecasts have the same distribution.
 Scatter plots and quantile-quantile plots.
 
 Taylor diagram
