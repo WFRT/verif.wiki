@@ -1,8 +1,8 @@
 * Tutorial
   - [[Introduction|https://github.com/WFRT/verif/wiki]]
   - [[Basic usage]]
-  - [[Deterministic metrics]]
-  - [[Threshold metrics]]
+  - [[Deterministic verification]]
+  - [[Threshold-based verification]]
   - [[Probabilistic verification]]
   - [[Special diagrams]]
   - [[Plotting options]]
