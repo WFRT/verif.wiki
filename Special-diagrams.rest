@@ -1,7 +1,17 @@
-A number of the diagrams specified by -m are diagrams that combine several regular metrics.
+A number of the diagrams specified by -m are diagrams that combine several regular metrics. In many cases (but not all), options such as specifying dimension (-x) and aggregation method (-agg) do not apply to these diagram. A warning will be given if an option has no effect.
 
 Distribution
 ------------
+
+**Scatter plot** (``-m scatter``) shows observations on the x-axis and corresponding forecasts on the y-axis. The figure is clearest if only one input is used. 
+
+.. code-block:: bash
+
+   verif raw.nc -m scatter
+
+[[images/scatterplot.png]]
+
+The black lines show the distribution (in terms of percentiles) of the observations for different forecast values.
 
 Scatter plots and quantile-quantile plots.
 
