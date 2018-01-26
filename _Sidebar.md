@@ -3,7 +3,7 @@
   - [[Basic usage]]
   - [[Deterministic metrics]]
   - [[Threshold metrics]]
-  - [[Probabilistic metrics]]
+  - [[Probabilistic verification]]
   - [[Special diagrams]]
   - [[Plotting options]]
   - [[More about maps]]
