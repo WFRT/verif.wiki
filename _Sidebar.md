@@ -2,7 +2,7 @@
   - [[Introduction|https://github.com/WFRT/verif/wiki]]
   - [[Basic usage]]
   - [[Deterministic verification]]
-  - [[Threshold-based verification]]
+  - [[Threshold verification]]
   - [[Probabilistic verification]]
   - [[Special diagrams]]
   - [[Plotting options]]
