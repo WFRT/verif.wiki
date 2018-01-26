@@ -60,6 +60,15 @@ The PIT histogram shows if the observation tends to fall evenly across different
 
 The ``-r`` option sets the edges for the bins. NOTE: The PIT histogram requires that the pit field be present in the input files.
 
+Spread-skill diagram
+--------------------
+
+.. code-block:: bash
+
+   verif raw.nc cal.nc -m spreadskill
+
+[[images/spread_skill.png]]
+
 Discrimination diagram
 ----------------------
 
