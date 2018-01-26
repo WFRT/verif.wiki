@@ -24,7 +24,9 @@ Brier score
 
 .. code-block:: bash
 
-   verif raw.nc cal.nc -m bs -r 2
+   verif raw.nc cal.nc -m bs -x threshold
+
+[[images/brier2.png]]
 
 The Brier score decomposed into reliability, resolution, and uncertainty terms can be computed using:
 
