@@ -1,9 +1,9 @@
 A number of the diagrams specified by -m are diagrams that combine several regular metrics. In many cases (but not all), options such as specifying dimension (-x) and aggregation method (-agg) do not apply to these diagram. A warning will be given if an option has no effect.
 
-Distribution
+Scatter plot
 ------------
 
-The **scatter plot** (``-m scatter``) shows observations on the x-axis and corresponding forecasts on the y-axis. The figure is clearest if only one input is used. 
+The scatter plot (``-m scatter``) shows observations on the x-axis and corresponding forecasts on the y-axis. The figure is clearest if only one input is used. 
 
 .. code-block:: bash
 
@@ -13,7 +13,10 @@ The **scatter plot** (``-m scatter``) shows observations on the x-axis and corre
 
 The black lines show the distribution (in terms of percentiles) of the observations for different forecast values. These can be hidden by using ``-simple``.
 
-The **quantile-quantile plot** (``-m qq``) is similar to the scatter plot, except the observations and forecasts independently. This allows you to see if the observations and forecasts are distributed equally.
+Quantile-quantile plot
+----------------------
+
+The quantile-quantile plot (``-m qq``) is similar to the scatter plot, except the observations and forecasts independently. This allows you to see if the observations and forecasts are distributed equally.
 
 .. code-block:: bash
 
@@ -23,7 +26,10 @@ The **quantile-quantile plot** (``-m qq``) is similar to the scatter plot, excep
 
 The ``-sp`` (show perfect) flag adds the gray diagonal line showing where lines would end up if the observations and forecasts have the same distribution. In this example, the raw forecasts have fewer high precipitation values than observed.
 
-The **conditional plot** (``-m cond``) shows the average forecast value issued for different observations and vice versa.
+Conditional plot
+----------------
+
+The conditional plot (``-m cond``) shows the average forecast value issued for different observations and vice versa.
 
 .. code-block:: bash
 
