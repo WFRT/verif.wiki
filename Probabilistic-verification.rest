@@ -24,15 +24,15 @@ Brier score
 
 .. code-block:: bash
 
-   verif raw.nc cal.nc -m bs -r 0.5
+   verif raw.nc cal.nc -m bs -r 2
 
 The Brier score decomposed into reliability, resolution, and uncertainty terms can be computed using:
 
 .. code-block:: bash
 
-   verif raw.nc cal.nc -m bsrel -r 0.5
-   verif raw.nc cal.nc -m bsres -r 0.5
-   verif raw.nc cal.nc -m bsunc -r 0.5
+   verif raw.nc cal.nc -m bsrel -r 2
+   verif raw.nc cal.nc -m bsres -r 2
+   verif raw.nc cal.nc -m bsunc -r 2
 
 Economic value
 --------------
