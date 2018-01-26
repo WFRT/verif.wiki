@@ -13,6 +13,8 @@ Distribution
 
 The black lines show the distribution (in terms of percentiles) of the observations for different forecast values. These can be hidden by using ``-simple``.
 
+**Quantile-quantile plot** (``-m qq``) is similar to the scatter plot, except the observations and forecasts independently. This allows you to see if the observations and forecasts are distributed equally.
+
 Scatter plots and quantile-quantile plots.
 
 Taylor diagram
