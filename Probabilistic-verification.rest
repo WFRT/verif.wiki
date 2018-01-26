@@ -24,9 +24,11 @@ Brier score
 
 .. code-block:: bash
 
-   verif raw.nc cal.nc -m bs -x threshold
+   verif raw.nc cal.nc -m bs
 
 [[images/brier2.png]]
+
+If no thresholds are specified, then all thresholds available as CDFs in the input files are used. 
 
 The Brier score decomposed into reliability, resolution, and uncertainty terms can be computed using:
 
