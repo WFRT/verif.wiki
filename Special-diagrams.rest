@@ -11,7 +11,7 @@ Distribution
 
 [[images/scatterplot.png]]
 
-The black lines show the distribution (in terms of percentiles) of the observations for different forecast values.
+The black lines show the distribution (in terms of percentiles) of the observations for different forecast values. These can be hidden by using ``-simple``.
 
 Scatter plots and quantile-quantile plots.
 
