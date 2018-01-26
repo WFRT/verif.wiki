@@ -15,6 +15,12 @@ The black lines show the distribution (in terms of percentiles) of the observati
 
 **Quantile-quantile plot** (``-m qq``) is similar to the scatter plot, except the observations and forecasts independently. This allows you to see if the observations and forecasts are distributed equally.
 
+.. code-block:: bash
+
+   verif raw.nc cal.nc -m qq -sp
+
+[[images/qq.png]]
+
 Scatter plots and quantile-quantile plots.
 
 Taylor diagram
