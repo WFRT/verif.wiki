@@ -37,8 +37,6 @@ The conditional plot (``-m cond``) shows the average forecast value issued for d
 
 [[images/cond.png]]
 
-Scatter plots and quantile-quantile plots.
-
 Taylor diagram
 --------------
 
