@@ -3,7 +3,7 @@ Threshold-based metrics evaluate forecasts based on their ability to predict the
 
 The thresholding creates a contingency table with values of a, b, c, and d. In general, better forecasts have more hits (a) and correct rejections (d) and fewer false alarms (b) and misses (d).
 
-Numerous metrics exist that use the values of a, b, c, and d. Commonly used ones are the **threat score** (``-m threat``) the **equitable threat score** (``-m ets``), **proportions correct** (``-m pc``), **symmetric extreme dependency score** (``-m seds``), but there are **many more** supported in Verif. We will look at the threat score, which rewards hits and correct rejections and penalizes false alarms and misses. It is given by the equation a / (a + b + c).
+Numerous metrics exist that use the values of a, b, c, and d. Commonly used ones are the **threat score** (``-m threat``) the **equitable threat score** (``-m ets``), **proportions correct** (``-m pc``), **symmetric extreme dependency score** (``-m seds``), but there are [[many more|List-of-metrics]] supported in Verif. We will look at the threat score, which rewards hits and correct rejections and penalizes false alarms and misses. It is given by the equation a / (a + b + c).
 
 .. code-block:: bash
 
