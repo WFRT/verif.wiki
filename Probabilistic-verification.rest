@@ -39,9 +39,9 @@ Economic value
 
 .. code-block:: bash
 
-   verif raw.nc cal.nc -m economicvalue -r 0.5
+   verif raw.nc cal.nc -m economicvalue -r 2
 
-[[images/economic.png]]
+[[images/economic2.png]]
 
 PIT-histogram
 -------------
