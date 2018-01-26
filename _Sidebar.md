@@ -11,6 +11,7 @@
   - [[Arranging my own data]]
   - [[List of metrics]]
 * Examples
+  - [[Radar nowcasting]]
 * Other
   - [[Tab completion]]
   - [[Using Verif with R]]
