@@ -9,8 +9,8 @@ This tutorial will cover many of Verif's 80 metrics/diagrams and 60 command-line
 
 To do the tutorial you need to **download two example files**: A [[raw|https://github.com/WFRT/verif/raw/example/examples/raw.nc]] and [[calibrated|https://github.com/WFRT/verif/raw/example/examples/cal.nc]] file.
 
-About the dataset
------------------
+About the example dataset
+-------------------------
 
 The example files include precipitation forecasts and observations for 147 stations across Norway. The forecasts are from the operational weather models used by the Norwegian Meteorological Institute (MET) and Swedish Meteorological and Hydrological Institute (SMHI). Forecasts are from the 10-member MetCoOp ensemble, which is based on the AROME weather model at 2.5 km resolution. Observations come from a subset of MET's weather stations across Norway. The dataset includes 6 hour precipitation for the Oct-Dec 2016 time period and for forecast lead-times 6 to 36 hours.
 
