@@ -7,7 +7,7 @@ About the tutorial
 
 This tutorial will cover most of the metrics and options found in verif. Many of the metrics supported by verif are described in detail on the `WWRP/WGNE Joint Working Group on Forecast Verification Research website <http://www.cawcr.gov.au/projects/verification/>`_.
 
-To do the tutorial you need to download two example files: A [[raw|https://github.com/WFRT/verif/raw/example/examples/raw.nc]] and [[calibrated|https://github.com/WFRT/verif/raw/example/examples/cal.nc]] file.
+To do the tutorial you need to **download two example files**: A [[raw|https://github.com/WFRT/verif/raw/example/examples/raw.nc]] and [[calibrated|https://github.com/WFRT/verif/raw/example/examples/cal.nc]] file.
 
 About the dataset
 -----------------
