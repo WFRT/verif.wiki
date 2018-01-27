@@ -5,7 +5,7 @@ The program reads files with observations and forecasts in a specific format (se
 About the tutorial
 ------------------
 
-This tutorial will cover most of the metrics and options found in verif. Many of the metrics supported by verif are described in detail on the `WWRP/WGNE Joint Working Group on Forecast Verification Research website <http://www.cawcr.gov.au/projects/verification/>`_.
+Verif supports over 80 metrics/diagrams and 60 command-line options and this tutorial will cover many of these. Many of the metrics supported by verif are described in detail on the [[WWRP/WGNE Joint Working Group on Forecast Verification Research website|http://www.cawcr.gov.au/projects/verification/]]. 
 
 To do the tutorial you need to **download two example files**: A [[raw|https://github.com/WFRT/verif/raw/example/examples/raw.nc]] and [[calibrated|https://github.com/WFRT/verif/raw/example/examples/cal.nc]] file.
 
