@@ -27,3 +27,5 @@ Three types of correlation are supported:
    verif raw.nc cal.nc -m corr
    verif raw.nc cal.nc -m rankcorr
    verif raw.nc cal.nc -m kendallcorr
+
+[[images/corr.png]]
