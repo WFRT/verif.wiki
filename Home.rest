@@ -18,7 +18,9 @@ The dataset contains both deterministic and probabilistic forecasts, which will 
 The map below shows what locations are included in the dataset.
 [[images/map.jpg]]
 
-The raw.nc file are direct model output. The deterministic forecast is the ensemble median and probabilistic forecast are computed using the fraction of ensemble members above each threshold. cal.nc uses a zero-adjusted Gamma distribution, where its three parameters are set by:
+The ``raw.nc`` file are direct model output. The deterministic forecast is the ensemble median and probabilistic forecast are computed using the fraction of ensemble members above each threshold.
+
+``cal.nc`` uses a zero-adjusted Gamma distribution, where its three parameters are set by:
 - mean = a + b * ensemble_mean^(1/3)
 - variance = c + d * ensemble_mean
 - Pr[Precip = 0] = e + f * ensemble_mean + g * ensemble_fraction + h * ensemble_mean^(1/3)
