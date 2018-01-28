@@ -12,6 +12,8 @@ Bias is a standard way to check correspondence between observations and forecast
 
 [[images/mbias.png]]
 
+The QQ calibration method ensures that the multiplicative bias is removed for each leadtime. However, biases still vary throughout the season as shown by a week-by-week plot:
+
 .. code-block:: bash
 
    verif raw.nc cal.nc -m mbias -x week -xrot 30
