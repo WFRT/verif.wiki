@@ -14,6 +14,12 @@ Bias is a standard way to check correspondence between observations and forecast
 
 .. code-block:: bash
 
+   verif raw.nc cal.nc -m mbias -x week -xrot 30
+
+[[images/mbias_week.png]]
+
+.. code-block:: bash
+
    verif raw.nc cal.nc -m mae
    verif raw.nc cal.nc -m rmse
 
