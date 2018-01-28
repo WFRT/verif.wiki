@@ -17,6 +17,8 @@ Bias is a standard way to check correspondence between observations and forecast
    verif raw.nc cal.nc -m mae
    verif raw.nc cal.nc -m rmse
 
+[[images/mae.png]]
+
 Correlation
 -----------
 
