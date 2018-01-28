@@ -12,7 +12,7 @@ Bias is a standard way to check correspondence between observations and forecast
 
 [[images/mbias.png]]
 
-The QQ calibration method ensures that the multiplicative bias is removed for each leadtime. However, biases still vary throughout the season as shown by a week-by-week plot:
+The QQ calibration method removes the multiplicative bias, and since the calibration was done separately for each leadtime, the bias is removed for each leadtime. However, biases still vary throughout the season as shown by a week-by-week plot:
 
 .. code-block:: bash
 
