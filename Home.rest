@@ -20,7 +20,7 @@ The map below shows what locations are included in the dataset.
 
 The ``raw.nc`` file are direct model output. The deterministic forecast is the ensemble median and probabilistic forecast are computed using the fraction of ensemble members above each threshold.
 
-The ``cal.nc`` is a statistically calibrated version of the raw file. The deterministic forecast has been calibrated by applying a quantile-quantile correction separately for each forecast lead time (but pooled over all stations and dates). For the probabilistic part, a zero-adjusted Gamma distribution is fitted using information from the raw ensemble. The distribution has three parameters, which are set by:
+The ``cal.nc`` is a statistically calibrated version of the raw file. The deterministic forecast has been calibrated by applying a **quantile-quantile correction** separately for each forecast lead time (but pooled over all stations and dates). For the probabilistic part, a **zero-adjusted Gamma distribution** is fitted using information from the raw ensemble. The distribution has three parameters, which are set by:
 
 - mean = a + b * ensemble_mean^(1/3)
 - variance = c + d * ensemble_mean
