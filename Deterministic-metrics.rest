@@ -10,7 +10,7 @@ Bias is a standard way to check correspondence between observations and forecast
    verif raw.nc cal.nc -m bias
    verif raw.nc cal.nc -m mbias
 
-
+[[images/mbias.png]]
 
 .. code-block:: bash
 
