@@ -69,4 +69,4 @@ When a forecast system is upgraded (i.e. better models or better post-processing
 Change diagram
 --------------
 
-The change diagram shows how the forecast error (MAE) varies as a function of how different the weather has changed since the last forecast initialization time. Some post-processing methods (like the Kalman Filter) has a lag in correcting forecasts, thereby performing poorly after weather regime changes.
+The change diagram (``-m change``) shows how the forecast error (MAE) varies as a function of how different the weather has changed since the last forecast initialization time. Some post-processing methods (like the Kalman Filter) has a lag in correcting forecasts, thereby performing poorly after weather regime changes.
