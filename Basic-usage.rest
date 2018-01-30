@@ -93,6 +93,16 @@ To create formatted text output (type -text) or comma-separated output (type -cs
    verif raw.nc cal.nc -m obsfcst -type text
    verif raw.nc cal.nc -m obsfcst -type csv
 
+
+.. code-block:: bash
+   Leadtime            | obs        | raw.nc     | cal.nc     |
+   6                   | 0.9864     | 0.7855     | 0.9868     |
+   12                  | 1.048      | 0.7295     | 1.048      |
+   18                  | 1.069      | 0.7314     | 1.07       |
+   24                  | 0.9507     | 0.6233     | 0.9509     |
+   30                  | 0.9686     | 0.6494     | 0.9688     |
+   36                  | 1.055      | 0.7211     | 1.056      |
+
 Saving a plot as an image
 -------------------------
 By default, the plot is shown in a graphical window that pops up. Verif can also save the image directly to file using the -f flag:
