@@ -92,10 +92,6 @@ To create formatted text output, use ``type -text``:
 
    verif raw.nc cal.nc -m obsfcst -type text
 
-The text output looks like this:
-
-.. code-block:: bash
-
    Leadtime            | obs        | raw.nc     | cal.nc     |
    6                   | 0.9864     | 0.7855     | 0.9868     |
    12                  | 1.048      | 0.7295     | 1.048      |
