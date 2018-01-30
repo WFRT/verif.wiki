@@ -3,7 +3,7 @@ The -type map option introduced earlier has several useful options.
 Colors
 ------
 
-Firstly, the colors can be set using -cmap. Some useful ones include RdBu, with is a red-white-blue colorscheme (full list of schemes_). In general, to reverse a colorscheme, add on _r, such as RdBu_r. To adjust the colorscale to be between 0 and 3, use -clim 0,3.
+Firstly, the colors can be set using ``-cmap``. Some useful ones include RdBu, with is a red-white-blue colorscheme (full list of schemes_). In general, to reverse a colorscheme, add on _r, such as RdBu_r. The colorscale is set automatically, but to override it to be between 0 and 2 for example, use ``-clim 0,2``.
 
 .. _schemes:  http://matplotlib.org/1.3.0/examples/color/colormaps_reference.html
 
