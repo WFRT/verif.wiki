@@ -86,12 +86,11 @@ Maps automatically imply -x location (as values are aggregated for each location
 
 .. _here: https://github.com/WFRT/verif/wiki/More-about-maps
 
-To create formatted text output (type -text) or comma-separated output (type -csv), use:
+To create formatted text output, use ``type -text``:
 
 .. code-block:: bash
 
    verif raw.nc cal.nc -m obsfcst -type text
-   verif raw.nc cal.nc -m obsfcst -type csv
 
 The text output looks like this:
 
@@ -104,6 +103,13 @@ The text output looks like this:
    24                  | 0.9507     | 0.6233     | 0.9509     |
    30                  | 0.9686     | 0.6494     | 0.9688     |
    36                  | 1.055      | 0.7211     | 1.056      |
+
+or comma-separated output, use ``type -csv``:
+
+.. code-block:: bash
+
+   verif raw.nc cal.nc -m obsfcst -type csv
+
 
 Saving a plot as an image
 -------------------------
