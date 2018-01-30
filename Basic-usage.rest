@@ -71,8 +71,8 @@ Other subsetting options include -latrange, -lonrange -elevrange. For example th
 
    verif raw.nc cal.nc -m obsfcst -latrange 50,70 -lonrange 4,6 -elevrange 0,50
 
-Other output formats (map, text, and csv)
------------------------------------------
+Plotting on maps
+----------------
 
 By default, Verif plots graphs, however you can use the -type options to plot data on a map or export to text. To plot the average observed values on a map use:
 
@@ -85,6 +85,9 @@ By default, Verif plots graphs, however you can use the -type options to plot da
 Maps automatically imply -x location (as values are aggregated for each location), though this does not need to be specified. Note that not every metric specified by -m (such as -m obsfcst) supports the map option. More info about the map option can be found here_.
 
 .. _here: https://github.com/WFRT/verif/wiki/More-about-maps
+
+Outputting text
+---------------
 
 To create formatted text output, use ``-type text``:
 
