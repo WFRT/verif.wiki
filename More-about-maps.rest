@@ -40,4 +40,4 @@ Note that this only has an effect if -maptype is used, since otherwise a lat/lon
 Aspect ratio
 ------------
 
-The projection used may skew the map in certain areas of the world. Use -aspect to force a certain aspect ratio. For example -aspect 2 will create a narrower, taller map.
+The projection used may skew the map in certain areas of the world. Use -aspect to force a certain aspect ratio. For example ``-aspect 2`` will create a narrower, taller map.
