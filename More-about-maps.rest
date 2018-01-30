@@ -9,7 +9,9 @@ Firstly, the colors can be set using -cmap. Some useful ones include RdBu, with 
 
 .. code-block:: bash
 
-   verif raw.nc cal.nc -m obs -type map -cmap Rdbu_r -clim 0,3
+   verif raw.nc cal.nc -m mbias -type map -cmap RdBu_r -clim 0,2
+
+[[images/map_colors.png]]
 
 Background map
 --------------
