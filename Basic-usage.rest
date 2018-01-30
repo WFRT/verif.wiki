@@ -93,6 +93,7 @@ To create formatted text output (type -text) or comma-separated output (type -cs
    verif raw.nc cal.nc -m obsfcst -type text
    verif raw.nc cal.nc -m obsfcst -type csv
 
+The text output looks like this:
 
 .. code-block:: bash
    Leadtime            | obs        | raw.nc     | cal.nc     |
