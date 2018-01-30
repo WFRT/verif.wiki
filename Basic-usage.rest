@@ -86,7 +86,7 @@ Maps automatically imply -x location (as values are aggregated for each location
 
 .. _here: https://github.com/WFRT/verif/wiki/More-about-maps
 
-To create formatted text output, use ``type -text``:
+To create formatted text output, use ``-type text``:
 
 .. code-block:: bash
 
@@ -100,7 +100,7 @@ To create formatted text output, use ``type -text``:
    30                  | 0.9686     | 0.6494     | 0.9688     |
    36                  | 1.055      | 0.7211     | 1.056      |
 
-or comma-separated output, use ``type -csv``:
+or comma-separated output, use ``-type csv``:
 
 .. code-block:: bash
 
