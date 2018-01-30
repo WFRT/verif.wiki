@@ -18,6 +18,12 @@ Background map
 
 To add a background map, use ``-maptype``. Use -maptype simple to add coastline, lakes, and country boundaries. Use ``-maptype sat`` to show satellite image and ``-maptype topo`` for topographic image ([[full list of options|http://server.arcgisonline.com/arcgis/rest/services]], e.g. ``-maptype World_Street_Map``).
 
+.. code-block:: bash
+
+   verif raw.nc cal.nc -m mbias -type map -maptype sat -cmap RdBu_r -clim 0,2
+
+[[images/map_basemap.png]]
+
 Projection (v1.1.0)
 -------------------
 
