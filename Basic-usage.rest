@@ -110,9 +110,6 @@ or comma-separated output, use ``type -csv``:
 
    verif raw.nc cal.nc -m obsfcst -type csv
 
-which looks like this:
-
-.. code-block:: bash
    Leadtime,obs,raw.nc,cal.nc
    6.0,0.986404,0.78554,0.986799
    12.0,1.04793,0.729519,1.04845
