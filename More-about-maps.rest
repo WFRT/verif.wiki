@@ -16,9 +16,7 @@ Firstly, the colors can be set using ``-cmap``. Some useful ones include RdBu, w
 Background map
 --------------
 
-To add a background map, use ``-maptype``. Use -maptype simple to add coastline, lakes, and country boundaries. Use ``-maptype sat`` and ``-maptype topo` to show satellite image or topographic image (full list of options_, e.g. ``-maptype World_Street_Map``).
-
-.. _options: http://server.arcgisonline.com/arcgis/rest/services
+To add a background map, use ``-maptype``. Use -maptype simple to add coastline, lakes, and country boundaries. Use ``-maptype sat`` to show satellite image and ``-maptype topo` for topographic image ([[full list of options|http://server.arcgisonline.com/arcgis/rest/services]], e.g. ``-maptype World_Street_Map``).
 
 Projection (v1.1.0)
 -------------------
