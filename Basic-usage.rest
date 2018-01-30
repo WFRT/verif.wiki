@@ -110,6 +110,16 @@ or comma-separated output, use ``type -csv``:
 
    verif raw.nc cal.nc -m obsfcst -type csv
 
+which looks like this:
+
+.. code-block:: bash
+   Leadtime,obs,raw.nc,cal.nc
+   6.0,0.986404,0.78554,0.986799
+   12.0,1.04793,0.729519,1.04845
+   18.0,1.06896,0.731395,1.06965
+   24.0,0.950654,0.623334,0.950869
+   30.0,0.968592,0.649399,0.968825
+   36.0,1.0553,0.721128,1.0556
 
 Saving a plot as an image
 -------------------------
