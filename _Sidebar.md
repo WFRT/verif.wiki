@@ -1,5 +1,6 @@
 * Tutorial
   - [[Introduction|https://github.com/WFRT/verif/wiki]]
+  - [[Installation]]
   - [[Basic usage]]
   - [[Deterministic metrics]]
   - [[Threshold-based metrics]]
