@@ -7,6 +7,7 @@ New features
 - Added axes: ``-x leadtimeday``, ``-x timeofday``, ``-x dayofyear``, ``-x monthofyear``, ``-x dayofmonth``, ``-x day``
 - Added ``-a`` to annotate graphs (put text next to each data point)
 - Added ``-x obs`` and ``-x fcst`` to plot scores as a function of observed or forecasted value
+- Allow subsetting of forecasts initialized at certain times of the day (``-tod``)
 
 New metrics
 ------------
