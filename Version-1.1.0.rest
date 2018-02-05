@@ -5,7 +5,8 @@ New features
 - Support for reading OpenDAP files, meaning that verif can read files directly from a remote server supporting OpenDAP (for example `thredds <https://www.unidata.ucar.edu/software/thredds/current/tds/>`_).
 - Read arbitrary fields (such as pre-computed CRPS) from file
 - Added axes: ``-x leadtimeday``, ``-x timeofday``, ``-x dayofyear``, ``-x monthofyear``, ``-x dayofmonth``, ``-x day``
-- Added ``-a`` to annotate graphs (put text next to each data point)>
+- Added ``-a`` to annotate graphs (put text next to each data point)
+- Added ``-x obs`` and ``-x fcst`` to plot scores as a function of observed or forecasted value
 
 New metrics
 ------------
