@@ -10,6 +10,7 @@ New features
 - ``-x monthofyear``
 - ``-x dayofmonth``
 - ``-x day``
+- Added ``-a`` to annotate graphs (put text next to each data point)>
 
 New metrics
 ------------
