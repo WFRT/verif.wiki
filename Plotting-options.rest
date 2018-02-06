@@ -79,4 +79,22 @@ As with -xlim, use the YYYYMMDD format for specifying ticks on date axes.
 
 Annotations
 -----------
+
 For map plots in particular, it can be useful to have text annotations next to each data point.
+
+.. code-block:: bash
+
+   verif raw.nc cal.nc -m mae -type map -a -latrange 59,61 -lonrange 5,8 -maptype simple
+
+[[images/annotate_map.png]]
+
+This labels each data point with the location id and its verification score. This is a quick way to find
+location ids and then do a separate verification for that point.
+
+For figures other than maps, the x and y coordinates are annotated:
+
+.. code-block:: bash
+
+   verif raw.nc cal.nc -m mae -type map -a -latrange 59,61 -lonrange 5,8 -maptype simple
+
+[[images/annotate.png]]
