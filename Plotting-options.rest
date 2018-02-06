@@ -76,3 +76,7 @@ To override the default placements of ticks on the x and y-axis, use -xticks and
    verif raw.nc cal.nc -m obsfcst -xticks 1:5,11,20
 
 As with -xlim, use the YYYYMMDD format for specifying ticks on date axes.
+
+Annotations
+-----------
+For map plots in particular, it can be useful to have text annotations next to each data point.
