@@ -7,6 +7,7 @@
   - [[Probabilistic verification]]
   - [[Special diagrams]]
   - [[Plotting options]]
+  - [[Subsetting data]]
   - [[More about maps]]
   - [[Anomaly scores]]
   - [[Arranging my own data]]
