@@ -84,7 +84,7 @@ For map plots in particular, it can be useful to have text annotations next to e
 
 .. code-block:: bash
 
-   verif raw.nc -m mae -type map -a -latrange 59,61 -lonrange 5,8 -maptype simple
+   verif raw.nc -m mae -type map -latrange 59,61 -lonrange 5,8 -maptype simple -a
 
 [[images/annotate_map.png]]
 
