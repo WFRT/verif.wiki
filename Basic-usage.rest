@@ -52,25 +52,6 @@ By default, the average is taken when aggregating data across dimensions. Howeve
 
 Note that not every metric supports this option.
 
-Subsetting data
----------------
-
-The dataset contains many locations, lead-times, and forecast dates. Statistics can be computed on a subset, by using the -l, -o, and -d options:
-
-.. code-block:: bash
-
-   verif raw.nc cal.nc -m obsfcst -l 18700
-   verif raw.nc cal.nc -m obsfcst -o 12,18,36
-   verif raw.nc cal.nc -m obsfcst -d 20160101:20161031
-
-The first line selects only data for the location with an id of 18700 (which happens to the official station of the Norwegian Meteorological Institute in Oslo). The second selects lead-times 12, 18 and 36 (in this case these two lead-times represent precipitation during the daytime only). The third selects forecast dates in October 2016. Lists of numbers can be created by separating numbers with commas and ranges of numbers using colons. The colons follow MATLAB syntax, such as <start>:<end> and <start>:<step>:<end> where 0:3:13 would yield 0,3,6,9,12. Commas and colons can be used together (i.e. 1,3:5,9 would yield 1,3,4,5,9).
-
-Other subsetting options include -latrange, -lonrange -elevrange. For example the following would only select locations on the West coast of Norway at altitudes below 50 meters:
-
-.. code-block:: bash
-
-   verif raw.nc cal.nc -m obsfcst -latrange 50,70 -lonrange 4,6 -elevrange 0,50
-
 Plotting on maps
 ----------------
 
