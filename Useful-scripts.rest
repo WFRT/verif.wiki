@@ -37,3 +37,5 @@ As a work around, you can use the ens2prob.py script, which will generate the CD
 .. code-block:: bash
 
    python scripts/ens2prob.py ensfile.nc probfile.nc -r 0:10 -q 0.1:0.1:0.9
+
+To use this script, your input file must contain ensemble information (see [[instructions|https://github.com/WFRT/verif/wiki/Arranging-my-own-data]]).
