@@ -56,7 +56,7 @@ variables, and attributes are understood by Verif:
       ensemble = 21;
       threshold = 11;
       quantile = 11;
-      member = 5;
+      ensemble_member = 5;
    variables:
       int time(time);                                   // Valid time of forecast initialization in
                                                         // number of seconds since 1970-01-01 00:00:00 +00:00
@@ -64,6 +64,7 @@ variables, and attributes are understood by Verif:
       int location(location);                           // Id for each station location
       float threshold(threshold);
       float quantile(quantile);                         // Numbers between 0 and 1
+      int ensemble_member(ensemble_member);             // Ensemble member number
       float lat(location);                              // Decimal degrees latitude
       float lon(location);                              // Decimal degrees longitude
       float altitude(location);                         // Altitude in meters
@@ -73,7 +74,7 @@ variables, and attributes are understood by Verif:
       float pdf(time, leadtime, location, threshold);   // Probability density at threshold
       float x(time, leadtime, location, quantile);      // Threshold corresponding to quantile
       float pit(time, leadtime, location);              // CDF for threshold=observation
-      float ensemble(time, leadtime, location, member); // Ensemble forecasts
+      float ensemble(time, leadtime, location, ensemble_member); // Ensemble forecasts
 
    // global attributes:
       : long_name = "Temperature";                      // Used to label axes in plots
