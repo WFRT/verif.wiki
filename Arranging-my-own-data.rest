@@ -27,6 +27,7 @@ recognized:
 * fcst (deterministic forecast)
 * p<number> (cumulative probability for a specific threshold, e.g. p10 is the CDF at 10 degrees)
 * q<number> (temperature for a specific quantile e.g. q0.1 is the 0.1 quantile)
+* e<number> (temperature for a specific ensemble member e.g. e0 is the forecast for ensemble member 0)
 
 Either 'date' or 'unixtime' can be supplied. obs and fcst are the only required columns. Note that
 the file will likely have many rows with repeated values of leadtime/location/lat/lon/altitude. If
