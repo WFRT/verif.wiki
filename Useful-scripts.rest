@@ -26,3 +26,14 @@ Converts observations and forecasts into weather windows: A window is the length
 .. code-block:: bash
 
    python scripts/window.py file.nc window_file.nc -r 0.5
+
+Compute probabilistic information from ensemble
+-----------------------------------------------
+
+The Verif input file format supports ensemble information (i.e. forecasts for different ensemble members). However, verif itself does currently not support computing probabilistic information (such as CDF for a given threshold) based on the ensemble information.
+
+As a work around, you can use the ens2prob.py script, which will generate the CDF information that Verif needs for plots such as the reliability diagram:
+
+.. code-block:: bash
+
+   python scripts/ens2prob.py ensfile.nc probfile.nc -r 0:10 -q 0.1:0.1:0.9
