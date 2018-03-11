@@ -1,3 +1,5 @@
+The Verif input file formats support deterministic, probabilistic and ensemble forecast. Note that as of version 1.1.0, ensemble information is not actively used Verif (but might in the future). To use ensemble information, see the [[useful scripts|Useful-scripts]] page.
+
 Text-based input
 ----------------
 
