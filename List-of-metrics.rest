@@ -79,7 +79,6 @@ on what variables are available in the input files.
 ``-m error``            Decomposition of RMSE into systematic and unsystematic components
 ``-m freq``             Show frequency distribution of obs and fcst
 ``-m igncontrib``       Shows how much each probability issued contributes to total ignorance
-``-m impact``           Compares two forecast inputs and shows where the improvements come from
 ``-m invreliability``   Reliability diagram for a specified quantile
 ``-m marginal``         Marginal distribution for a specified threshold
 ``-m meteo``            Show forecasts and obs in a meteogram
