@@ -8,7 +8,7 @@ One way to overcome this issue is to compute the anomaly correlation. This is do
 
 This produces the image on the right. Compare this to the image on the left, which is the standard correlation.
 
-[[images/anomcorr.png]]
+[[images/anomcorr0.png]]
 
 This option can be combined with most metrics, however for many, such as MAE, it will have no effect, since both forecast and observations have the same value subtracted. Only metrics that are dependent on the full distribution of values will be affected by ``-c``.
 
