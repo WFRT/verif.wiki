@@ -6,9 +6,9 @@ The impact diagram is invoked by the ``-type impact`` option. It is applied to w
 
    verif raw.nc cal.nc -m mae -type impact -sp -r 0:0.5:10
 
-To show the impact on a map use:
-
 [[images/impact.png]]
+
+To show the impact on a map use:
 
 .. code-block:: bash
 
