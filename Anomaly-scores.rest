@@ -6,6 +6,8 @@ One way to overcome this issue is to compute the anomaly correlation. This is do
 
   verif raw.nc cal -m corr -c clim.nc
 
+[[images/corr.png]][images/anomcorr.png]]
+
 This option can be combined with most metrics, however for many, such as MAE, it will have no effect, since both forecast and observations have the same value subtracted. Only metrics that are dependent on the full distribution of values will be affected by ``-c``.
 
 The ETS can also be combined with this option and will show the skill of a system predicting deviations from climatology:
