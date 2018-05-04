@@ -7,4 +7,12 @@ When a forecast system is upgraded (i.e. better models or better post-processing
 
    verif raw.nc cal.nc -m mae -type impact -sp -r 0:0.5:10
 
+To show the impact on a map use:
+
 [[images/impact.png]]
+
+.. code-block:: bash
+
+   verif raw.nc cal.nc -m mae -type mapimpact -maptype simple
+
+[[images/mapimpact.png]]
