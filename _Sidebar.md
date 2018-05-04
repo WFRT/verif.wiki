@@ -9,6 +9,8 @@
   - [[Plotting options]]
   - [[Subsetting data]]
   - [[More about maps]]
+  - [[Rank plots]]
+  - [[Impact plots]]
   - [[Anomaly scores]]
   - [[Arranging my own data]]
   - [[List of metrics]]
