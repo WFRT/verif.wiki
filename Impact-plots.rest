@@ -5,6 +5,6 @@ When a forecast system is upgraded (i.e. better models or better post-processing
 
 .. code-block:: bash
 
-   verif raw.nc cal.nc -m impact sp -r 0:0.5:10
+   verif raw.nc cal.nc -m mae -type impact -sp -r 0:0.5:10
 
 [[images/impact.png]]
