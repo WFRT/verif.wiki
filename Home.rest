@@ -5,7 +5,7 @@ The program reads files with observations and forecasts in a specific format (se
 About the tutorial
 ------------------
 
-This tutorial will cover many of Verif's 80 metrics/diagrams and 60 command-line options. The tutorial will not focus on the motivation behind each metric. For this, we recommend reading the following excellent resource for learning more about verification: [[WWRP/WGNE Joint Working Group on Forecast Verification Research website|http://www.cawcr.gov.au/projects/verification/]]. Verif supports many of the metrics found on that webpage.
+This tutorial will cover many of Verif's 80 metrics/diagrams and 60 command-line options. The tutorial will not focus on the motivation behind each metric. For this, we recommend reading the following excellent resource on forecast verification: [[WWRP/WGNE Joint Working Group on Forecast Verification Research website|http://www.cawcr.gov.au/projects/verification/]]. Verif supports many of the metrics found on that webpage.
 
 Example dataset
 -------------------------
