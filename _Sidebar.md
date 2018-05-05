@@ -13,6 +13,7 @@
   - [[Impact plots]]
   - [[Anomaly scores]]
   - [[Arranging my own data]]
+  - [[Using multiple input files]]
   - [[List of metrics]]
 * [[Examples]]
 * Other
