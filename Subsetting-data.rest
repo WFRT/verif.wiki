@@ -11,7 +11,7 @@ Use the ``-l`` option to select a subset of stations:
 
 This command selects only data for the location with an id of 18700 (which happens to the official station of the Norwegian Meteorological Institute in Oslo). 
 
-Other subsetting options include -latrange, -lonrange -elevrange. For example the following would only select locations on the West coast of Norway at altitudes below 50 meters:
+Other subsetting options include ``-latrange``, ``-lonrange``, and ``-elevrange``. For example the following would only select locations on the West coast of Norway at altitudes below 50 meters:
 
 .. code-block:: bash
 
