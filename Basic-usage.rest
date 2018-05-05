@@ -63,7 +63,7 @@ By default, the average is taken when aggregating data across dimensions. Howeve
    verif raw.nc cal.nc -m obsfcst -agg max -x location
    verif raw.nc cal.nc -m obsfcst -agg std -x month
 
-Note that not every metric supports this option. For example, ``-m corr`` does not support this as there is no natural way that an aggregator can be used for correlation.
+Note that not every metric supports this option. For example, ``-m corr`` does not support this as there is no natural way that an aggregator can be used in the calculation of correlation.
 
 Plotting on maps
 ----------------
