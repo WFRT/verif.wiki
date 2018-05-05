@@ -31,13 +31,26 @@ Verif can aggregate the values across these other dimensions, such as:
 .. code-block:: bash
 
    verif raw.nc cal.nc -m obsfcst -x date
-   verif raw.nc cal.nc -m obsfcst -x week
-   verif raw.nc cal.nc -m obsfcst -x month
+   verif raw.nc cal.nc -m obsfcst -x leadtime
    verif raw.nc cal.nc -m obsfcst -x location
    verif raw.nc cal.nc -m obsfcst -x lat
+   verif raw.nc cal.nc -m obsfcst -x lon
+   verif raw.nc cal.nc -m obsfcst -x elev
    verif raw.nc cal.nc -m obsfcst -x no
 
-For example, if -x date is selected, then the average observation is computed across all lead-times and locations separately for each forecast initialization date. The option -x no specifies no aggregation dimension, meaning that all values are aggregated into one number. The plot turns into a bar graph, with one bar for each input.
+For example, if -x date is selected, then the average observation is computed across all lead-times and locations separately for each forecast initialization date. The default dimension is ``-x leadtime``. The option -x no specifies no aggregation dimension, meaning that all values are aggregated into one number. The plot turns into a bar graph, with one bar for each input.
+
+The date dimension can be further aggregated by averaging all dates within (for example) each week:
+
+.. code-block:: bash
+
+   verif raw.nc cal.nc -m obsfcst -x timeofday
+   verif raw.nc cal.nc -m obsfcst -x day
+   verif raw.nc cal.nc -m obsfcst -x week
+   verif raw.nc cal.nc -m obsfcst -x month
+   verif raw.nc cal.nc -m obsfcst -x year
+
+``-x timeofday`` slices the dataset based on what time of day each forecast was initialized on (not the time of day the forecast was valid for).
 
 Specifying aggregating function
 -------------------------------
