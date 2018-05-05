@@ -1,4 +1,4 @@
-Verif can compute verification statistics on a subset of the full dataset. 
+By default, Verif uses all dates, leadtimes, and locations when computing a score. However, statistics on subsets of the full dataset can also be done.
 
 Subsetting locations
 --------------------
