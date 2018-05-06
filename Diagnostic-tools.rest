@@ -12,4 +12,4 @@ The bias metric (``-m bias``) shows the aggregated difference between forecast a
 
 [[images/bias_diff.png]]
 
-The right figure shows that the calibrated file has forecasts with variability that is close to the observed, whereas the raw does not.
+The right figure shows that the calibrated file has forecasts with variability that is close to the observed, whereas the raw has too little variability.
