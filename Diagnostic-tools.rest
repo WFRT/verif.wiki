@@ -1,0 +1,13 @@
+Verif can be used to diagnose 
+
+Bias vs diff
+------------
+
+The bias metric (``-m bias``) shows the aggregated difference between forecast and observations. The statistic difference metric (``-m diff``) shows the difference in aggregated statistics. This can be useful to find if the forecasts have the same variance, minimum, maximum, range, etc as the observations:
+
+.. code-block:: bash
+
+   verif raw.nc cal.nc -m bias -agg std
+   verif raw.nc cal.nc -m diff -agg std
+
+[[images/bias_diff.png]]
