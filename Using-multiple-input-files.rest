@@ -1,7 +1,3 @@
 The tutorial uses two input files, each of which contain information about locations, dates, and leadtimes. They both also contain observations, which should be the same.
 
 When Verif loads the two files, it eliminates locations, dates, and leadtimes that are not common to both files. This is to ensure that the comparison is fair. Otherwise, one input could potentially receive a better score because it included certain locations or dates that are easier to forecast.
-
-How are observations treated?
------------------------------
-
