@@ -11,3 +11,5 @@ The bias metric (``-m bias``) shows the aggregated difference between forecast a
    verif raw.nc cal.nc -m diff -agg std
 
 [[images/bias_diff.png]]
+
+The right figure shows that the calibrated file has forecasts with variability that is close to the observed, whereas the raw does not.
