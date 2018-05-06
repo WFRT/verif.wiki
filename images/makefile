@@ -4,7 +4,7 @@ F=$(RAW) $(CAL)
 EXT=png
 OPT=-dpi 75
 
-obsfcst2.png:
+obsfcst2.$(EXT):
 	verif $(F) -m obsfcst -f $@
 
 hit.$(EXT):
@@ -36,9 +36,6 @@ qq.$(EXT):
 
 cond.$(EXT):
 	verif $(F) -m cond -sp -f $@ $(OPT) -r 0:10,12:2:20,25,30
-
-impact.$(EXT):
-	verif $(F) -m impact -sp -f $@ $(OPT) -r 0:0.5:10
 
 economic.$(EXT):
 	verif $(F) -m economicvalue -f $@ $(OPT) -r 2
@@ -96,3 +93,34 @@ map_colors.$(EXT):
 
 map_basemap.$(EXT):
 	verif $(F) -m mbias -type map -maptype sat -clim 0,2 -f $@ $(OPT) -fs 16,8
+
+clim.nc: $(RAW)
+	pointpp $(RAW) -m clim -o $@ -loc -lt
+
+annotate_map.$(EXT):
+	verif $(RAW) -m mae -type map -a -f $@ $(OPT) -latrange 59,61 -lonrange 5,8 -maptype simple
+
+annotate.$(EXT):
+	verif $(F) -m mae -a -f $@ $(OPT)
+
+impact.$(EXT):
+	verif $(F) -m mae -type impact -f $@ $(OPT) -r 0:25
+
+mapimpact.$(EXT):
+	verif $(F) -m mae -type mapimpact -f $@ $(OPT) -maptype simple
+
+rank.$(EXT):
+	verif $(F) -m corr -type rank -f $@ $(OPT) -x all -tickfs 10 -titlefs 10
+
+maprank.$(EXT):
+	verif $(F) -m corr -type maprank -f $@ $(OPT) -maptype simple
+
+anomcorr0.$(EXT): clim.nc
+	verif $(F) -m corr -f anomcorr.$(EXT) $(OPT) -c clim.nc
+	convert +append corr.$(EXT) anomcorr.$(EXT) $@
+
+bias_diff.$(EXT):
+	verif $(F) -m bias -agg std -f bias0.$(EXT) $(OPT)
+	verif $(F) -m diff -agg std -f diff0.$(EXT) $(OPT)
+	convert +append bias0.$(EXT) diff0.$(EXT) $@
+
