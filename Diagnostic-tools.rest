@@ -3,7 +3,7 @@ Verif can be used to diagnose
 Bias vs diff
 ------------
 
-The bias metric (``-m bias``) shows the aggregated difference between forecast and observations. The statistic difference metric (``-m diff``) shows the difference in aggregated statistics. This can be useful to find if the forecasts have the same variance, minimum, maximum, range, etc as the observations:
+The bias metric (``-m bias``) shows the aggregated difference between forecast and observations. The statistic difference metric (``-m diff``) shows the difference in aggregated statistics. This can be useful to find if the forecasts have the same variance, minimum, maximum, range, etc as the observations. The following shows the standard deviation of the bias on the left and the difference of the standard deviation on the right:
 
 .. code-block:: bash
 
