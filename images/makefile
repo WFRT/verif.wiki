@@ -127,3 +127,5 @@ bias_diff.$(EXT):
 ratio.$(EXT):
 	verif $(F) -m ratio -agg variance -f ratio.$(EXT) $(OPT)
 
+freq2.$(EXT):
+	verif $(F) -m freq -f freq2.$(EXT) -r 0,0.00001,1:10 -b =within $(OPT)
