@@ -14,7 +14,7 @@
   - [[Anomaly scores]]
   - [[Distribution differences]]
   - [[Arranging my own data]]
-  - [[Using multiple input files]]
+  - [[Fair comparisons]]
   - [[List of metrics]]
 * Other
   - [[Useful scripts]]
