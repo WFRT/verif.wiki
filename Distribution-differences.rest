@@ -1,4 +1,4 @@
-The ``-m diff`` and ``-m ratio`` metrics can be used to compare the observed and forecasted aggregation statistics.
+The ``-m diff`` and ``-m ratio`` metrics can be used to compare the observed and forecasted aggregation statistics. Any aggregator (i.e. mean, median, min, max, std, variance, etc) can be used.
 
 Bias vs diff
 ------------
