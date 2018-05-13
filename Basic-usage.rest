@@ -56,13 +56,20 @@ Specifying aggregating function
 -------------------------------
 
 By default, the average is taken when aggregating data across dimensions, however Verif supports the following aggregators:
+
 - mean
 - median
 - min
 - max
 - std (standard deviation)
 - variance
-- quantiles
+- absmean (absolute value of the mean)
+- meanabs (mean value of absolute values)
+- range (max minus min)
+- sum
+- count (number of valid points)
+- iqr (inter quartile range)
+- quantile (specified by a number between 0 and 1)
 
 The aggregator will work in combination with the specified dimension (``-x``). Some examples are:
 
