@@ -1,4 +1,4 @@
-Verif can be used to diagnose 
+The ``-m diff`` and ``-m ratio`` metrics can be used to compare the observed and forecasted aggregation statistics.
 
 Bias vs diff
 ------------
@@ -13,3 +13,4 @@ The bias metric (``-m bias``) shows the aggregated difference between forecast a
 [[images/bias_diff.png]]
 
 The right figure shows that the calibrated file has forecasts with variability that is close to the observed, whereas the raw has too little variability.
+
