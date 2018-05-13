@@ -12,7 +12,7 @@
   - [[Rank plots]]
   - [[Impact plots]]
   - [[Anomaly scores]]
-  - [[Comparison of distribution]]
+  - [[Distribution differences]]
   - [[Arranging my own data]]
   - [[Using multiple input files]]
   - [[List of metrics]]
