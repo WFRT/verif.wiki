@@ -11,8 +11,8 @@ New features
 - Added ``-type rank``, ``-type impact``, and ``-type mapimpact``
 - Added -obsrange to subset based on observed values
 
-New metrics
-------------
+New metrics/diagrams
+--------------------
 - ``-m autocorr`` to show autocorrelation of error in space or time
 - ``-m fss`` to show fractions skill score
 - ``-m pithistslope`` to show slope of the pit histogram
