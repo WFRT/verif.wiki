@@ -14,3 +14,12 @@ The bias metric (``-m bias``) shows the aggregated difference between forecast a
 
 The right figure shows that the calibrated file has forecasts with variability that is close to the observed, whereas the raw has too little variability.
 
+Ratio
+-----
+``-m ratio`` shows the ratio of aggregated statistics, that is aggregator(fcst) / aggregator(obs). To see if the forecasts have the same variance as the observations, use:
+
+.. code-block:: bash
+
+   verif raw.nc cal.nc -m ratio -agg variance
+
+[[images/ratio.png]]
