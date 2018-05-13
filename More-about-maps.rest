@@ -24,7 +24,7 @@ To add a background map, use ``-maptype``. Use -maptype simple to add coastline,
 
 [[images/map_basemap.png]]
 
-Projection (v1.1.0)
+Projection (v1.1)
 -------------------
 
 To change the projection, a proj4_ string can be supplied:
