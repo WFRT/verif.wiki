@@ -17,10 +17,10 @@
   - [[Using multiple input files]]
   - [[List of metrics]]
 * Other
-  - [[Tab completion]]
-  - [[Using Verif with R]]
   - [[Useful scripts]]
   - [[Using Verif as a module]]
+  - [[Using Verif with R]]
+  - [[Tab completion]]
   - [[Developer notes]]
 * Change log
   - [[Version 1.1]]
