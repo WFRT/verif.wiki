@@ -46,7 +46,7 @@ Forecast systems can initialize the forecast multiple times a day. To subset bas
 
 The example data only has one initialization hour (0), so this has no effect in this case.
 
-Subsetting based on observed values (v1.1.0)
+Subsetting based on observed values (v1.1)
 --------------------------------------------
 
 .. code-block:: bash
