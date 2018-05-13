@@ -124,3 +124,6 @@ bias_diff.$(EXT):
 	verif $(F) -m diff -agg std -f diff0.$(EXT) $(OPT)
 	convert +append bias0.$(EXT) diff0.$(EXT) $@
 
+ratio.$(EXT):
+	verif $(F) -m ratio -agg variance -f ratio.$(EXT) $(OPT)
+
