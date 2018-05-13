@@ -14,6 +14,7 @@ New features
 New metrics/diagrams
 --------------------
 - ``-m autocorr`` to show autocorrelation of error in space or time
+- ``-m diff`` to show difference in aggregated statistics
 - ``-m fss`` to show fractions skill score
 - ``-m pithistslope`` to show slope of the pit histogram
 - ``-m pithistshape`` to show the shape of the pit histogram (e.g. U-shape)
