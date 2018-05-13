@@ -16,7 +16,6 @@
   - [[Arranging my own data]]
   - [[Using multiple input files]]
   - [[List of metrics]]
-* [[Examples]]
 * Other
   - [[Tab completion]]
   - [[Using Verif with R]]
