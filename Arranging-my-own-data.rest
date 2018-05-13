@@ -1,4 +1,4 @@
-The Verif input file formats support deterministic, probabilistic and ensemble forecast. Note that as of version 1.1.0, ensemble information is not actively used in Verif (but might in the future). To convert the ensemble forecasts to probabilistic forecasts, see the [[useful scripts|Useful-scripts]] page.
+The Verif input file formats support deterministic, probabilistic and ensemble forecast. Note that as of version 1.1, ensemble information is not actively used in Verif (but might in the future). To convert the ensemble forecasts to probabilistic forecasts, see the [[useful scripts|Useful-scripts]] page.
 
 Text-based input
 ----------------
@@ -20,6 +20,7 @@ recognized:
 
 * date (forecast initialization date in YYYYMMDD)
 * unixtime (forecast initialization time in seconds since 1970-01-01 00:00:00 +00:00)
+* hour (forecast initialization hour, available in v1.1)
 * leadtime (forecast lead time in hours)
 * location (station identifier)
 * lat (in degrees)
