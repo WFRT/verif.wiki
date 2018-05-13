@@ -55,15 +55,24 @@ The date dimension can be further aggregated by averaging all dates within (for 
 Specifying aggregating function
 -------------------------------
 
-By default, the average is taken when aggregating data across dimensions. However, many other functions are available:
+By default, the average is taken when aggregating data across dimensions, however Verif supports the following aggregators:
+- mean
+- median
+- min
+- max
+- std (standard deviation)
+- variance
+- quantiles
+
+The aggregator will work in combination with the specified dimension (``-x``). Some examples are:
 
 .. code-block:: bash
 
    verif raw.nc cal.nc -m obsfcst -agg median
    verif raw.nc cal.nc -m obsfcst -agg max -x location
-   verif raw.nc cal.nc -m obsfcst -agg std -x month
+   verif raw.nc cal.nc -m obsfcst -agg 0.9 -x month
 
-Note that not every metric supports this option. For example, ``-m corr`` does not support this as there is no natural way that an aggregator can be used in the calculation of correlation.
+Quantiles are specified by using any number between 0 and 1, as in the example above. Note that not every metric supports this option. For example, ``-m corr`` does not support this as there is no natural way that an aggregator can be used in the calculation of correlation.
 
 Plotting on maps
 ----------------
