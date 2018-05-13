@@ -95,6 +95,6 @@ The continuous ranked probability score can be computed in two ways.
 
    verif file.nc -m crps
 
-Any name can be used for these pre-computed fields, but it has to match the name used after ``-m``.
+Any name can be used for these pre-computed fields, but it has to match the name used after ``-m`` and it cannot be the name of an existing metric (e.g. rmse).
 
 2. Use the Brier score for multiple thresholds. 
