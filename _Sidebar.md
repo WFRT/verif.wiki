@@ -21,7 +21,6 @@
   - [[Using Verif with R]]
   - [[Useful scripts]]
   - [[Using Verif as a module]]
-* Developing
   - [[Developer notes]]
 * Change log
   - [[Version 1.1]]
