@@ -1,4 +1,4 @@
-The -type map option introduced earlier has several useful options.
+The ``-type map`` option introduced earlier has several useful options.
 
 Colors
 ------
