@@ -45,7 +45,7 @@ For compatibility reason, 'offset' can be used instead of 'leadtime', 'id instea
 NetCDF-based input
 ------------------
 
-For larger datasets, the files in NetCDF are much quicker to read. The following dimensions,
+For larger datasets, the files in NetCDF are much quicker to read. If you have existing text files, you can either rewrite them into NetCDF or use this conversion [[script|Useful Scripts]]. The following dimensions,
 variables, and attributes are understood by Verif:
 
 .. code-block:: bash
