@@ -1,4 +1,4 @@
-[Under development]
+This version is under development. To test it, check out the master branch.
 
 New features
 ------------
