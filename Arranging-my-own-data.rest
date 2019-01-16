@@ -28,6 +28,7 @@ recognized:
 * altitude (in meters)
 * obs (observations)
 * fcst (deterministic forecast)
+* pit (probability integral transform values. This is the forecast cumulative probability corresponding to the observation)
 * p<number> (cumulative probability for a specific threshold, e.g. p10 is the CDF at 10 degrees)
 * q<number> (temperature for a specific quantile e.g. q0.1 is the 0.1 quantile)
 * e<number> (temperature for a specific ensemble member e.g. e0 is the forecast for ensemble member 0)
