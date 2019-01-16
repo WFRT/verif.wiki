@@ -50,7 +50,7 @@ The Taylor diagram combines information about correlation, standard error, and R
 
 [[images/taylor.png]]
 
-When multiple points are plotted (for example one for each leadtime), then the variances are normalized to 1, so that only one observation point needs to be drawn.
+By default, one point is shown for each input, which is calculated by aggregating all data. To show points for different leadtimes use ``-x leadtime`` (any other ``-x`` can also be used). When multiple points are plotted, then the variances are normalized to 1, so that only one observation point needs to be drawn.
 
 Performance diagram
 -------------------
