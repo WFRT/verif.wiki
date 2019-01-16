@@ -31,7 +31,7 @@ Interval types
 --------------
 For these scores the default is to define an event as exceeding a threshold (X > threshold). The -b option can be used to define how events are defined. Using ``-b below`` means that event occurs if the observation is below the threshold (effectively interchanging hit with correct rejection and false alarm with miss in the image above). Other options are ``-b below=`` (X <= threshold) and ``-b above=`` (X >= threshold). The default is ``-b above``.
 
-For metrics that have multiple thresholds, -b within forces Verif to consider the region between each consecutive pair as an event. Notice that the points on the graphs are now plotted in the middle of each bin, instead of at each threshold. -b =within means (lower <= X < upper) and -b within= and -b =within= are also defined.
+For metrics that have multiple thresholds, ``-b within`` forces Verif to consider the region between each consecutive pair as an event. Notice that the points on the graphs are now plotted in the middle of each bin, instead of at each threshold. ``-b =within`` means (lower <= X < upper) and ``-b within=`` and ``-b =within=`` are also defined.
 
 .. code-block:: bash
 
