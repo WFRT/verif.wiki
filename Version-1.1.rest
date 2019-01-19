@@ -19,7 +19,7 @@ New metrics/diagrams
 - ``-m fss`` to show fractions skill score
 - ``-m pithistslope`` to show slope of the pit histogram
 - ``-m pithistshape`` to show the shape of the pit histogram (e.g. U-shape)
-- ``-m ratio`` to show difference in aggregated statistics
+- ``-m ratio`` to show ratio of aggregated statistics
 
 Changes to metrics
 ------------------
