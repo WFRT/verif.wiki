@@ -6,7 +6,7 @@ Verif is a command-line tool, which is run as follows:
    
 where **files** refer to one or more [[specially formatted input files|Arranging-my-own-data]] with forecast and observation data, **metric** is one of over 80 verification metrics and diagrams, and **options** are a combination of over 50 different flags that modify the output plot.
 
-The first diagram we will look at is -m obsfcst, which graphs observations and forecasts together. By default, this is shown as a function of lead-time where data is averaged across all locations and forecast dates.
+The first diagram we will look at is ``-m obsfcst``, which graphs observations and forecasts together. By default, this is shown as a function of lead-time where data is averaged across all locations and forecast dates.
 
 .. code-block:: bash
 
@@ -38,7 +38,7 @@ Verif can aggregate the values across these other dimensions, such as:
    verif raw.nc cal.nc -m obsfcst -x elev
    verif raw.nc cal.nc -m obsfcst -x no
 
-For example, if -x date is selected, then the average observation is computed across all lead-times and locations separately for each forecast initialization date. The default dimension is ``-x leadtime``. The option -x no specifies no aggregation dimension, meaning that all values are aggregated into one number. The plot turns into a bar graph, with one bar for each input.
+For example, if ``-x date`` is selected, then the average observation is computed across all lead-times and locations separately for each forecast initialization date. The default dimension is ``-x leadtime``. The option ``-x no`` specifies no aggregation dimension, meaning that all values are aggregated into one number. The plot turns into a bar graph, with one bar for each input.
 
 The date dimension can be further aggregated by averaging all dates within (for example) each week:
 
