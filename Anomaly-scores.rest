@@ -20,7 +20,7 @@ The ETS can also be combined with this option and will show the skill of a syste
 
 Creating climatology files
 --------------------------
-The climatology file looks just like a forecast file, with the same time, leadtime, and location dimensions. For each time, leadtime, and location, all observations that are relevant are averaged. Typically this is done separately for each leadtime and location and by using a window of times (e.g. a month).
+The climatology file looks just like a forecast file, with the same time, leadtime, and location dimensions and containing the climatology in the forecast field. For each time, leadtime, and location, all observations that are relevant are averaged. Typically this is done separately for each leadtime and location and by using a window of times (e.g. a month).
 
 Alternatively, check out `pointpp <https://github.com/metno/pointpp>`_, which creates these types of files for you:
 
