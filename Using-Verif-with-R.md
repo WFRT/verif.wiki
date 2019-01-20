@@ -1,1 +1,3 @@
 ``verif`` does not have an interface in R, however R can be used to generate the input data needed by ``verif``. An efficient workflow is to create statistical models using the ``gamlss`` package in R, and then using the supplied functions in ``./scripts/gamlss2verif.R`` to convert the statistical model to Netcdf files readable by ``verif``.
+
+Check out ``./scripts/run_gamlss_example.R`` for an example of how it works.
