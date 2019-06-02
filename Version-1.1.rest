@@ -1,5 +1,13 @@
 This version is under development. To test it, check out the master branch.
 
+Changes to command-line options
+-------------------------------
+- ``-ls`` no longer accepts marker specification, e.g. o-. Markers must be specified separately using -ma (e.g. ``-ls - -ma o``).
+
+Changes to metrics
+------------------
+- Renamed ``-m pitdev`` to ``-m pithistdev``
+
 New features
 ------------
 - Support for reading OpenDAP files, meaning that verif can read files directly from a remote server supporting OpenDAP (for example `thredds <https://www.unidata.ucar.edu/software/thredds/current/tds/>`_).
@@ -13,10 +21,6 @@ New features
 - Accept vector input for ``-ms`` and ``-lw`` 
 - Added python 3.7 support (thanks to @tommz9)
 
-Changes to command-line options
--------------------------------
-- ``-ls`` no longer accepts marker specification, e.g. o-. Markers must be specified separately using -ma (e.g. ``-ls - -ma o``).
-
 New metrics/diagrams
 --------------------
 - ``-m autocorr`` to show autocorrelation of error in space or time
@@ -25,7 +29,3 @@ New metrics/diagrams
 - ``-m pithistslope`` to show slope of the pit histogram
 - ``-m pithistshape`` to show the shape of the pit histogram (e.g. U-shape)
 - ``-m ratio`` to show ratio of aggregated statistics
-
-Changes to metrics
-------------------
-- Renamed ``-m pitdev`` to ``-m pithistdev``
