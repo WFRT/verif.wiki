@@ -10,8 +10,12 @@ New features
 - Allow subsetting of forecasts initialized at certain times of the day (``-tod``)
 - Added ``-type rank``, ``-type impact``, and ``-type mapimpact``
 - Added ``-obsrange`` to subset based on observed values
-- Accept vector input for -ms and -lw 
+- Accept vector input for ``-ms`` and ``-lw`` 
 - Added python 3.7 support (thanks to @tommz9)
+
+Changes to command-line options
+-------------------------------
+- ``-ls`` no longer accepts marker specification, e.g. o-. Markers must be specified separately using -ma (e.g. ``-ls - -ma o``).
 
 New metrics/diagrams
 --------------------
