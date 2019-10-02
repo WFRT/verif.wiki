@@ -1,5 +1,3 @@
-[Available soon in v1.1]
-
 In some cases, aggregate forecast errors are dominated by a few poor forecasts. A good forecast system should be good a high percentage of times. It should also be better for a majority of locations. To assess how often one forecast system is better than the other, use the ``-type rank`` option. The following shows the frequency that each system is best for different dimensions:
 
 .. code-block:: bash
