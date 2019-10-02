@@ -20,7 +20,7 @@ recognized:
 
 * date (forecast initialization date in YYYYMMDD)
 * unixtime (forecast initialization time in seconds since 1970-01-01 00:00:00 +00:00)
-* hour (forecast initialization hour, available in v1.1)
+* hour (forecast initialization hour)
 * leadtime (forecast lead time in hours)
 * location (station identifier)
 * lat (in degrees)
