@@ -11,6 +11,7 @@ New features
 - Added ``-type rank``, ``-type impact``, and ``-type mapimpact``
 - Added ``-obsrange`` to subset based on observed values
 - Accept vector input for ``-ms`` and ``-lw`` 
+- Allow quantiles and threshold fields to be used as fcst or obs.
 - Added python 3.7 support (thanks to `@tommz9 <https://github.com/tommz9>`_)
 
 Changes to command-line options
