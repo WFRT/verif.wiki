@@ -2,6 +2,7 @@ This version was released October 2, 2019.
 
 New features
 ------------
+- Added python 3.7 support (thanks to `@tommz9 <https://github.com/tommz9>`_)
 - Support for reading OpenDAP files, meaning that verif can read files directly from a remote server supporting OpenDAP (for example `thredds <https://www.unidata.ucar.edu/software/thredds/current/tds/>`_).
 - Read arbitrary fields (such as pre-computed CRPS) from file
 - Added axes: ``-x leadtimeday``, ``-x timeofday``, ``-x dayofyear``, ``-x monthofyear``, ``-x dayofmonth``, ``-x day``
@@ -14,7 +15,6 @@ New features
 - Allow quantiles and threshold fields to be used as fcst or obs.
 - ``-m diff`` can be used to show the difference in `aggregated statistics <https://github.com/WFRT/verif/wiki/Distribution-differences>`_.
 - Added ``-m ratio`` to show the ratio of aggregated statistics.
-- Added python 3.7 support (thanks to `@tommz9 <https://github.com/tommz9>`_)
 
 Changes to command-line options
 -------------------------------
