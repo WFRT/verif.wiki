@@ -12,6 +12,8 @@ New features
 - Added ``-obsrange`` to subset based on observed values
 - Accept vector input for ``-ms`` and ``-lw`` 
 - Allow quantiles and threshold fields to be used as fcst or obs.
+- ``-m diff`` can be used to show the difference in aggregated statistics.
+- Added ``-m ratio`` to show the ratio of aggregated statistics.
 - Added python 3.7 support (thanks to `@tommz9 <https://github.com/tommz9>`_)
 
 Changes to command-line options
