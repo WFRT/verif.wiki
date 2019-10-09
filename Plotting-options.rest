@@ -12,6 +12,10 @@ The entries in the legend are by default set to the filename of the input files.
 The legend strings provided will be applied to the files in the order they are listed.
 
 Other legend-specific options are -legloc and -legfs, which sets where on the graph to place the legend and what font-size to use respectively.
+Axis labels
+-----------
+
+To override the default axes labels, use -xlabel and -ylabel. To set the label on the colorbar when -type map is used, use -clabel.
 
 Axis limits
 -----------
@@ -29,6 +33,17 @@ To set the x-axis limits when the x-axis is a date, use the YYYYMMDD format for 
 .. code-block:: bash
 
    verif raw.nc cal.nc -m obsfcst -x time -xlim 20161101,20161130
+
+Axis ticks
+----------
+
+To override the default placements of ticks on the x and y-axis, use -xticks and -yticks respectively:
+
+.. code-block:: bash
+
+   verif raw.nc cal.nc -m obsfcst -xticks 1:5,11,20
+
+As with -xlim, use the YYYYMMDD format for specifying ticks on date axes.
 
 Line colors, styles, and markers
 --------------------------------
@@ -66,22 +81,6 @@ There are three types of font sizes that can be specified:
 .. code-block:: bash
 
    verif raw.nc cal.nc -m obsfcst -legfs 20 -labfs 8 -tickfs 15
-
-Axis labels
------------
-
-To override the default axes labels, use -xlabel and -ylabel. To set the label on the colorbar when -type map is used, use -clabel.
-
-Axis ticks
-----------
-
-To override the default placements of ticks on the x and y-axis, use -xticks and -yticks respectively:
-
-.. code-block:: bash
-
-   verif raw.nc cal.nc -m obsfcst -xticks 1:5,11,20
-
-As with -xlim, use the YYYYMMDD format for specifying ticks on date axes.
 
 Annotations
 -----------
