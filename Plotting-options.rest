@@ -43,7 +43,7 @@ The lines are cycled through a set of predefined colors and styles. These can be
 
 Colors can be specified by name, a red/green/blue triplet, or a number between 0 and 1 (gives various shades of grey).
 
-For line styles, ``-`` (solid), ``--`` (dashed), ``-.`` (dot dashed), and ``:`` (dotted) are supported. Use ``None`` to specify no line.
+For line styles, ``-`` (solid), ``--`` (dashed), ``-.`` (dot dashed), ``:`` (dotted), and ``None`` (no line) are supported.
 
 Commonly used markers include ``o`` (circle),``s`` (square), ``.`` (small circle), and ``*`` (star). See the [[matplotlib reference|https://matplotlib.org/2.0.2/api/markers_api.html]] for a complete list. Use ``None`` to remove the marker.
 
