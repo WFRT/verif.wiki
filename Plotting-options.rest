@@ -45,7 +45,7 @@ Colors can be specified by name, a red/green/blue triplet, or a number between 0
 
 For line styles, ``-`` (solid), ``--`` (dashed), ``-.`` (dot dashed), ``:`` (dotted), and ``None`` (no line) are supported.
 
-Commonly used markers include ``o`` (circle),``s`` (square), ``.`` (small circle), and ``*`` (star). See the [[matplotlib reference|https://matplotlib.org/2.0.2/api/markers_api.html]] for a complete list. Use ``None`` to remove the marker.
+Commonly used markers include ``o`` (circle), ``s`` (square), ``.`` (small circle), and ``*`` (star). See the [[matplotlib reference|https://matplotlib.org/2.0.2/api/markers_api.html]] for a complete list. Use ``None`` to remove the marker.
 
 Line styles, colors, and markers are cycled. That is, if there are two linestyles and 6 input files, then the set of two linestyles are repeated 3 times (``-,--`` becomes ``-,--,-,--,-,--``). Styles, colors, and markers are cycled independently, so they do not need to be the same length.
 
