@@ -38,13 +38,13 @@ To set the x-axis limits when the x-axis is a date, use the YYYYMMDD format for 
 Axis ticks
 ----------
 
-To override the default placements of ticks on the x and y-axis, use -xticks and -yticks respectively:
+To override the default placements of ticks on the x and y-axis, use ``-xticks`` and ``-yticks`` respectively:
 
 .. code-block:: bash
 
    verif raw.nc cal.nc -m obsfcst -xticks 1:5,11,20
 
-As with -xlim, use the YYYYMMDD format for specifying ticks on date axes.
+As with ``-xlim``, use the YYYYMMDD format for specifying ticks on date axes.
 
 Line colors, styles, and markers
 --------------------------------
@@ -68,16 +68,16 @@ Line styles, colors, and markers are cycled. That is, if there are two linestyle
 Figure title
 ------------
 
-To set the title of the figure, use -title
+To set the title of the figure, use ``-title``.
 
 Font sizes
 ----------
 
 There are three types of font sizes that can be specified:
 
-- -legfs is used for the legend
-- -labfs is used for the x and y axis labels
-- -tickfs is used for the axis tick labels
+- ``-legfs`` is used for the legend
+- ``-labfs`` is used for the x and y axis labels
+- ``-tickfs`` is used for the axis tick labels
 
 .. code-block:: bash
 
