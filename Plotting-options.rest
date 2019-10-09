@@ -30,18 +30,18 @@ To set the x-axis limits when the x-axis is a date, use the YYYYMMDD format for 
 
    verif raw.nc cal.nc -m obsfcst -x time -xlim 20161101,20161130
 
-Line colors and styles
-----------------------
+Line colors, styles, and markers
+--------------------------------
 
-The lines are cycled through a set of predefined colors and styles. These can be overridden using -lc (line colors) and -ls (line styles), for example:
+The lines are cycled through a set of predefined colors and styles. These can be overridden using ``-lc`` (line colors), ``-ls`` (line styles), and ``-ma`` (markers) for example:
 
 .. code-block:: bash
 
-   verif raw.nc cal.nc -m obsfcst -lc red,[0.1,0.1,0.9] -ls *-,s
+   verif raw.nc cal.nc -m obsfcst -lc red,[0.1,0.1,0.9] -ls -,--,-:
 
 [[images/colors.png]]
 
-Colors can be specified by name, a red/green/blue triplet, or a number between 0 and 1 (gives various shades of grey). For line styles, both a marker and line can be specified. o- means a solid line with a circle, s-- means squares on a dashed line. If no line is provided then only the marker will appear (e.g. s means just a square).
+Colors can be specified by name, a red/green/blue triplet, or a number between 0 and 1 (gives various shades of grey). For line styles, ``-``, ``--``, are supported. Commonly used markers include ``o`` (circle),``s`` (square), ``.`` (small circle), and ``*`` (star). See the [[matplotlib reference|https://matplotlib.org/2.0.2/api/markers_api.html]] for a complete list. Use ``None`` to remove the marker.
 
 Figure title
 ------------
