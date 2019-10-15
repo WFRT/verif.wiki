@@ -9,10 +9,10 @@ The easiest option is to put your data into a text file that looks like this:
 
    # variable: Temperature
    # units: $^oC$
-   date     leadtime location  lat     lon      altitude obs      fcst   p10   q0.1
-   20150101 0        214       49.2    -122.1   92       3.4      2.1    0.914 -1.9
-   20150101 1        214       49.2    -122.1   92       4.7      4.2    0.858 0.1
-   20150101 0        180       50.3    -120.3   150      0.2      -1.2   0.992 -2.1
+   date     hour leadtime location  lat     lon      altitude obs      fcst   p10   q0.1
+   20150101    0 0        214       49.2    -122.1   92       3.4      2.1    0.914 -1.9
+   20150101    0 1        214       49.2    -122.1   92       4.7      4.2    0.858 0.1
+   20150101    0 0        180       50.3    -120.3   150      0.2      -1.2   0.992 -2.1
 
 Any lines starting with '#' can be metadata (currently variable: and units: are recognized). After
 that is a header line that must describe the data columns below. The following column names are
