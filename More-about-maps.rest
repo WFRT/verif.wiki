@@ -24,19 +24,6 @@ To add a background map, use ``-maptype``. Use -maptype simple to add coastline,
 
 [[images/map_basemap.png]]
 
-Projection
-----------
-
-To change the projection, a proj4_ string can be supplied:
-
-.. _proj4: http://proj4.org/
-
-.. code-block:: bash
-
-   verif raw.nc cal.nc -m obs -type map -maptype simple -proj "+proj=latlon +lat_0=63 +lon_0=15 +lat_1=63 +lat_2=63 +no_defs +R=6.371e+07"
-
-Note that this only has an effect if -maptype is used, since otherwise a lat/lon map is used.
-
 Aspect ratio
 ------------
 
