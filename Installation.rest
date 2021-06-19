@@ -4,8 +4,8 @@ Prerequisites
 -------------
 
 Verif requires a pip installation and Python 3. The python package "cartopy" is optional, but provides
-a background map when verification scores are plotted on a map. Cartopy requires GEOS and PROJ4 to be
-installed first:
+a background map when verification scores are plotted on a map. To install Cartopy, with its GEOS and
+PROJ4 dependencies, do the following:
 
 .. code-block:: bash
 
