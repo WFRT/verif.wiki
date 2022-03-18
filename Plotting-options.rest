@@ -11,7 +11,7 @@ The entries in the legend are by default set to the filename of the input files.
 
 The legend strings provided will be applied to the files in the order they are listed.
 
-Other legend-specific options are ``-leglo``c and ``-legfs``, which sets where on the graph to place the legend and what font-size to use respectively.
+Other legend-specific options are ``-legloc`` and ``-legfs``, which sets where on the graph to place the legend and what font-size to use respectively.
 
 Axis labels
 -----------
