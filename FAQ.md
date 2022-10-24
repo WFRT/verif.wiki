@@ -1,6 +1,6 @@
 ### Does Verif support interpolation from grid to points?
 
-No, Verif requires the user to interpolage gridded forecasts to the observation points.
+No, Verif requires the user to interpolate gridded forecasts to the observation points.
 
 ###  Does Verif support spatial scores?
 *No*
