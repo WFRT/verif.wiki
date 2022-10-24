@@ -1,6 +1,6 @@
 ### Can I use Verif to verify gridded forecasts against gridded analyses?
 
-*Yes, this is technically possible. Since Verif only supports 1D location dimension, you need to convert the 2D grid into a 1D vector of positions. Note that for large grids, the verification files will likely be large, which might lead to long processing times.*
+*Yes, this is technically possible. Since Verif only supports 1D locations, you need to convert the 2D grid into a 1D vector of positions. Note that for large grids, the verification files will likely be large, which might lead to long processing times.*
 
 ### Does Verif support interpolation from grid to points?
 
