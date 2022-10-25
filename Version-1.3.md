@@ -1,8 +1,9 @@
-This version was released October 24, 2022
+This version was released XXXX, XXXX.
 
 New features
 ------------
 - ``-m obsfcst`` now allows -q to plot quantiles together with obs and fcst
+- ``-m fss`` now allows -x leadtime to plot fractions skill score in time
 
 New metrics/diagrams
 --------------------
