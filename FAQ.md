@@ -8,7 +8,7 @@ Here is a list of frequently asked questions (FAQ):
 
 *No, Verif requires the user to interpolate gridded forecasts to the observation points.*
 
-** Can I do  spatial verification with Verif?**
+**Can I do  spatial verification with Verif?**
 
 *Not really. Verif was designed for verification at point locations and many spatial scores require gridded fields. Verif does have the ability to compute the fractions skill score (`-m fss`) but note that this only computes the score based on the irregularily spaced observations available within each spatial scale.*
 
