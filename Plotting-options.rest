@@ -104,3 +104,12 @@ For figures other than maps, the x and y coordinates are annotated:
    verif raw.nc cal.nc -m mae -a
 
 [[images/annotate.png]]
+
+Grid lines
+----------
+
+By default, a grid is plotted. To hide the grid, use `-nogrid`. To adjust the color, style, and line width, use `-gc`, `-gs`, `-gw` respectively. For example:
+
+.. code-block:: bash
+
+   verif raw.nc cal.nc -m mae -gc red -gs -- -gw 2
