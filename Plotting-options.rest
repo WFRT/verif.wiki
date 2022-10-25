@@ -105,7 +105,7 @@ For figures other than maps, the x and y coordinates are annotated:
 
 [[images/annotate.png]]
 
-Grid lines
+Grid lines (v1.3.0)
 ----------
 
 By default, a grid is plotted. To hide the grid, use `-nogrid`. To adjust the color, style, and line width, use `-gc`, `-gs`, `-gw` respectively. For example:
