@@ -59,3 +59,12 @@ Change diagram
 --------------
 
 The change diagram (``-m change``) shows how the forecast error (MAE) varies as a function of how different the weather has changed since the last forecast initialization time. Some post-processing methods (like the Kalman Filter) has a lag in correcting forecasts, thereby performing poorly after weather regime changes.
+
+Fractions skill score
+---------------------
+
+The fractions skill score (``-m fss`) shows the forecasts ability to predict the correct frequency of events at different spatial or temporal scales. By default, ``-m fss`` shows FSS in space, but you can use ``-x leadtime`` to compute the score across different temporal scales.
+
+Since Verif does not support gridded fields, the results produced by Verif are not true FSS values but only an approximation. For a given spatial scale S, Verif computes the Brier score for each location, using all observations within a radius of S. This is then averaged and a Brier Skill Score is computed for that scale. As observational networks are irrelgular, the FSS is unevenly sampled in space, which can affect the results.
+
+Since Verif version 1.3, FSS can be computed across leadtimes. 
