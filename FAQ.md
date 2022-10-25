@@ -14,3 +14,7 @@ Here is a list of frequently asked questions (FAQ):
 ### How can I avoid the "double-penalty" problem with precipitation verification?
 
 *Verif does not support spatial scores like fractions skill score, which can be used to alleviate the problem. The other option is to create Verif files where observations and forecasts have been aggregate in time. This will partially solve this issue. Check out https://github.com/WFRT/verif/wiki/Useful-scripts for a helper program to create aggregated Verif files.*
+
+### If I have multiple verif files, do all files need to contain observations?
+
+*No, as long as one of the files contains observations, Verif will be able to use them when verifying the other files.*
