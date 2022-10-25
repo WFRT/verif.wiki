@@ -22,6 +22,7 @@
   - [[Using Verif with R]]
   - [[Tab completion]]
   - [[Developer notes]]
+  - [[FAQ]]
 * Change log
   - [[Version 1.2]]
   - [[Version 1.1]]
