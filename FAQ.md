@@ -1,20 +1,20 @@
 Here is a list of frequently asked questions (FAQ):
 
-### Can I use Verif to verify gridded forecasts against gridded analyses?
+**Can I use Verif to verify gridded forecasts against gridded analyses?**
 
 *Yes, this is technically possible. Since Verif only supports 1D locations, you need to convert the 2D grid into a 1D vector of positions. Note that for large grids, the verification files will likely be large, which might lead to long processing times.*
 
-### Does Verif support interpolation from grid to points?
+**Does Verif support interpolation from grid to points?**
 
 *No, Verif requires the user to interpolate gridded forecasts to the observation points.*
 
-###  Can I do  spatial verification with Verif?
+** Can I do  spatial verification with Verif?**
 *Not really. Verif was designed for verification at point locations and many spatial scores require gridded fields. Verif does have the ability to compute the fractions skill score (`-m fss`) but note that this only computes the score based on the irregularily spaced observations available within each spatial scale.*
 
-### How can I avoid the "double-penalty" problem with precipitation verification?
+**How can I avoid the "double-penalty" problem with precipitation verification?**
 
 *Verif does not support spatial scores like fractions skill score, which can be used to alleviate the problem. The other option is to create Verif files where observations and forecasts have been aggregate in time. This will partially solve this issue. Check out https://github.com/WFRT/verif/wiki/Useful-scripts for a helper program to create aggregated Verif files.*
 
-### If I have multiple verif files, do all files need to contain observations?
+**If I have multiple verif files, do all files need to contain observations?**
 
 *No, as long as one of the files contains observations, Verif will be able to use them when verifying the other files.*
