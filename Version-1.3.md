@@ -4,6 +4,10 @@ New features
 ------------
 - ``-m obsfcst`` now allows -q to plot quantiles together with obs and fcst
 - ``-m fss`` now allows -x leadtime to plot fractions skill score in time
+- ``-gc`` sets the color of the grid lines
+- ``-gs`` sets the style of the grid lines
+- ``-gw`` sets the width of the grid lines
+- ``-T`` aggregates observations and forecasts across leadtimes
 
 New metrics/diagrams
 --------------------
