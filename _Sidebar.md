@@ -23,7 +23,7 @@
   - [[Tab completion]]
   - [[Developer notes]]
   - [[FAQ]]
-* Change log
+* Release history
   - [[Version 1.2]]
   - [[Version 1.1]]
   - [[Version 1.0]]
