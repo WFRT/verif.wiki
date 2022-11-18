@@ -1,1 +1,1 @@
-Copyright © 2015-2022 UBC Weather Forecast Research Team
+Copyright © 2013-2022 UBC Weather Forecast Research Team
