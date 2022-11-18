@@ -7,7 +7,7 @@ New features
 - ``-gc`` sets the color of the grid lines
 - ``-gs`` sets the style of the grid lines
 - ``-gw`` sets the width of the grid lines
-- ``-T`` aggregates observations and forecasts across leadtimes
+- ``-P``, ``-Pagg``, and ``-Px`` pre-aggregates observations and forecasts across time or leadtimes
 
 New metrics/diagrams
 --------------------
