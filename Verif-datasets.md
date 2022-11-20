@@ -2,7 +2,7 @@
 
 Here is a list of datasets that can be used with Verif and what they contain. They are fully described below. If you have an interesting dataset that you would like to contribute, contact Thomas at thomasn "at" met "dot" no.
 
-|Dataset|Provider|L|LT|Types|Links|
+|Dataset|Provider|L|LT|Contains|Links|
 |-|-|-|-|-|-|
 |[Nordic](#Nordic)|MET Norway|254|60|DP|[raw.nc](raw.nc) [cal.nc](cal.nc)|
 
