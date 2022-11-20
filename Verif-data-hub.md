@@ -1,6 +1,6 @@
 **Note: Under development**
 
-Here is a list of datasets that can be used with Verif and what they contain.
+Here is a list of datasets that can be used with Verif and what they contain. They are fully described below.
 
 |Dataset|Provider|L|LT|D|P|Q|Links|
 |-|-|-|-|-|-|-|-|
