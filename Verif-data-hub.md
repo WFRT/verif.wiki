@@ -2,6 +2,10 @@
 
 Here is a list of datasets that can be used with Verif.
 
-|Dataset|Provider|Links|
-|-|-|-|
-|Short range precipitation forecasts over Norway. Includes 254 locations, 60 leadtimes, and 2 years of data.|MET Norway|[raw.nc](raw.nc) [cal.nc](cal.nc)|
+|Dataset|Provider|L|LT|D|P|Q|Links|
+|-|-|-|-|-|-|-|-|
+|Nordic|MET Norway|254|60|★|★|2|[raw.nc](raw.nc) [cal.nc](cal.nc)|
+
+## Nordic
+
+Short range precipitation forecasts over Norway. Includes 254 locations, 60 leadtimes, and 2 years of data.
