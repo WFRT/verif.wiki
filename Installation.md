@@ -1,26 +1,27 @@
 Here are installation instructions for Ubuntu.
 
-Prerequisites
--------------
+Quick installation 
+------------------
 
-Verif requires a pip installation and Python 3. The python package "cartopy" is optional, but provides
-a background map when verification scores are plotted on a map. To install Cartopy, with its GEOS and
-PROJ4 dependencies, do the following:
+The easiest way to install Verif is using pip as follows:
 
-.. code-block:: bash
+```bash
+pip install verif
+```
 
-  sudo apt-get update
-  sudo apt-get install libgeos-dev libproj-dev
-  pip3 install cartopy
+Verif should then be accessible by typing ``verif`` on the command-line.
 
-Installing using pip
---------------------
+Installing Cartopy for maps
+---------------------------
 
-After this, the easiest is to install the lastest version of Verif using pip:
+Verif uses Cartopy to plot data on maps. If you want this ability, install Cartopy with its GEOS and
+PROJ4 dependencies as follows (on Ubuntu):
 
-.. code-block:: bash
-
-   sudo pip install verif
+``` bash
+sudo apt-get update
+sudo apt-get install libgeos-dev libproj-dev
+pip install cartopy
+```
 
 Verif should then be accessible by typing ``verif`` on the command-line. If you do not have
 sudo-rights, then install verif as follows:
@@ -62,3 +63,11 @@ Installing on Mac OSX
 Follow the proceedure as for Ubuntu (either installing with pip or from source). If installing from
 source, then look for the line "Installing verif script to <some directory>", as this will indicate
 what folder Verif is installed into. Add the folder to your PATH environment variable if necessary.
+
+Troubleshooting
+---------------
+
+**I don't have pip**: On Ubuntu you can easily install pip using the following command:
+```bash
+sudo apt install python3-pip
+```
