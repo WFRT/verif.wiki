@@ -24,7 +24,7 @@ The plot can be adjusted interactively (check out this list of shortcuts_).
 Getting help with Verif commands
 --------------------------------
 
-To get a list of all available commands, run verif without any arguments. To get more information about a particular metric, run ``verif -m <metric>`` (that is without any input files).
+To get a list of all available commands, run verif without any arguments. To get more information about a particular metric, run ``verif -m <metric>`` (i.e. without any input files).
 
 
 Specifying x-axis dimension
