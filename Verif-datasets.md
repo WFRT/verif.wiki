@@ -4,7 +4,8 @@ Here is a list of datasets that can be used with Verif and what they contain. Th
 
 |Dataset|Provider|L|LT|Contains|Links|
 |-|-|-|-|-|-|
-|[Nordic](#Nordic)|MET Norway|254|60|DP|[raw.nc](raw.nc) [cal.nc](cal.nc)|
+|[Nordic forecasts](#Nordic)|MET Norway|254|60|DP|[raw.nc](raw.nc) [cal.nc](cal.nc)|
+|[Crowdsourced observations](#Crowdsources-observations)|MET Norway|254|1|D|[raw.nc](raw.nc) [cal.nc](cal.nc)|
 
 L=Number of locations, LT=number of leadtimes, D=includes deterministic forecasts, P=includes probabilistic forecasts.
 
