@@ -20,4 +20,4 @@ This dataset allows you to assess the accuracy of crowdsource weather measuremen
 
 ## Nowcasting
 
-Test
+This dataset gives you the chance to evaluate MET Norway's precipitation nowcast. It is a data-driven model based on advecting radar-derived precipitation. A comparison forecast is also provided from MET Norway's operational NWP modelling system (MEPS).
