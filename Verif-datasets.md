@@ -4,9 +4,9 @@ Here is a list of datasets that can be used with Verif and what they contain. Th
 
 |Dataset|Parameter|Provider|Leadtimes|Links|
 |-|-|-|-|-|
-|[Nordic forecasts](#nordic)|6h precipitation|MET Norway|1-60h|[raw.nc](raw.nc) [cal.nc](cal.nc)|
-|[Crowdsourced observations](#crowdsources-observations)|1h precipitation| MET Norway|0h|[raw.nc](raw.nc) [cal.nc](cal.nc)|
-|[Nowcasting](#nowcasting)|1h precipitation|MET Norway|1-2h|nwp.nc, radar_advection.nc, persistence.nc|
+|[Nordic forecasts](#nordic)|6h precip|MET Norway|6-60h|[raw.nc](raw.nc) [cal.nc](cal.nc)|
+|[Crowdsourced observations](#crowdsources-observations)|1h precip| MET Norway|0h|[raw.nc](raw.nc) [cal.nc](cal.nc)|
+|[Nowcasting](#nowcasting)|1h precip|MET Norway|1-2h|nwp.nc, radar_advection.nc, persistence.nc|
 
 L=Number of locations, LT=number of leadtimes, D=includes deterministic forecasts, P=includes probabilistic forecasts.
 
