@@ -11,7 +11,7 @@ L=Number of locations, LT=number of leadtimes, D=includes deterministic forecast
 
 ## Nordic
 
-Short range precipitation forecasts over Norway. Includes 254 locations, 60 leadtimes, and 2 years of data.
+Short-range 6h accumulated precipitation forecasts over Norway. Includes 254 locations, 60 leadtimes, and 2 years of data. The dataset consists data from a high resolution weather model (MetCoOp Ensemble, MEPS) and post-processed forecasts from the ECMWF.
 
 ## Crowdsourced observations
 
