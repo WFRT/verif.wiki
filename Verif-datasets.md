@@ -10,10 +10,6 @@ Here is a list of datasets that can be used with Verif and what they contain. Th
 
 L=Number of locations, LT=number of leadtimes, D=includes deterministic forecasts, P=includes probabilistic forecasts.
 
-## Nordic
-
-Short-range 6h accumulated precipitation forecasts over Norway. Includes 254 locations, 60 leadtimes, and 2 years of data. The dataset consists data from a high resolution weather model (MetCoOp Ensemble, MEPS) and post-processed forecasts from the ECMWF.
-
 ## Crowdsourced observations
 
 This dataset allows you to assess the accuracy of crowdsource weather measurements from Netatmo. It contains precipitation measurements from Netatmo as the "forecast" and measurements from WMO-complient stations as the "observed".
@@ -21,3 +17,7 @@ This dataset allows you to assess the accuracy of crowdsource weather measuremen
 ## Nowcasting
 
 This dataset gives you the chance to evaluate MET Norway's precipitation nowcast. It is a data-driven model based on advecting radar-derived precipitation. A comparison forecast is also provided from MET Norway's operational NWP modelling system (MEPS).
+
+## Nordic
+
+Short-range 6h accumulated precipitation forecasts over Norway. Includes 254 locations, 60 leadtimes, and 2 years of data. The dataset consists data from a high resolution weather model (MetCoOp Ensemble, MEPS) and post-processed forecasts from the ECMWF.
