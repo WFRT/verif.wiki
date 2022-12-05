@@ -4,8 +4,8 @@ Here is a list of datasets that can be used with Verif and what they contain. Th
 
 |Dataset|Provider|L|LT|Contains|Links|
 |-|-|-|-|-|-|
-|[Nordic forecasts](#Nordic)|MET Norway|254|60|DP|[raw.nc](raw.nc) [cal.nc](cal.nc)|
-|[Crowdsourced observations](#Crowdsources-observations)|MET Norway|254|1|D|[raw.nc](raw.nc) [cal.nc](cal.nc)|
+|[Nordic forecasts](#nordic)|MET Norway|254|60|DP|[raw.nc](raw.nc) [cal.nc](cal.nc)|
+|[Crowdsourced observations](#crowdsources-observations)|MET Norway|254|1|D|[raw.nc](raw.nc) [cal.nc](cal.nc)|
 
 L=Number of locations, LT=number of leadtimes, D=includes deterministic forecasts, P=includes probabilistic forecasts.
 
@@ -15,4 +15,4 @@ Short range precipitation forecasts over Norway. Includes 254 locations, 60 lead
 
 ## Crowdsourced observations
 
-Test
+This dataset allows you to assess the accuracy of crowdsource weather measurements from Netatmo. It contains precipitation measurements from Netatmo as the "forecast" and measurements from WMO-complient stations as the "observed".
