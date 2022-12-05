@@ -2,11 +2,11 @@
 
 Here is a list of datasets that can be used with Verif and what they contain. They are fully described below. If you have an interesting dataset that you would like to contribute, contact Thomas at thomasn "at" met "dot" no.
 
-|Dataset|Provider|L|LT|Contains|Links|
+|Dataset|Parameter|Provider|Links|
 |-|-|-|-|-|-|
-|[Nordic forecasts](#nordic)|MET Norway|254|60|DP|[raw.nc](raw.nc) [cal.nc](cal.nc)|
-|[Crowdsourced observations](#crowdsources-observations)|MET Norway|254|1|D|[raw.nc](raw.nc) [cal.nc](cal.nc)|
-|[Nowcasting](#nowcasting)|MET Norway|254|2|D|nwp.nc, radar_advection.nc, persistence.nc|
+|[Nordic forecasts](#nordic)|6h precipitation|MET Norway|[raw.nc](raw.nc) [cal.nc](cal.nc)|
+|[Crowdsourced observations](#crowdsources-observations)|1h precipitation MET Norway|[raw.nc](raw.nc) [cal.nc](cal.nc)|
+|[Nowcasting](#nowcasting)|1h precipitation|MET Norway||nwp.nc, radar_advection.nc, persistence.nc|
 
 L=Number of locations, LT=number of leadtimes, D=includes deterministic forecasts, P=includes probabilistic forecasts.
 
