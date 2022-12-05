@@ -1,6 +1,6 @@
 **Note: Under development**
 
-Here is a list of datasets that can be used with Verif and what they contain. They are fully described below. If you have an interesting dataset that you would like to contribute, contact Thomas at thomasn "at" met "dot" no.
+Here is a list of publicly available datasets that can be used with Verif. If you have an interesting dataset that you would like to contribute, please contact Thomas at thomasn "at" met "dot" no.
 
 |Dataset|Parameter|Provider|Leadtimes|Links|
 |-|-|-|-|-|
