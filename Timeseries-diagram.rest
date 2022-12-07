@@ -6,7 +6,7 @@ To look at timeseries of forecasts and observations, use ``-m timeseries``. The 
 
 [[images/timeseries.png]]
 
-You can also plot forecast quantiles in the same graph by using ``-q``:
+Forecast quantiles can also be plotted in the same graph by using ``-q``:
 
 .. code-block:: bash
 
