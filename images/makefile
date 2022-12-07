@@ -132,3 +132,6 @@ freq2.$(EXT):
 
 timeseries.$(EXT):
 	verif $(F) -m timeseries -f timeseries.$(EXT) $(OPT) -d 20161101:20161110 -fs 10,5
+
+timeseries_with_quantiles.$(EXT):
+	verif $(RAW) -m timeseries -f timeseries_with_quantiles.$(EXT) $(OPT) -q 0.1,0.9 -d 20161101:20161110 -fs 10,5
