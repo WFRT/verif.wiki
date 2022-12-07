@@ -5,6 +5,7 @@
   - [[Deterministic metrics]]
   - [[Threshold-based metrics]]
   - [[Probabilistic verification]]
+  - [[Timeseries diagram]]
   - [[Special diagrams]]
   - [[Plotting options]]
   - [[Subsetting data]]
