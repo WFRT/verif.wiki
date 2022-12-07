@@ -129,3 +129,6 @@ ratio.$(EXT):
 
 freq2.$(EXT):
 	verif $(F) -m freq -f freq2.$(EXT) -r 0,0.00001,1:10 -b =within $(OPT)
+
+timeseries.$(EXT):
+	verif $(F) -m timeseries -f timeseries.$(EXT) $(OPT) -d 20161101:20161110 -fs 10,5
