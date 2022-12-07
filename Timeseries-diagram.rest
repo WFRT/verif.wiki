@@ -1,4 +1,4 @@
-To look at timeseries of forecasts and observations, use ``-m timeseries``. The full timeseries of each forecast initialization time is then shown. This results in overlapping timeseries when the length of the forecast is longer than the period between forecast initialization times, as shown in the following diagram:
+To look at timeseries of forecasts (both deterministic and quantiles) and observations, use ``-m timeseries``. The full timeseries of each forecast initialization time is then shown. This results in overlapping timeseries when the length of the forecast is longer than the period between forecast initialization times, as shown in the following diagram:
 
 .. code-block:: bash
 
