@@ -5,3 +5,11 @@ To look at timeseries of forecasts and observations, use ``-m timeseries``. The 
    verif raw.nc cal.nc -m timeseries -d 20161101:20161110
 
 [[images/timeseries.png]]
+
+You can also plot forecast quantiles in the same graph by using ``-q``:
+
+.. code-block:: bash
+
+   verif raw.nc -m timeseries -d 20161101:20161110 -q 0.1,0.9
+
+[[images/timeseries_with_quantiles.png]]
