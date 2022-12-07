@@ -6,6 +6,8 @@ To look at timeseries of forecasts (both deterministic and quantiles) and observ
 
 [[images/timeseries.png]]
 
+## Showing forecast quantiles
+
 Forecast quantiles can also be plotted in the same graph by using ``-q``:
 
 .. code-block:: bash
