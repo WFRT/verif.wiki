@@ -30,6 +30,7 @@
 
    // global attributes:
       : long_name = "Precipitation";                    // Used to label axes in plots
+      : units = "mm";                                   // Used to label axes in plots
       : standard_name = "precipitation_amount";         // NetCDF/CF standard name of the forecast variable
       : x0 = 0;                                         // Discrete mass at lower boundary (e.g. 0 mm for precipitation). Omit otherwise.
       : x1 = 100;                                       // Discrete mass at upper boundary (e.g. 100% for relative humidity). Omit otherwise.
