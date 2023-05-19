@@ -114,6 +114,9 @@ annotate_map.$(EXT):
 annotate.$(EXT):
 	verif $(F) -m mae -a -f $@ $(OPT)
 
+annotate_af.$(EXT):
+	verif $(RAW) -m mae -type map -a -af value,elev -f $@ $(OPT) -latrange 59,61 -lonrange 5,8 -maptype simple
+
 impact.$(EXT):
 	verif $(F) -m mae -type impact -f $@ $(OPT) -r 0:25
 
