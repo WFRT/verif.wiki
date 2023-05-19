@@ -69,6 +69,9 @@ mbias.$(EXT):
 mbias_week.$(EXT):
 	verif $(F) -m mbias -f $@ $(OPT) -x week -xrot 30
 
+mbias_month.$(EXT):
+	verif $(F) -m mbias -f $@ $(OPT) -x month -xrot 30
+
 corr.$(EXT):
 	verif $(F) -m corr -f $@ $(OPT)
 
@@ -140,3 +143,6 @@ timeseries.$(EXT):
 
 timeseries_with_quantiles.$(EXT):
 	verif $(RAW) -m timeseries -f timeseries_with_quantiles.$(EXT) $(OPT) -q 0.1,0.9 -d 20211101:20211110 -fs 10,5
+
+aggregate.$(EXT):
+	verif $(F) -m mae -T 24 -o 24:48 -Tagg max -f $@ $(OPT)
