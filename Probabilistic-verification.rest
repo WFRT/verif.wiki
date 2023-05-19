@@ -43,7 +43,7 @@ Economic value
 
 .. code-block:: bash
 
-   verif ECMWF.nc MEPS.nc -m economicvalue -r 2
+   verif ECMWF.nc MEPS.nc -m economicvalue -r 10.8
 
 [[images/economic.png]]
 
@@ -80,7 +80,7 @@ Discrimination diagram
 
 .. code-block:: bash
 
-   verif ECMWF.nc MEPS.nc -m discrimination -r 2
+   verif ECMWF.nc MEPS.nc -m discrimination -r 10.8
 
 [[images/discrimination2.png]]
 
