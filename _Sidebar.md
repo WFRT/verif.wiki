@@ -13,6 +13,7 @@
   - [[Rank plots]]
   - [[Impact plots]]
   - [[Anomaly scores]]
+  - [[Aggregating in time]]
   - [[Distribution differences]]
   - [[Arranging my own data]]
   - [[Fair comparisons]]
