@@ -12,13 +12,13 @@ Bias is a standard way to check correspondence between observations and forecast
 
 [[images/mbias.png]]
 
-The QQ calibration method removes the multiplicative bias, and since the calibration was done separately for each leadtime, the bias is removed for each leadtime. However, biases still vary throughout the season as shown by a week-by-week plot:
+The high resolution MEPS has less bias, as it hovers around 1. Biases vary throughout the season as shown by a monthly plot:
 
 .. code-block:: bash
 
-   verif ECMWF.nc MEPS.nc -m mbias -x week -xrot 30
+   verif ECMWF.nc MEPS.nc -m mbias -x month -xrot 30
 
-[[images/mbias_week.png]]
+[[images/mbias_month.png]]
 
 Forecast errors
 ---------------
