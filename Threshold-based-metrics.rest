@@ -35,6 +35,6 @@ For metrics that have multiple thresholds, ``-b within`` forces Verif to conside
 
 .. code-block:: bash
 
-   verif ECMWF.nc MEPS.nc -m threat -r 0:30 -b within
+   verif ECMWF.nc MEPS.nc -m threat -r 0:5:30 -b within
 
 [[images/threat_within.png]]
