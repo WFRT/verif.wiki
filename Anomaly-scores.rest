@@ -16,7 +16,7 @@ The ETS can also be combined with this option and will show the skill of a syste
 
 .. code-block:: bash
 
-  verif raw.nc cal -m ets -r -5:0.1:5 -c clim.nc
+  verif ECMWF.nc MEPS.nc -m ets -r -5:0.1:5 -c clim.nc
 
 Creating climatology files
 --------------------------
@@ -26,4 +26,4 @@ Alternatively, check out `pointpp <https://github.com/metno/pointpp>`_, which cr
 
 .. code-block:: bash
 
-  pointpp raw.nc -o clim.nc -m clim -loc -lt
+  pointpp ECMWF.nc -o clim.nc -m clim -loc -lt
