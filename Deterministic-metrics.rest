@@ -3,7 +3,7 @@ Deterministic metrics compute scores based on the observation and (deterministic
 Forecast biases
 ---------------
 
-Bias is a standard way to check correspondence between observations and forecasts. For precipitation multiplicative bias (-m mbias) is likely more relevant.
+Bias is a standard way to check correspondence between observations and forecasts. For wind speed, multiplicative bias (-m mbias) is likely more relevant.
 
 .. code-block:: bash
 
