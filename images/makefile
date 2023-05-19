@@ -1,8 +1,10 @@
-RAW=raw.nc
-CAL=cal.nc
+RAW=ECMWF.nc
+CAL=MEPS.nc
 F=$(RAW) $(CAL)
 EXT=png
 OPT=-dpi 75
+THRESHOLD=5
+THRESHOLD=10.8
 
 obsfcst2.$(EXT):
 	verif $(F) -m obsfcst -f $@
@@ -38,19 +40,19 @@ cond.$(EXT):
 	verif $(F) -m cond -sp -f $@ $(OPT) -r 0:10,12:2:20,25,30
 
 economic.$(EXT):
-	verif $(F) -m economicvalue -f $@ $(OPT) -r 2
+	verif $(F) -m economicvalue -f $@ $(OPT) -r $(THRESHOLD)
 
 reliability.$(EXT):
-	verif $(F) -m reliability -f $@ $(OPT) -r 2 -legloc "lower center"
+	verif $(F) -m reliability -f $@ $(OPT) -r $(THRESHOLD) -legloc "lower center"
 
-pithist.$(EXT):
-	verif $(F) -m pithist -f $@ $(OPT)
+# pithist.$(EXT):
+# 	verif $(F) -m pithist -f $@ $(OPT)
 
 roc.$(EXT):
-	verif $(F) -m roc -f $@ $(OPT) -r 2
+	verif $(F) -m roc -f $@ $(OPT) -r $(THRESHOLD)
 
 discrimination2.$(EXT):
-	verif $(F) -m discrimination -f $@ $(OPT) -r 2
+	verif $(F) -m discrimination -f $@ $(OPT) -r $(THRESHOLD)
 
 brier2.$(EXT):
 	verif $(F) -m bs -f $@ $(OPT)
@@ -59,7 +61,7 @@ spread_skill.$(EXT):
 	verif $(F) -m spreadskill -f $@ $(OPT) -sp
 
 meteo.$(EXT):
-	verif $(CAL) -m meteo -f $@ $(OPT) -l 18700 -d 20161101
+	verif $(CAL) -m meteo -f $@ $(OPT) -l 18700 -d 20211101
 
 mbias.$(EXT):
 	verif $(F) -m mbias -f $@ $(OPT)
@@ -71,7 +73,7 @@ corr.$(EXT):
 	verif $(F) -m corr -f $@ $(OPT)
 
 colors.$(EXT):
-	verif $(F) -m obsfcst -lc red,[0.1,0.1,0.9] -ls *-,s -f $@ $(OPT)
+	verif $(F) -m obsfcst -lc red,[0.1,0.1,0.9] -ls -,None -ma "*,s" -f $@ $(OPT)
 
 corr_anomaly.$(EXT):
 	verif $(F) -m corr -c clim.nc -f $@ $(OPT)
@@ -87,6 +89,9 @@ threat_anomaly3.$(EXT):
 
 map.$(EXT):
 	verif $(F) -m obs -type map -f $@ $(OPT) -fs 12,8
+
+map.jpg:
+	verif $(RAW) -m obs -type map -f $@ $(OPT) -fs 12,8 -aspect 2 -maptype sat -cmap inferno
 
 map_colors.$(EXT):
 	verif $(F) -m mbias -type map -cmap RdBu_r -clim 0,2 -f $@ $(OPT) -fs 12,8
@@ -115,7 +120,7 @@ rank.$(EXT):
 maprank.$(EXT):
 	verif $(F) -m corr -type maprank -f $@ $(OPT) -maptype simple
 
-anomcorr0.$(EXT): clim.nc
+anomcorr0.$(EXT): clim.nc corr.$(EXT)
 	verif $(F) -m corr -f anomcorr.$(EXT) $(OPT) -c clim.nc
 	convert +append corr.$(EXT) anomcorr.$(EXT) $@
 
@@ -131,7 +136,7 @@ freq2.$(EXT):
 	verif $(F) -m freq -f freq2.$(EXT) -r 0,0.00001,1:10 -b =within $(OPT)
 
 timeseries.$(EXT):
-	verif $(F) -m timeseries -f timeseries.$(EXT) $(OPT) -d 20161101:20161110 -fs 10,5
+	verif $(F) -m timeseries -f timeseries.$(EXT) $(OPT) -d 20211101:20211110 -fs 10,5
 
 timeseries_with_quantiles.$(EXT):
-	verif $(RAW) -m timeseries -f timeseries_with_quantiles.$(EXT) $(OPT) -q 0.1,0.9 -d 20161101:20161110 -fs 10,5
+	verif $(RAW) -m timeseries -f timeseries_with_quantiles.$(EXT) $(OPT) -q 0.1,0.9 -d 20211101:20211110 -fs 10,5
