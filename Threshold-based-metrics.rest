@@ -7,7 +7,7 @@ Numerous metrics exist that use the values of a, b, c, and d. Commonly used ones
 
 .. code-block:: bash
 
-   verif raw.nc cal.nc -m threat
+   verif ECMWF.nc MEPS.nc -m threat
 
 [[images/threat.png]]
 
@@ -15,13 +15,13 @@ This shows the threat score as the threshold is varied. Notice that the default 
 
 .. code-block:: bash
 
-   verif raw.nc cal.nc -m threat -r 0:30
+   verif ECMWF.nc MEPS.nc -m threat -r 0:30
 
 If a different axis is specified, then verif shows the average threat score across all thresholds, for example:
 
 .. code-block:: bash
 
-   verif raw.nc cal.nc -m threat -r 0:30 -x leadtime
+   verif ECMWF.nc MEPS.nc -m threat -r 0:30 -x leadtime
 
 [[images/threat2.png]]
 
@@ -35,6 +35,6 @@ For metrics that have multiple thresholds, ``-b within`` forces Verif to conside
 
 .. code-block:: bash
 
-   verif raw.nc cal.nc -m threat -r 0:30 -b within
+   verif ECMWF.nc MEPS.nc -m threat -r 0:30 -b within
 
 [[images/threat_within.png]]

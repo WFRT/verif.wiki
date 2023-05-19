@@ -10,7 +10,7 @@ The first diagram we will look at is ``-m obsfcst``, which graphs observations a
 
 .. code-block:: bash
 
-   verif raw.nc cal.nc -m obsfcst
+   verif ECMWF.nc MEPS.nc -m obsfcst
 
 This opens a graphical display like this:
 
@@ -36,13 +36,13 @@ Verif can aggregate the values across these other dimensions, such as:
 
 .. code-block:: bash
 
-   verif raw.nc cal.nc -m obsfcst -x time
-   verif raw.nc cal.nc -m obsfcst -x leadtime
-   verif raw.nc cal.nc -m obsfcst -x location
-   verif raw.nc cal.nc -m obsfcst -x lat
-   verif raw.nc cal.nc -m obsfcst -x lon
-   verif raw.nc cal.nc -m obsfcst -x elev
-   verif raw.nc cal.nc -m obsfcst -x no
+   verif ECMWF.nc MEPS.nc -m obsfcst -x time
+   verif ECMWF.nc MEPS.nc -m obsfcst -x leadtime
+   verif ECMWF.nc MEPS.nc -m obsfcst -x location
+   verif ECMWF.nc MEPS.nc -m obsfcst -x lat
+   verif ECMWF.nc MEPS.nc -m obsfcst -x lon
+   verif ECMWF.nc MEPS.nc -m obsfcst -x elev
+   verif ECMWF.nc MEPS.nc -m obsfcst -x no
 
 For example, if ``-x time`` is selected, then the average observation is computed across all lead-times and locations separately for each forecast initialization date. The default dimension is ``-x leadtime``. The option ``-x no`` specifies no aggregation dimension, meaning that all values are aggregated into one number. The plot turns into a bar graph, with one bar for each input.
 
@@ -50,11 +50,11 @@ The date dimension can be further aggregated by averaging all dates within (for 
 
 .. code-block:: bash
 
-   verif raw.nc cal.nc -m obsfcst -x timeofday
-   verif raw.nc cal.nc -m obsfcst -x day
-   verif raw.nc cal.nc -m obsfcst -x week
-   verif raw.nc cal.nc -m obsfcst -x month
-   verif raw.nc cal.nc -m obsfcst -x year
+   verif ECMWF.nc MEPS.nc -m obsfcst -x timeofday
+   verif ECMWF.nc MEPS.nc -m obsfcst -x day
+   verif ECMWF.nc MEPS.nc -m obsfcst -x week
+   verif ECMWF.nc MEPS.nc -m obsfcst -x month
+   verif ECMWF.nc MEPS.nc -m obsfcst -x year
 
 ``-x timeofday`` slices the dataset based on what time of day each forecast was initialized on (not the time of day the forecast was valid for).
 
@@ -81,9 +81,9 @@ The aggregator will work in combination with the specified dimension (``-x``). S
 
 .. code-block:: bash
 
-   verif raw.nc cal.nc -m obsfcst -agg median
-   verif raw.nc cal.nc -m obsfcst -agg max -x location
-   verif raw.nc cal.nc -m obsfcst -agg 0.9 -x month
+   verif ECMWF.nc MEPS.nc -m obsfcst -agg median
+   verif ECMWF.nc MEPS.nc -m obsfcst -agg max -x location
+   verif ECMWF.nc MEPS.nc -m obsfcst -agg 0.9 -x month
 
 Quantiles are specified by using any number between 0 and 1, as in the example above. Note that not every metric supports this option. For example, ``-m corr`` does not support this as there is no natural way that an aggregator can be used in the calculation of correlation.
 
@@ -94,7 +94,7 @@ By default, Verif plots graphs, however you can use the -type options to plot da
 
 .. code-block:: bash
 
-   verif raw.nc cal.nc -m obs -type map
+   verif ECMWF.nc MEPS.nc -m obs -type map
 
 [[images/map.png]]
 
@@ -109,7 +109,7 @@ To create formatted text output, use ``-type text``:
 
 .. code-block:: bash
 
-   verif raw.nc cal.nc -m obsfcst -type text
+   verif ECMWF.nc MEPS.nc -m obsfcst -type text
 
    Leadtime            | obs        | raw.nc     | cal.nc     |
    6                   | 0.9864     | 0.7855     | 0.9868     |
@@ -123,7 +123,7 @@ or comma-separated output, use ``-type csv``:
 
 .. code-block:: bash
 
-   verif raw.nc cal.nc -m obsfcst -type csv
+   verif ECMWF.nc MEPS.nc -m obsfcst -type csv
 
    Leadtime,obs,raw.nc,cal.nc
    6.0,0.986404,0.78554,0.986799
@@ -139,7 +139,7 @@ By default, the plot is shown in a graphical window that pops up. Verif can also
 
 .. code-block:: bash
 
-   verif raw.nc cal.nc -m obsfcst -f image.png -fs 10,5 -dpi 300
+   verif ECMWF.nc MEPS.nc -m obsfcst -f image.png -fs 10,5 -dpi 300
 
 The file extension determines what type of image is saved. Verif will recognize standard file types such as pdf, gif, jpeg, png, eps, ps, svg, and tiff. The size of the figure is set by -fs width,heigh (in inches). The default resolution is 100 dots per inch, but this can be overridden by the -dpi flag.
 

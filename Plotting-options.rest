@@ -7,7 +7,7 @@ The entries in the legend are by default set to the filename of the input files.
 
 .. code-block:: bash
 
-   verif raw.nc cal.nc -m obsfcst -leg Raw,Calibrated
+   verif ECMWF.nc MEPS.nc -m obsfcst -leg Raw,Calibrated
 
 The legend strings provided will be applied to the files in the order they are listed.
 
@@ -25,7 +25,7 @@ Axes are automatically scaled to contained the data, however they can be overrid
 
 .. code-block:: bash
 
-   verif raw.nc cal.nc -m obsfcst -xlim 20,30 -ylim 0,2
+   verif ECMWF.nc MEPS.nc -m obsfcst -xlim 20,30 -ylim 0,2
 
 The axes can be transformed to a logarithmic scale using ``-xlog`` and ``-ylog``.
 
@@ -33,7 +33,7 @@ To set the x-axis limits when the x-axis is a date, use the YYYYMMDD format for 
 
 .. code-block:: bash
 
-   verif raw.nc cal.nc -m obsfcst -x time -xlim 20161101,20161130
+   verif ECMWF.nc MEPS.nc -m obsfcst -x time -xlim 20161101,20161130
 
 Mathematical expression in labels
 ---------------------------------
@@ -41,7 +41,7 @@ Verif supports the use of Latex expressions in all labeling (-title, -xlabel, -y
 
 .. code-block:: bash
 
-   verif raw.nc cal.nc -m obsfcst -title "Example title $\sum_{i=0}^3$"
+   verif ECMWF.nc MEPS.nc -m obsfcst -title "Example title $\sum_{i=0}^3$"
 
 Axis ticks
 ----------
@@ -50,7 +50,7 @@ To override the default placements of ticks on the x and y-axis, use ``-xticks``
 
 .. code-block:: bash
 
-   verif raw.nc cal.nc -m obsfcst -xticks 1:5,11,20
+   verif ECMWF.nc MEPS.nc -m obsfcst -xticks 1:5,11,20
 
 As with ``-xlim``, use the YYYYMMDD format for specifying ticks on date axes.
 
@@ -61,7 +61,7 @@ The lines are cycled through a set of predefined colors and styles. These can be
 
 .. code-block:: bash
 
-   verif raw.nc cal.nc -m obsfcst -lc red,[0.1,0.1,0.9] -ls -,None -ma *,s
+   verif ECMWF.nc MEPS.nc -m obsfcst -lc red,[0.1,0.1,0.9] -ls -,None -ma *,s
 
 [[images/colors.png]]
 
@@ -89,7 +89,7 @@ There are three types of font sizes that can be specified:
 
 .. code-block:: bash
 
-   verif raw.nc cal.nc -m obsfcst -legfs 20 -labfs 8 -tickfs 15
+   verif ECMWF.nc MEPS.nc -m obsfcst -legfs 20 -labfs 8 -tickfs 15
 
 Annotations
 -----------
@@ -109,7 +109,7 @@ For figures other than maps, the x and y coordinates are annotated:
 
 .. code-block:: bash
 
-   verif raw.nc cal.nc -m mae -a
+   verif ECMWF.nc MEPS.nc -m mae -a
 
 [[images/annotate.png]]
 
@@ -120,4 +120,4 @@ By default, a grid is plotted. To hide the grid, use `-nogrid`. To adjust the co
 
 .. code-block:: bash
 
-   verif raw.nc cal.nc -m mae -gc red -gs -- -gw 2
+   verif ECMWF.nc MEPS.nc -m mae -gc red -gs -- -gw 2

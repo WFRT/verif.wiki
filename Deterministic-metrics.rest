@@ -7,8 +7,8 @@ Bias is a standard way to check correspondence between observations and forecast
 
 .. code-block:: bash
 
-   verif raw.nc cal.nc -m bias
-   verif raw.nc cal.nc -m mbias
+   verif ECMWF.nc MEPS.nc -m bias
+   verif ECMWF.nc MEPS.nc -m mbias
 
 [[images/mbias.png]]
 
@@ -16,7 +16,7 @@ The QQ calibration method removes the multiplicative bias, and since the calibra
 
 .. code-block:: bash
 
-   verif raw.nc cal.nc -m mbias -x week -xrot 30
+   verif ECMWF.nc MEPS.nc -m mbias -x week -xrot 30
 
 [[images/mbias_week.png]]
 
@@ -25,8 +25,8 @@ Forecast errors
 
 .. code-block:: bash
 
-   verif raw.nc cal.nc -m mae
-   verif raw.nc cal.nc -m rmse
+   verif ECMWF.nc MEPS.nc -m mae
+   verif ECMWF.nc MEPS.nc -m rmse
 
 [[images/mae.png]]
 
@@ -39,8 +39,8 @@ Three types of correlation are supported:
 
 .. code-block:: bash
 
-   verif raw.nc cal.nc -m corr
-   verif raw.nc cal.nc -m rankcorr
-   verif raw.nc cal.nc -m kendallcorr
+   verif ECMWF.nc MEPS.nc -m corr
+   verif ECMWF.nc MEPS.nc -m rankcorr
+   verif ECMWF.nc MEPS.nc -m kendallcorr
 
 [[images/corr.png]]

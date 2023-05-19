@@ -2,7 +2,7 @@ Probabilistic metrics use the CDF and quantile information stored in the input f
 
 .. code-block:: bash
 
-   verif raw.nc cal.nc --list-thresholds --list-quantiles
+   verif ECMWF.nc MEPS.nc --list-thresholds --list-quantiles
 
 The following metrics and diagrams require one or more thresholds or quantiles, which are specified using ``-r`` and ``-q`` respectively.
 
@@ -13,7 +13,7 @@ The reliability diagram requires a single threshold, which must be specified usi
 
 .. code-block:: bash
 
-   verif raw.nc cal.nc -m reliability -r 2
+   verif ECMWF.nc MEPS.nc -m reliability -r 2
 
 [[images/reliability2.png]]
 
@@ -24,7 +24,7 @@ Brier score
 
 .. code-block:: bash
 
-   verif raw.nc cal.nc -m bs
+   verif ECMWF.nc MEPS.nc -m bs
 
 [[images/brier2.png]]
 
@@ -34,16 +34,16 @@ The Brier score decomposed into reliability, resolution, and uncertainty terms c
 
 .. code-block:: bash
 
-   verif raw.nc cal.nc -m bsrel -r 2
-   verif raw.nc cal.nc -m bsres -r 2
-   verif raw.nc cal.nc -m bsunc -r 2
+   verif ECMWF.nc MEPS.nc -m bsrel -r 2
+   verif ECMWF.nc MEPS.nc -m bsres -r 2
+   verif ECMWF.nc MEPS.nc -m bsunc -r 2
 
 Economic value
 --------------
 
 .. code-block:: bash
 
-   verif raw.nc cal.nc -m economicvalue -r 2
+   verif ECMWF.nc MEPS.nc -m economicvalue -r 2
 
 [[images/economic2.png]]
 
@@ -54,7 +54,7 @@ The PIT histogram shows if the observation tends to fall evenly across different
 
 .. code-block:: bash
 
-   verif raw.nc cal.nc -m pithist
+   verif ECMWF.nc MEPS.nc -m pithist
 
 [[images/pithist.png]]
 
@@ -67,7 +67,7 @@ The spread of a forecast's distribution should be an indicator of how skillful t
 
 .. code-block:: bash
 
-   verif raw.nc cal.nc -m spreadskill -sp
+   verif ECMWF.nc MEPS.nc -m spreadskill -sp
 
 [[images/spread_skill.png]]
 
@@ -80,7 +80,7 @@ Discrimination diagram
 
 .. code-block:: bash
 
-   verif raw.nc cal.nc -m discrimination -r 2
+   verif ECMWF.nc MEPS.nc -m discrimination -r 2
 
 [[images/discrimination2.png]]
 

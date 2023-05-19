@@ -2,7 +2,7 @@ To look at timeseries of forecasts (both deterministic and quantiles) and observ
 
 .. code-block:: bash
 
-   verif raw.nc cal.nc -m timeseries -d 20161101:20161110
+   verif ECMWF.nc MEPS.nc -m timeseries -d 20161101:20161110
 
 [[images/timeseries.png]]
 
