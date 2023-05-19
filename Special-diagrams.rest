@@ -7,7 +7,7 @@ The scatter plot (``-m scatter``) shows observations on the x-axis and correspon
 
 .. code-block:: bash
 
-   verif raw.nc -m scatter
+   verif ECMWF.nc -m scatter
 
 [[images/scatterplot.png]]
 
