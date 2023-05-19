@@ -47,19 +47,6 @@ Economic value
 
 [[images/economic.png]]
 
-PIT-histogram
--------------
-
-The PIT histogram shows if the observation tends to fall evenly across different quantiles in the forecast distributions. It is analogous to the rank histogram for ensembles. Use the following to plot the PIT-histogram:
-
-.. code-block:: bash
-
-   verif ECMWF.nc MEPS.nc -m pithist
-
-[[images/pithist.png]]
-
-The ``-r`` option sets the edges for the bins. NOTE: The PIT histogram requires that the pit field be present in the input files.
-
 Spread-skill diagram
 --------------------
 
@@ -83,6 +70,11 @@ Discrimination diagram
    verif ECMWF.nc MEPS.nc -m discrimination -r 10.8
 
 [[images/discrimination2.png]]
+
+PIT-histogram
+-------------
+
+The PIT histogram shows if the observation tends to fall evenly across different quantiles in the forecast distributions. It is analogous to the rank histogram for ensembles. Use the `-m pithist` to plot the PIT-histogram. The example dataset does not contain the PIT values and therefore this diagram cannot be shown. The ``-r`` option sets the edges for the bins.
 
 CRPS
 ----
