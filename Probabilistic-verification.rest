@@ -38,6 +38,26 @@ The Brier score decomposed into reliability, resolution, and uncertainty terms c
    verif ECMWF.nc MEPS.nc -m bsres -r 10.8
    verif ECMWF.nc MEPS.nc -m bsunc -r 10.8
 
+Brier skill score
+-----------------
+
+The Brier skill score is the fractional improvement of the Brier score relative to a climatological reference
+forecast (we have used the uncertainty for this):
+
+.. code-block:: bash
+
+   verif ECMWF.nc MEPS.nc -m bss
+
+[[images/brier_skill_score.png]]
+
+The contribution of reliability and resolution to the brier skill score can be computed using:
+
+.. code-block:: bash
+
+   verif ECMWF.nc MEPS.nc -m bssrel -r 10.8
+   verif ECMWF.nc MEPS.nc -m bssres -r 10.8
+
+
 Economic value
 --------------
 

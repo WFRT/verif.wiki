@@ -57,6 +57,9 @@ discrimination2.$(EXT):
 brier2.$(EXT):
 	verif $(F) -m bs -f $@ $(OPT)
 
+brier_skill_score.$(EXT):
+	verif $(F) -m bss -f $@ $(OPT)
+
 spread_skill.$(EXT):
 	verif $(F) -m spreadskill -f $@ $(OPT) -sp
 
