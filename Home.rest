@@ -8,7 +8,7 @@ Thomas Nipen (thomasn@met.no)
 
 About the tutorial
 ------------------
-This tutorial uses **Verif version 1.2.0, which was released June 19, 2021**. The tutorial will cover many of Verif's 80 metrics/diagrams and 60 command-line options. The tutorial will not focus on the motivation behind each metric. For this, we recommend reading the following excellent resource on forecast verification: [[WWRP/WGNE Joint Working Group on Forecast Verification Research website|http://www.cawcr.gov.au/projects/verification/]]. Verif supports many of the metrics found on that webpage.
+This tutorial uses **Verif version 1.2.0**, which was released June 19, 2021. The tutorial will cover many of Verif's 80 metrics/diagrams and 60 command-line options. The tutorial will not focus on the motivation behind each metric. For this, we recommend reading the following excellent resource on forecast verification: [[WWRP/WGNE Joint Working Group on Forecast Verification Research website|http://www.cawcr.gov.au/projects/verification/]]. Verif supports many of the metrics found on that webpage.
 
 You can also watch the Verif introduction presentation given at the 2017 American Meteorological Society annual general meeting https://ams.confex.com/ams/97Annual/webprogram/Paper303790.html.
 
