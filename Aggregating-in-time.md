@@ -7,3 +7,5 @@ verif ECMWF.nc MEPS.nc -m mae -T 24 -Tagg max -o 24:48
 ```
 
 ![](images/aggregate.png)
+
+By default, aggregation is performed across leadtimes, however you can also aggregate across times using `-Tx time`.
