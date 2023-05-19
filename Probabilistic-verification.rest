@@ -13,7 +13,7 @@ The reliability diagram requires a single threshold, which must be specified usi
 
 .. code-block:: bash
 
-   verif ECMWF.nc MEPS.nc -m reliability -r 2
+   verif ECMWF.nc MEPS.nc -m reliability -r 10.8
 
 [[images/reliability.png]]
 
@@ -34,9 +34,9 @@ The Brier score decomposed into reliability, resolution, and uncertainty terms c
 
 .. code-block:: bash
 
-   verif ECMWF.nc MEPS.nc -m bsrel -r 2
-   verif ECMWF.nc MEPS.nc -m bsres -r 2
-   verif ECMWF.nc MEPS.nc -m bsunc -r 2
+   verif ECMWF.nc MEPS.nc -m bsrel -r 10.8
+   verif ECMWF.nc MEPS.nc -m bsres -r 10.8
+   verif ECMWF.nc MEPS.nc -m bsunc -r 10.8
 
 Economic value
 --------------
