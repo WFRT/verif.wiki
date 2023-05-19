@@ -15,20 +15,10 @@ You can also watch the Verif introduction presentation given at the 2017 America
 Example dataset
 -------------------------
 
-To do the tutorial you need to **download the short-range wind speed dataset**:  [[MEPS.nc|https://thredds.met.no/thredds/fileServer/metusers/thomasn/verif_datasets/wind/MEPS.nc]] and [[ECMWF.nc|https://thredds.met.no/thredds/fileServer/metusers/thomasn/verif_datasets/wind/ECMWF.nc]]. Alternatively, you can [[create your own dataset|Arranging-my-own-data]] and use those files instead.
+To do the tutorial you need to **download the short-range wind speed dataset**:  [[MEPS.nc|https://thredds.met.no/thredds/fileServer/metusers/thomasn/verif_datasets/wind/MEPS.nc]] and [[ECMWF.nc|https://thredds.met.no/thredds/fileServer/metusers/thomasn/verif_datasets/wind/ECMWF.nc]]. Alternatively, you can [[create your own dataset|Arranging-my-own-data]] and use those files instead. Or have a look at other available datasets: https://github.com/WFRT/verif/discussions/categories/datasets.
 
-These files include precipitation forecasts and observations for 147 stations across Norway. The forecasts are from the operational weather models used by the Norwegian Meteorological Institute (MET) and Swedish Meteorological and Hydrological Institute (SMHI). Forecasts are from the 10-member MetCoOp ensemble, which is based on the AROME weather model at 2.5 km resolution. Observations come from a subset of MET's weather stations across Norway. The dataset includes 6 hour precipitation for the Oct-Dec 2016 time period and for forecast lead-times 6 to 36 hours.
+These files include wind speed forecasts and observations for 202 stations across Norway. The MEPS.nc file contains forecasts for a regional NWP model used at MET Norway, which has 30 ensemble members and a grid resolution of 2.5 km. ECMWF.nc contains forecasts from ECMWF's global medium-range ensemble prediction system, which has 51 members and a resolution of roughly 18 km. The dataset includes data for the May 2020 - December 2022 time period and for forecast lead-times 6 to 48 hours.
 
 The dataset contains both deterministic and probabilistic forecasts, which will allow you to test many features of Verif. 
 The map below shows what locations are included in the dataset.
 [[images/map.jpg]]
-
-The ``raw.nc`` file are direct model output. The deterministic forecast is the ensemble median and probabilistic forecast are computed using the fraction of ensemble members above each threshold.
-
-The ``cal.nc`` is a statistically calibrated version of the raw file. The deterministic forecast has been calibrated by applying a **quantile-quantile correction** separately for each forecast lead time (but pooled over all stations and dates). For the probabilistic part, a **zero-adjusted Gamma distribution** is fitted using information from the raw ensemble. The distribution has three parameters, which are set by:
-
-- mean = a + b * ensemble_mean^(1/3)
-- variance = c + d * ensemble_mean
-- Pr[Precip = 0] = e + f * ensemble_mean + g * ensemble_fraction + h * ensemble_mean^(1/3)
-
-Coefficients a-h are constant throughout the country, but vary with leadtime. They have been optimized to produce optimal results for the stations in the dataset. We will use Verif to investigate the performance of this calibration scheme against the raw forecasts. The deterministic calibration was done using [[pointpp|https://github.com/metno/pointpp]] and the probabilistic using [[gridpp|https://github.com/metno/gridpp]].
