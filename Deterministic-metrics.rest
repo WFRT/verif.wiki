@@ -28,6 +28,8 @@ Forecast errors
    verif ECMWF.nc MEPS.nc -m mae
    verif ECMWF.nc MEPS.nc -m rmse
 
+MEPS has lower mean absolute error (MAE). Also not the gradual increase in error with increasing leadtime.
+
 [[images/mae.png]]
 
 Correlation
