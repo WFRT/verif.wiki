@@ -5,3 +5,5 @@ Verif can aggregate scores in time. This can be useful if you have hourly data a
 ```bash
 verif ECMWF.nc MEPS.nc -m mae -T 24 -Tagg max -o 24:48
 ```
+
+![](images/aggregate.png)
