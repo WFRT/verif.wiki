@@ -3,11 +3,19 @@ Deterministic metrics compute scores based on the observation and (deterministic
 Forecast biases
 ---------------
 
-Bias is a standard way to check correspondence between observations and forecasts. For wind speed, multiplicative bias (-m mbias) is likely more relevant.
+Bias is a standard way to check correspondence between observations and forecasts. It shows the average
+forecast minus the average observed:
 
 .. code-block:: bash
 
    verif ECMWF.nc MEPS.nc -m bias
+
+[[images/bias.png]]
+
+As is clear from this figure, the ECMWF model underestimates wind slightly. For variables such as wind speed and precipitation, multiplicative bias (-m mbias) is likely more relevant:
+
+.. code-block:: bash
+
    verif ECMWF.nc MEPS.nc -m mbias
 
 [[images/mbias.png]]
@@ -26,11 +34,12 @@ Forecast errors
 .. code-block:: bash
 
    verif ECMWF.nc MEPS.nc -m mae
-   verif ECMWF.nc MEPS.nc -m rmse
 
-MEPS has lower mean absolute error (MAE). Also not the gradual increase in error with increasing leadtime.
+MEPS has lower mean absolute error (MAE). Also note the gradual increase in error with increasing leadtime.
 
 [[images/mae.png]]
+
+Another metric that indicate forecast errors is root mean squared error (`-m rmse`).
 
 Correlation
 -----------
@@ -42,5 +51,7 @@ Three types of correlation are supported:
    verif ECMWF.nc MEPS.nc -m corr
    verif ECMWF.nc MEPS.nc -m rankcorr
    verif ECMWF.nc MEPS.nc -m kendallcorr
+
+The first one is shown here:
 
 [[images/corr.png]]

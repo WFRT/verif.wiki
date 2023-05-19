@@ -63,6 +63,9 @@ spread_skill.$(EXT):
 meteo.$(EXT):
 	verif $(CAL) -m meteo -f $@ $(OPT) -l 18700 -d 20211101
 
+bias.$(EXT):
+	verif $(F) -m bias -f $@ $(OPT)
+
 mbias.$(EXT):
 	verif $(F) -m mbias -f $@ $(OPT)
 
