@@ -30,8 +30,6 @@ Forecast errors
 
 [[images/mae.png]]
 
-Note that the MAE of the calibrated forecast is higher than the raw forecast. This is a consequence of the choice of post-processing method. This is common with the QQ approach (see [[Taylor diagram|https://github.com/WFRT/verif/wiki/Special-diagrams#taylor-diagram]] for further information).
-
 Correlation
 -----------
 
