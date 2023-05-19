@@ -123,6 +123,8 @@ For figures other than maps, the x and y coordinates are annotated:
 
 [[images/annotate.png]]
 
+The font size of the annotations can be set using ``-afs``.
+
 Grid lines (v1.3.0)
 ----------
 
