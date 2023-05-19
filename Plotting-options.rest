@@ -113,7 +113,7 @@ elevation, use this:
 
    verif raw.nc -m mae -type map -latrange 59,61 -lonrange 5,8 -maptype simple -a -af value,elev
 
-[[images/annotate_map.png]]
+[[images/annotate_af.png]]
 
 For figures other than maps, the x and y coordinates are annotated:
 
