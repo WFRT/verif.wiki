@@ -15,7 +15,7 @@ The reliability diagram requires a single threshold, which must be specified usi
 
    verif ECMWF.nc MEPS.nc -m reliability -r 2
 
-[[images/reliability2.png]]
+[[images/reliability.png]]
 
 As mentioned earlier, ``-b below`` can be used to show the reliability diagram for observations below the threshold instead.
 
@@ -45,7 +45,7 @@ Economic value
 
    verif ECMWF.nc MEPS.nc -m economicvalue -r 2
 
-[[images/economic2.png]]
+[[images/economic.png]]
 
 PIT-histogram
 -------------
