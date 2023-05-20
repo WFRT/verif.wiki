@@ -21,7 +21,6 @@
 * Other
   - [[Useful scripts]]
   - [[Using Verif as a module]]
-  - [[Using Verif with R]]
   - [[Tab completion]]
   - [[Developer notes]]
   - [[FAQ]]
