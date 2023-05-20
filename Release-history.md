@@ -1,5 +1,5 @@
 ## Version 1.2
-This version was released June 19, 2021
+This version was released June 19, 2021.
 
 - Uses cartopy instead of matplotlib Basemap for map generation. Basemap is deprecated and not developed anymore.
 - ``-proj`` is no longer supported
