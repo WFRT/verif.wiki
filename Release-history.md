@@ -1,3 +1,42 @@
+## Version 1.1
+This version was released October 2, 2019.
+
+**New features**
+
+- Added python 3.7 support (thanks to `@tommz9 <https://github.com/tommz9>`_)
+- Support for reading OpenDAP files, meaning that verif can read files directly from a remote server supporting OpenDAP (for example `thredds <https://www.unidata.ucar.edu/software/thredds/current/tds/>`_).
+- Read arbitrary fields (such as pre-computed CRPS) from file
+- Added `helper scripts <https://github.com/WFRT/verif/wiki/Useful-scripts>`_ to convert ensemble data to probabilistic information.
+- Added axes: ``-x leadtimeday``, ``-x timeofday``, ``-x dayofyear``, ``-x monthofyear``, ``-x dayofmonth``, ``-x day``
+- Added ``-a`` to `annotate <https://github.com/WFRT/verif/wiki/Plotting-options#annotations>`_ graphs (put text next to each data point)
+- Added ``-x obs`` and ``-x fcst`` to plot scores as a function of observed or forecasted value
+- Allow subsetting of forecasts initialized at certain times of the day (``-tod``)
+- Added ``-type rank``, ``-type impact``, and ``-type mapimpact``
+- Added ``-obsrange`` to subset based on observed values
+- Accept vector input for ``-ms`` and ``-lw`` 
+- Allow quantiles and threshold fields to be used as fcst or obs.
+- ``-m diff`` can be used to show the difference in `aggregated statistics <https://github.com/WFRT/verif/wiki/Distribution-differences>`_.
+- Added ``-m ratio`` to show the ratio of aggregated statistics.
+
+**Changes to command-line options**
+
+- ``-ls`` no longer accepts marker specification, e.g. o-. Markers must be specified separately using -ma (e.g. ``-ls - -ma o``).
+
+**New metrics/diagrams**
+
+- ``-m bssrel`` Brier skill score, reliability component
+- ``-m bssres`` Brier skill score, resolution component
+- ``-m autocorr`` to show autocorrelation of error in space or time
+- ``-m diff`` to show difference in aggregated statistics
+- ``-m fss`` to show fractions skill score
+- ``-m pithistslope`` to show slope of the pit histogram
+- ``-m pithistshape`` to show the shape of the pit histogram (e.g. U-shape)
+- ``-m ratio`` to show ratio of aggregated statistics
+
+**Changes to metrics**
+
+- Renamed ``-m pitdev`` to ``-m pithistdev``
+
 ## Version 1.0
 There are several changes to version 1. If you have prepared input files that worked with v0.4,
 then they should still work with v1.0.
