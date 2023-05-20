@@ -6,7 +6,7 @@ Here is a list of frequently asked questions (FAQ):
 
 **Does Verif support interpolation from grid to points?**
 
-*No, Verif requires the user to interpolate gridded forecasts to the observation points. There are many packages that does this (checkout  https://github.com/metno/gridpp)*
+*No, Verif requires the user to interpolate gridded forecasts to the observation points. There are many packages that does this (checkout  https://github.com/metno/gridpp).*
 
 **Can I do  spatial verification with Verif?**
 
