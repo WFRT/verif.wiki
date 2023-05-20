@@ -1,4 +1,4 @@
-Threshold-based metrics evaluate forecasts based on their ability to predict the exceedance or non-exceedance of a threshold. For example for a threshold of 10 m/s, observations and forecasts can be categorized into hit, false alarm, miss, and correct rejection:
+Threshold-based metrics evaluate forecasts based on their ability to predict the exceedance or non-exceedance of a threshold. For example for a precipitation threshold of 20 mm, observations and forecasts can be categorized into hit, false alarm, miss, and correct rejection:
 [[images/scatter.jpg]]
 
 The thresholding creates a contingency table with values of a, b, c, and d. In general, better forecasts have more hits (a) and correct rejections (d) and fewer false alarms (b) and misses (d).
