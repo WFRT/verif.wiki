@@ -87,6 +87,19 @@ The aggregator will work in combination with the specified dimension (``-x``). S
 
 Quantiles are specified by using any number between 0 and 1, as in the example above. Note that not every metric supports this option. For example, ``-m corr`` does not support this as there is no natural way that an aggregator can be used in the calculation of correlation.
 
+Listing contents of files
+-------------------------
+
+To see what is available in the files, run one or more of the following:
+
+.. code-block:: bash
+
+   verif ECMWF.nc MEPS.nc --list-times
+   verif ECMWF.nc MEPS.nc --list-dates
+   verif ECMWF.nc MEPS.nc --list-locations
+   verif ECMWF.nc MEPS.nc --list-quantiles
+   verif ECMWF.nc MEPS.nc --list-tresholds
+
 Plotting on maps
 ----------------
 
