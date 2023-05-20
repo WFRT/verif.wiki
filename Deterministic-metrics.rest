@@ -20,14 +20,6 @@ As is clear from this figure, the ECMWF model underestimates wind slightly. For 
 
 [[images/mbias.png]]
 
-The high resolution MEPS has less bias, as it hovers around 1. Biases vary throughout the season as shown by a monthly plot:
-
-.. code-block:: bash
-
-   verif ECMWF.nc MEPS.nc -m mbias -x month -xrot 30
-
-[[images/mbias_month.png]]
-
 Forecast errors
 ---------------
 
