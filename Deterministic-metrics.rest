@@ -31,7 +31,7 @@ MEPS has lower mean absolute error (MAE). Also note the gradual increase in erro
 
 [[images/mae.png]]
 
-Another metric that indicate forecast errors is root mean squared error (`-m rmse`).
+Another metric that indicate forecast errors is root mean squared error (``-m rmse``).
 
 Correlation
 -----------
