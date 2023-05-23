@@ -17,7 +17,7 @@ Example dataset
 
 To do the tutorial you need to **download the short-range wind speed dataset**:  [[MEPS.nc|https://thredds.met.no/thredds/fileServer/metusers/thomasn/verif_datasets/wind/MEPS.nc]] and [[ECMWF.nc|https://thredds.met.no/thredds/fileServer/metusers/thomasn/verif_datasets/wind/ECMWF.nc]]. Alternatively, [[create your own dataset|Arranging-my-own-data]] or have a look at other [[available datasets|https://github.com/WFRT/verif/discussions/categories/datasets]].
 
-These files include wind speed forecasts and observations for 202 stations across Norway. The MEPS.nc file contains forecasts for a regional NWP model used at MET Norway, which has 30 ensemble members and a grid resolution of 2.5 km. ECMWF.nc contains forecasts from ECMWF's global medium-range ensemble prediction system, which has 51 members and a resolution of roughly 18 km. The dataset includes data for the May 2020 - December 2022 time period and for forecast lead-times 6 to 48 hours.
+The tutorial dataset files include wind speed forecasts and observations for 202 stations across Norway. The MEPS.nc file contains forecasts for a regional NWP model used at MET Norway, which has 30 ensemble members and a grid resolution of 2.5 km. ECMWF.nc contains forecasts from ECMWF's global medium-range ensemble prediction system, which has 51 members and a resolution of roughly 18 km. The dataset includes data for the May 2020 - December 2022 time period and for forecast lead-times 6 to 48 hours.
 
 The dataset contains both deterministic and probabilistic forecasts, which will allow you to test many features of Verif. 
 The map below shows what locations are included in the dataset.
