@@ -60,6 +60,12 @@ brier2.$(EXT):
 brier_skill_score.$(EXT):
 	verif $(F) -m bss -f $@ $(OPT)
 
+bsdecomp.$(EXT):
+	verif $(F) -m bsdecomp -r $(THRESHOLD) -f $@ $(OPT)
+
+murphy.$(EXT):
+	verif $(F) -m murphy -r $(THRESHOLD) -f $@ $(OPT)
+
 spread_skill.$(EXT):
 	verif $(F) -m spreadskill -f $@ $(OPT) -sp
 
