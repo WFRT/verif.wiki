@@ -60,7 +60,7 @@ The contribution of reliability and resolution to the brier skill score can be c
 Brier score decomosition
 ------------------------
 
-The Brier score components can be visualized in a Brier score decomposition diagram. It plots the (lack of) reliability on the x-axis, and the resolution (or discrmination) on the y-axis. The diagnonal lines represents the total Brier score.
+The Brier score components can be visualized in a Brier score decomposition diagram. It plots the (lack of) reliability on the x-axis, and the resolution (or discrmination) on the y-axis. The diagonal lines represents the total Brier score. The yellow line represents the uncertainty. Forecasts below the yellow lines do not have any skill relative to climatology.
 
 .. code-block:: bash
    verif ECMWF.nc MEPS.nc -m bsdecomp -r 10.8 
