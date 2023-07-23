@@ -60,10 +60,12 @@ The contribution of reliability and resolution to the brier skill score can be c
 Brier score decomosition
 ------------------------
 
-The Brier score components can be visualized in a Brier score decompoisition diagram
+The Brier score components can be visualized in a Brier score decomposition diagram
 
 .. code-block:: bash
    verif ECMWF.nc MEPS.nc -m bsdecomp -r 10.8 
+
+[[images/bcdecomp.png]]
 
 Economic value
 --------------
