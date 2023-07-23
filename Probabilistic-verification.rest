@@ -57,6 +57,13 @@ The contribution of reliability and resolution to the brier skill score can be c
    verif ECMWF.nc MEPS.nc -m bssrel -r 10.8
    verif ECMWF.nc MEPS.nc -m bssres -r 10.8
 
+Brier score decomosition
+------------------------
+
+The Brier score components can be visualized in a Brier score decompoisition diagram
+
+.. code-block:: bash
+   verif ECMWF.nc MEPS.nc -m bsdecomp -r 10.8 
 
 Economic value
 --------------
