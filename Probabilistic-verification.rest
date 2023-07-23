@@ -100,7 +100,7 @@ Discrimination diagram
 
 [[images/discrimination2.png]]
 
-Murphy diagram
+Murphy diagram (v1.3)
 --------------
 
 .. code-block:: bash
