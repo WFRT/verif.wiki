@@ -38,6 +38,14 @@ The Brier score decomposed into reliability, resolution, and uncertainty terms c
    verif ECMWF.nc MEPS.nc -m bsres -r 10.8
    verif ECMWF.nc MEPS.nc -m bsunc -r 10.8
 
+These  components can be visualized in a Brier score decomposition diagram. It plots the reliability component on the x-axis, and the resolution component on the y-axis. The diagonal lines represents the total Brier score. The yellow line represents the uncertainty. Forecasts below the yellow lines do not have any skill relative to climatology.
+
+.. code-block:: bash
+   verif ECMWF.nc MEPS.nc -m bsdecomp -r 10.8 
+
+[[images/bsdecomp.png]]
+
+
 Brier skill score
 -----------------
 
@@ -56,16 +64,6 @@ The contribution of reliability and resolution to the brier skill score can be c
 
    verif ECMWF.nc MEPS.nc -m bssrel -r 10.8
    verif ECMWF.nc MEPS.nc -m bssres -r 10.8
-
-Brier score decomposition (v1.3)
-------------------------
-
-The Brier score components can be visualized in a Brier score decomposition diagram. It plots the reliability component on the x-axis, and the resolution component on the y-axis. The diagonal lines represents the total Brier score. The yellow line represents the uncertainty. Forecasts below the yellow lines do not have any skill relative to climatology.
-
-.. code-block:: bash
-   verif ECMWF.nc MEPS.nc -m bsdecomp -r 10.8 
-
-[[images/bsdecomp.png]]
 
 Economic value
 --------------
