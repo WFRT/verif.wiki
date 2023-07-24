@@ -1,15 +1,35 @@
 ## Version 1.3
 This version will be released August 2023.
 
-**New metrics/diagrams**
+This version was released XXXX, XXXX.
 
+## New metrics and diagrams
+
+- ``-m nnsec`` shows the normalized Nash-Sutcliffe efficiency coefficient
+- ``-m kge`` shows the Kling-Gupta efficiency index
+- ``-m spread`` to show the spread between two quantiles
+- ``-m quantilecoverage`` to measure fraction of observations within quantile bands
+- ``-m quantile`` to plot specific forecast quantiles
+- ``-m threshold`` to plot specific threshold probabilities
 - ``-m murphy`` to show a Murphy diagram
 - ``-m bsdecomp`` to show a Broer score decomposition diagram
-- ``-m kge`` to show the Kling-Gupta efficiency index
-- ``-m nnsec`` to show the normalized Nash-Sutcliffe efficiency coefficient
 
-**New command-line options**
-- ``-m T`` to show a Murphy diagram
+**Updated metrics and diagrams**
+
+- ``-m obsfcst`` now allows -q to plot quantiles together with obs and fcst
+- ``-m fss`` now allows -x leadtime to plot fractions skill score in time
+
+**New plotting options**
+
+- ``-af`` sets which fields are shown in annotation
+- ``-afs`` sets the font size of the annotation
+- ``-gc`` sets the color of the grid lines
+- ``-gs`` sets the style of the grid lines
+- ``-gw`` sets the width of the grid lines
+
+**New data manipulation options**
+
+- ``-T``, ``-Tagg``, and ``-Tx`` aggregates observations and forecasts across time or leadtimes
 
 ## Version 1.2
 This version was released June 19, 2021.
