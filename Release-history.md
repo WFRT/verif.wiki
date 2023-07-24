@@ -3,6 +3,9 @@ This version will be released August 2023.
 
 - ``-m murphy`` to show a Murphy diagram
 - ``-m bsdecomp`` to show a Broer score decomposition diagram
+- ``-m kge`` to show the Kling-Gupta efficiency index
+- ``-m nnsec`` to show the normalized Nash-Sutcliffe efficiency coefficient
+
 
 ## Version 1.2
 This version was released June 19, 2021.
