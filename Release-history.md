@@ -1,3 +1,9 @@
+## Version 1.3
+This version will be released August 2023.
+
+- ``-m murphy`` to show a Murphy diagram
+- ``-m bsdecomp`` to show a Broer score decomposition diagram
+
 ## Version 1.2
 This version was released June 19, 2021.
 
