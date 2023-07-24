@@ -19,7 +19,7 @@ The reliability diagram requires a single threshold, which must be specified usi
 
 As mentioned earlier, ``-b below`` can be used to show the reliability diagram for observations below the threshold instead.
 
-Brier score
+Brier score and its decomposition
 -----------
 
 .. code-block:: bash
