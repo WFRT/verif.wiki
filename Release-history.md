@@ -1,8 +1,6 @@
 ## Version 1.3
 This version will be released August 2023.
 
-This version was released XXXX, XXXX.
-
 ## New metrics and diagrams
 
 - ``-m nnsec`` shows the normalized Nash-Sutcliffe efficiency coefficient
