@@ -1,7 +1,7 @@
 ## Version 1.3
 This version will be released August 2023.
 
-## New metrics and diagrams
+**New metrics and diagrams**
 
 - ``-m nnsec`` shows the normalized Nash-Sutcliffe efficiency coefficient
 - ``-m kge`` shows the Kling-Gupta efficiency index
