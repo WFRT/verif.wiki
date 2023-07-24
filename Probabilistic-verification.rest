@@ -103,6 +103,8 @@ Discrimination diagram
 Murphy diagram (v1.3)
 --------------
 
+See https://arxiv.org/abs/2301.10803 for more details.
+
 .. code-block:: bash
    verif ECMWF.nc MEPS.nc -m murphy -r 10.8
 
