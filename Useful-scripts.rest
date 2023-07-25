@@ -10,6 +10,8 @@ It is generally easier to write data into the Verif text format. However the Net
 Accumulating variables
 ----------------------
 
+Note that since version 1.3, accumulation can be done by the verif program on the fly. See the section on [[Aggregating in time|Aggregating-in-time]].
+
 In some cases, it can be useful to verify forecasts for accumulated values. For example, your file may contain hourly precipitation values, but you wish to verify 24-hour accumulated precipitation forecasts and observations. To do this, a script has been provided (in ./scripts/) that will create accumulated values for any window length.
 
 .. code-block:: bash
