@@ -87,3 +87,9 @@ variables, and attributes are understood by Verif:
       : x1 = 100;                                       // Discrete mass at upper boundary (e.g. 100% for relative humidity). Omit otherwise.
       : verif_version = "1.0.0";                        // Not required, but will be parsed in the future if format changes
       }
+
+Tools for generating files
+--------------------------
+
+.. code-block:: bash
+   pip install gridpp
