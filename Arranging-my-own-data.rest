@@ -98,7 +98,6 @@ Tools for generating files
    pip install gridpp
 
 .. code-block:: python
-
    import gridpp
    import numpy as np
    import netCDF4
@@ -123,6 +122,15 @@ Tools for generating files
    interpolated_values = gridpp.bilinear(grid, points, values)
    print(f"Output size: {interpolated_values.shape}")
 
-   with open
-   for ileadtime in range(interpolated_values.shape[0]):
-      
+   # Write text-based Verif file
+   ofilename = "verif.txt"
+   with open(ofilename, 'w') as file:
+       file.write("date hour leadtime lat lon fcst\n")
+       date = 20220601
+       hour = 0
+       for ileadtime in range(interpolated_values.shape[0]):
+           for ipoint in range(len(point_lats)):
+               lat = point_lats[ipoint]
+               lon = point_lons[ipoint]
+               fcst = interpolated_values[ileadtime, ipoint]
+               file.write(f"{date} {hour} {ileadtime} {lat} {lon} {fcst}\n")
