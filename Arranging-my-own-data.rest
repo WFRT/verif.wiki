@@ -103,7 +103,7 @@ Tools for generating files
    import numpy as np
    import netCDF4
 
-   filename = ""
+   filename = "https://thredds.met.no/thredds/fileServer/metusers/thomasn/verif_datasets/interpolation/meps_20220601T00Z.nc"
 
    file = netCDF4.Dataset(filename)
    grid_lats = file.variables["latitude"][:]
