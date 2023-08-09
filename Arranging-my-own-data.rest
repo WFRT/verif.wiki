@@ -91,5 +91,29 @@ variables, and attributes are understood by Verif:
 Tools for generating files
 --------------------------
 
+**Interpolating from grid to points**
+
 .. code-block:: bash
+
    pip install gridpp
+
+.. code-block:: python
+
+   import gridpp
+   import numpy as np
+   import netCDF4
+
+   filename = ""
+
+   file = netCDF4.Dataset(filename)
+   grid_lats = file.variables["latitude"][:]
+   grid_lons = file.variables["longitude"][:]
+   values = file.variables["air_temperature_2m"][:]
+   grid = gridpp.Grid(grid_lats, grid_lons)
+
+   point_lats = [59.94, 60.383]
+   point_lons = [10.72, 5.3327]
+
+   points = gridpp.Points(point_lats, point_lons)
+
+   interpolated_values = gridpp.bilinear(grid, points, values)
