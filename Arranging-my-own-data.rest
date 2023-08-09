@@ -88,7 +88,7 @@ variables, and attributes are understood by Verif:
       : verif_version = "1.0.0";                        // Not required, but will be parsed in the future if format changes
       }
 
-Example generation of verif file
+Example code for generating a verif file
 --------------------------
 
 The following example interpolates a temperature field from a gridded forecast file to a set of two points. It then creates a Verif file (verif.txt) containing the interpolated point forecasts. In this example we have not added in the observations.
