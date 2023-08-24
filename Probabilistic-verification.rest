@@ -17,7 +17,7 @@ The reliability diagram requires a single threshold, which must be specified usi
 
 [[images/reliability.png]]
 
-As mentioned earlier, ``-b below`` can be used to show the reliability diagram for observations below the threshold instead.
+As mentioned earlier, ``-b below`` can be used to show the reliability diagram for observations below the threshold instead. To create a simpler graph that does not show the bin frequency and the uncertainty bands, use ``-simple``. To set what probability bins are shown, use ``-q 0:0.1:1``.
 
 Brier score and its decomposition
 -----------
