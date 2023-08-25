@@ -1,19 +1,21 @@
 Probabilistic verification requires the input files to contain exceedance probabilities for thresholds, or quantile forecasts. To see which thresholds and quantiles are available in your inout files, use:
 
-.. code-block:: bash
-
-   verif ECMWF.nc MEPS.nc --list-thresholds --list-quantiles
+```bash
+verif ECMWF.nc MEPS.nc --list-thresholds --list-quantiles
+```
 
 The following metrics and diagrams require one or more thresholds or quantiles, which are specified using ``-r`` and ``-q`` respectively.
+
+[Reliability-diagram](#reliability-diagram)
 
 Reliability diagram
 -------------------
 
 The reliability diagram requires a single threshold, which must be specified using ``-r``.  To see a reliability diagram for the 2 mm threshold, use:
 
-.. code-block:: bash
-
-   verif ECMWF.nc MEPS.nc -m reliability -r 10.8
+```bash
+verif ECMWF.nc MEPS.nc -m reliability -r 10.8
+```
 
 [[images/reliability.png]]
 
@@ -32,16 +34,17 @@ If no thresholds are specified, then all thresholds available as CDFs in the inp
 
 The Brier score decomposed into reliability, resolution, and uncertainty terms can be computed using:
 
-.. code-block:: bash
-
-   verif ECMWF.nc MEPS.nc -m bsrel -r 10.8
-   verif ECMWF.nc MEPS.nc -m bsres -r 10.8
-   verif ECMWF.nc MEPS.nc -m bsunc -r 10.8
+```bash
+verif ECMWF.nc MEPS.nc -m bsrel -r 10.8
+verif ECMWF.nc MEPS.nc -m bsres -r 10.8
+verif ECMWF.nc MEPS.nc -m bsunc -r 10.8
+```
 
 These  components can be visualized in a Brier score decomposition diagram. It plots the reliability component on the x-axis, and the resolution component on the y-axis. The diagonal lines represents the total Brier score. The yellow line represents the uncertainty. Forecasts below the yellow lines do not have any skill relative to climatology.
 
-.. code-block:: bash
-   verif ECMWF.nc MEPS.nc -m bsdecomp -r 10.8 
+```bash
+verif ECMWF.nc MEPS.nc -m bsdecomp -r 10.8 
+```
 
 [[images/bsdecomp.png]]
 
@@ -52,9 +55,9 @@ Brier skill score
 The Brier skill score is the fractional improvement of the Brier score relative to a climatological reference
 forecast (we have used the uncertainty for this):
 
-.. code-block:: bash
-
-   verif ECMWF.nc MEPS.nc -m bss
+```bash
+verif ECMWF.nc MEPS.nc -m bss
+```
 
 [[images/brier_skill_score.png]]
 
@@ -68,9 +71,9 @@ The contribution of reliability and resolution to the brier skill score can be c
 Economic value
 --------------
 
-.. code-block:: bash
-
-   verif ECMWF.nc MEPS.nc -m economicvalue -r 10.8
+```bash
+verif ECMWF.nc MEPS.nc -m economicvalue -r 10.8
+```
 
 [[images/economic.png]]
 
@@ -79,9 +82,9 @@ Spread-skill diagram
 
 The spread of a forecast's distribution should be an indicator of how skillful the (median of the) forecast is. A narrow distribution should correspond to forecasts that are more skilled. To check this, the spreadskill diagram can be used:
 
-.. code-block:: bash
-
-   verif ECMWF.nc MEPS.nc -m spreadskill -sp
+```bash
+verif ECMWF.nc MEPS.nc -m spreadskill -sp
+```
 
 [[images/spread_skill.png]]
 
@@ -92,9 +95,9 @@ The ideal line (``-sp``) shows the expected RMSE of a Gaussian variable with the
 Discrimination diagram
 ----------------------
 
-.. code-block:: bash
-
-   verif ECMWF.nc MEPS.nc -m discrimination -r 10.8
+```bash
+verif ECMWF.nc MEPS.nc -m discrimination -r 10.8
+```
 
 [[images/discrimination2.png]]
 
@@ -103,8 +106,9 @@ Murphy diagram (v1.3)
 
 See https://arxiv.org/abs/2301.10803 for more details.
 
-.. code-block:: bash
-   verif ECMWF.nc MEPS.nc -m murphy -r 10.8
+```bash
+verif ECMWF.nc MEPS.nc -m murphy -r 10.8
+```
 
 [[images/murphy.png]]
 
@@ -120,9 +124,9 @@ The continuous ranked probability score can be computed in two ways.
 
 1. Precompute CRPS on your own and include it as a variable in the input files. If the field is called 'crps', then use the following:
 
-.. code-block:: bash
-
-   verif file.nc -m crps
+```bash
+verif file.nc -m crps
+```
 
 Any name can be used for these pre-computed fields, but it has to match the name used after ``-m`` and it cannot be the name of an existing metric (e.g. rmse).
 
