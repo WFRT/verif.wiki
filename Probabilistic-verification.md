@@ -1,12 +1,12 @@
-[Reliability-diagram](#reliability-diagram)<br>
-[Brier score and its decomposition](#Brier-score-and-its-decomposition)<br>
-[Brier skill score](#Brier-skill-score)<br>
-[Economic value](#Economic-value)<br>
-[Spread-skill diagram](#Spread-skill-diagram)<br>
-[Discrimination diagram](#Discrimination-diagram)<br>
-[Murphy diagram](#Murphy-diagram)<br>
-[PIT-histogram](#PIT-histogram)<br>
-[CRPS](#CRPS)<br>
+[Reliability-diagram](#reliability-diagram) &#x2022;
+[Brier score and its decomposition](#Brier-score-and-its-decomposition) &#x2022;
+[Brier skill score](#Brier-skill-score) &#x2022;
+[Economic value](#Economic-value) &#x2022;
+[Spread-skill diagram](#Spread-skill-diagram) &#x2022;
+[Discrimination diagram](#Discrimination-diagram) &#x2022;
+[Murphy diagram](#Murphy-diagram) &#x2022;
+[PIT-histogram](#PIT-histogram) &#x2022;
+[CRPS](#CRPS)
 
 Probabilistic verification requires the input files to contain exceedance probabilities for thresholds, or quantile forecasts. To see which thresholds and quantiles are available in your inout files, use:
 
