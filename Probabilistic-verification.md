@@ -10,9 +10,9 @@ The following metrics and diagrams require one or more thresholds or quantiles, 
 [Brier score and its decomposition](#Brier-score-and-its-decomposition)<br>
 [Brier skill score](#Brier-skill-score)<br>
 [Economic value](#Economic-value)<br>
-[Spread-skill diagram)(#Spread-skill-diagram)<br>
-[Discrimination diagram)(#Discrimination-diagram)<br>
-[Murphy diagram)(#Murphy-diagram)<br>
+[Spread-skill diagram](#Spread-skill-diagram)<br>
+[Discrimination diagram](#Discrimination-diagram)<br>
+[Murphy diagram](#Murphy-diagram)<br>
 [PIT-histogram](#PIT-histogram)<br>
 [CRPS](#CRPS)<br>
 
@@ -110,10 +110,9 @@ verif ECMWF.nc MEPS.nc -m discrimination -r 10.8
 
 [[images/discrimination2.png]]
 
-Murphy diagram (v1.3)
+Murphy diagram
 --------------
-
-See https://arxiv.org/abs/2301.10803 for more details.
+Available in v1.3. See https://arxiv.org/abs/2301.10803 for more details.
 
 ```bash
 verif ECMWF.nc MEPS.nc -m murphy -r 10.8
