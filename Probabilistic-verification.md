@@ -32,9 +32,9 @@ As mentioned earlier, ``-b below`` can be used to show the reliability diagram f
 Brier score and its decomposition
 -----------
 
-.. code-block:: bash
-
-   verif ECMWF.nc MEPS.nc -m bs
+```bash
+verif ECMWF.nc MEPS.nc -m bs
+```
 
 [[images/brier2.png]]
 
