@@ -71,10 +71,10 @@ verif ECMWF.nc MEPS.nc -m bss
 
 The contribution of reliability and resolution to the brier skill score can be computed using:
 
-.. code-block:: bash
-
-   verif ECMWF.nc MEPS.nc -m bssrel -r 10.8
-   verif ECMWF.nc MEPS.nc -m bssres -r 10.8
+```bash
+verif ECMWF.nc MEPS.nc -m bssrel -r 10.8
+verif ECMWF.nc MEPS.nc -m bssres -r 10.8
+```
 
 Economic value
 --------------
