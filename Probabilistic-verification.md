@@ -1,11 +1,3 @@
-Probabilistic verification requires the input files to contain exceedance probabilities for thresholds, or quantile forecasts. To see which thresholds and quantiles are available in your inout files, use:
-
-```bash
-verif ECMWF.nc MEPS.nc --list-thresholds --list-quantiles
-```
-
-The following metrics and diagrams require one or more thresholds or quantiles, which are specified using ``-r`` and ``-q`` respectively.
-
 [Reliability-diagram](#reliability-diagram)<br>
 [Brier score and its decomposition](#Brier-score-and-its-decomposition)<br>
 [Brier skill score](#Brier-skill-score)<br>
@@ -16,6 +8,13 @@ The following metrics and diagrams require one or more thresholds or quantiles, 
 [PIT-histogram](#PIT-histogram)<br>
 [CRPS](#CRPS)<br>
 
+Probabilistic verification requires the input files to contain exceedance probabilities for thresholds, or quantile forecasts. To see which thresholds and quantiles are available in your inout files, use:
+
+```bash
+verif ECMWF.nc MEPS.nc --list-thresholds --list-quantiles
+```
+
+The following metrics and diagrams require one or more thresholds or quantiles, which are specified using ``-r`` and ``-q`` respectively.
 
 Reliability diagram
 -------------------
