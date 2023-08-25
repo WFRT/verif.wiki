@@ -6,7 +6,16 @@ verif ECMWF.nc MEPS.nc --list-thresholds --list-quantiles
 
 The following metrics and diagrams require one or more thresholds or quantiles, which are specified using ``-r`` and ``-q`` respectively.
 
-[Reliability-diagram](#reliability-diagram)
+[Reliability-diagram](#reliability-diagram)<br>
+[Brier score and its decomposition](#Brier-score-and-its-decomposition)<br>
+[Brier skill score](#Brier-skill-score)<br>
+[Economic value](#Economic-value)<br>
+[Spread-skill diagram)(#Spread-skill-diagram)<br>
+[Discrimination diagram)(#Discrimination-diagram)<br>
+[Murphy diagram)(#Murphy-diagram)<br>
+[PIT-histogram](#PIT-histogram)<br>
+[CRPS](#CRPS)<br>
+
 
 Reliability diagram
 -------------------
