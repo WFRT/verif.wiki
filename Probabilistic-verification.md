@@ -1,4 +1,4 @@
-[Reliability-diagram](#reliability-diagram) &#x2022;
+[Reliability diagram](#reliability-diagram) &#x2022;
 [Brier score and its decomposition](#Brier-score-and-its-decomposition) &#x2022;
 [Brier skill score](#Brier-skill-score) &#x2022;
 [Economic value](#Economic-value) &#x2022;
