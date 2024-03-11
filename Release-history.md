@@ -1,5 +1,5 @@
 ## Version 1.3
-This version will be released August 2023.
+This version was released August 2023.
 
 **New metrics and diagrams**
 
