@@ -13,7 +13,7 @@
 * Visualization options
     - [[Colours and styles]]
     - [[Axes]]
-    - [[More about maps]]
+    - [[Maps]]
 * Data manipulation options
     - [[Subsetting data]]
     - [[Anomaly scores]]
