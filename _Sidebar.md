@@ -20,8 +20,8 @@
 * Datasets
    - [[Arranging my own data]]
 * [[Fair comparisons]]
-* [[List of metrics]]
 * Other
+  - [[List of metrics]]
   - [[Useful scripts]]
   - [[Using Verif as a module]]
   - [[Tab completion]]
