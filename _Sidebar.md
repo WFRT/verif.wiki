@@ -11,7 +11,8 @@
     - [[Impact plots]]
     - [[Distribution differences]]
 * Visualization options
-    - [[Plotting options]]
+    - [[Colours and styles]]
+    - [[Axes]]
     - [[More about maps]]
 * Data manipulation options
     - [[Subsetting data]]
