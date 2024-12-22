@@ -17,6 +17,7 @@
 * Data manipulation options
     - [[Subsetting data]]
     - [[Anomaly scores]]
+    - [[Time aggregation]]
 * Datasets
    - [[Arranging my own data]]
 * Other
