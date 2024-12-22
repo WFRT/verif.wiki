@@ -12,12 +12,12 @@
     - [[Distribution differences]]
 * Visualization options
     - [[Plotting options]]
-    - [[Aggregating in time]]
     - [[More about maps]]
 * Data manipulation options
     - [[Subsetting data]]
     - [[Anomaly scores]]
-    - [[Time aggregation]]
+    - [[Aggregating in time]]
+
 * Datasets
    - [[Arranging my own data]]
 * Other
