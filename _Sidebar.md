@@ -19,7 +19,6 @@
     - [[Anomaly scores]]
 * Datasets
    - [[Arranging my own data]]
-* [[Fair comparisons]]
 * Other
   - [[List of metrics]]
   - [[Useful scripts]]
