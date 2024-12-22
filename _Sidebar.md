@@ -19,6 +19,7 @@
     - [[Aggregating in time]]
 * Datasets
    - [[Arranging my own data]]
+   - [[Example datasets]]
 * Other
   - [[List of metrics]]
   - [[Useful scripts]]
