@@ -1,8 +1,7 @@
-* Tutorial
-  - [[Introduction|https://github.com/WFRT/verif/wiki]]
-  - [[Installation]]
-  - [[Basic usage]]
-  - Metrics and diagrams
+* [[Introduction|https://github.com/WFRT/verif/wiki]]
+* [[Installation]]
+* [[Basic usage]]
+* Metrics and diagrams
     - [[Deterministic metrics]]
     - [[Threshold-based metrics]]
     - [[Probabilistic verification]]
@@ -11,16 +10,16 @@
     - [[Rank plots]]
     - [[Impact plots]]
     - [[Distribution differences]]
-  - Visualization options
+* Visualization options
     - [[Plotting options]]
     - [[Aggregating in time]]
     - [[More about maps]]
-  - Data manipulation options
+* Data manipulation options
     - [[Subsetting data]]
     - [[Anomaly scores]]
-  - [[Arranging my own data]]
-  - [[Fair comparisons]]
-  - [[List of metrics]]
+* [[Arranging my own data]]
+* [[Fair comparisons]]
+* [[List of metrics]]
 * Other
   - [[Useful scripts]]
   - [[Using Verif as a module]]
