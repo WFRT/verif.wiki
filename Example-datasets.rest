@@ -1,0 +1,1 @@
+A number of datasets have been prepared in Verify format. These let you explore Verify in real-life applications. [[available datasets|https://github.com/WFRT/verif/discussions/categories/datasets]].
