@@ -17,7 +17,6 @@
     - [[Subsetting data]]
     - [[Anomaly scores]]
     - [[Aggregating in time]]
-
 * Datasets
    - [[Arranging my own data]]
 * Other
