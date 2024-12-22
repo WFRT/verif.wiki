@@ -17,7 +17,8 @@
 * Data manipulation options
     - [[Subsetting data]]
     - [[Anomaly scores]]
-* [[Arranging my own data]]
+* Datasets
+   - [[Arranging my own data]]
 * [[Fair comparisons]]
 * [[List of metrics]]
 * Other
