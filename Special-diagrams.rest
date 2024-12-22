@@ -63,7 +63,7 @@ The change diagram (``-m change``) shows how the forecast error (MAE) varies as 
 Fractions skill score
 ---------------------
 
-The fractions skill score (``-m fss`) shows the forecasts ability to predict the correct frequency of events at different spatial or temporal scales. Use ``-r`` to set the event threshold, and ``-b`` to set the interval type. By default, ``-m fss`` shows FSS in space, but you can use ``-x leadtime`` to compute the score across different temporal scales.
+The fractions skill score (``-m fss``) shows the forecasts ability to predict the correct frequency of events at different spatial or temporal scales. Use ``-r`` to set the event threshold, and ``-b`` to set the interval type. By default, ``-m fss`` shows FSS in space, but you can use ``-x leadtime`` to compute the score across different temporal scales.
 
 Since Verif does not support gridded fields, the spatial FSS values produced by Verif are only an approximation to the real FSS values you would get using a full gridded field. For a given spatial scale *S*, Verif computes the Brier score for each location, using all observations within a radius of *S*. This is then averaged and a Brier Skill Score is computed for that scale. As observational networks are irregularly spaced, the FSS is sampled unevenly in space, which can affect the results.
 
