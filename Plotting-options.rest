@@ -13,27 +13,7 @@ The legend strings provided will be applied to the files in the order they are l
 
 Other legend-specific options are ``-legloc`` and ``-legfs``, which sets where on the graph to place the legend and what font-size to use respectively. ``-legloc`` supports "best", "upper_right", "upper_left", "lower_left", "lower_right", "right", "center_left", "center_right", "lower_center", "upper_center", "center".
 
-Axis labels
------------
 
-To override the default axes labels, use ``-xlabel`` and ``-ylabel``. To set the label on the colorbar when ``-type map`` is used, use ``-clabel``.
-
-Axis limits
------------
-
-Axes are automatically scaled to contained the data, however they can be overridden by ``-xlim` and ``-ylim``
-
-.. code-block:: bash
-
-   verif ECMWF.nc MEPS.nc -m obsfcst -xlim 20,30 -ylim 0,2
-
-The axes can be transformed to a logarithmic scale using ``-xlog`` and ``-ylog``.
-
-To set the x-axis limits when the x-axis is a date, use the YYYYMMDD format for specifying the limits, for example:
-
-.. code-block:: bash
-
-   verif ECMWF.nc MEPS.nc -m obsfcst -x time -xlim 20161101,20161130
 
 Mathematical expression in labels
 ---------------------------------
@@ -42,17 +22,6 @@ Verif supports the use of Latex expressions in all labeling (-title, -xlabel, -y
 .. code-block:: bash
 
    verif ECMWF.nc MEPS.nc -m obsfcst -title "Example title $\sum_{i=0}^3$"
-
-Axis ticks
-----------
-
-To override the default placements of ticks on the x and y-axis, use ``-xticks`` and ``-yticks`` respectively:
-
-.. code-block:: bash
-
-   verif ECMWF.nc MEPS.nc -m obsfcst -xticks 1:5,11,20
-
-As with ``-xlim``, use the YYYYMMDD format for specifying ticks on date axes.
 
 Line colors, styles, and markers
 --------------------------------
