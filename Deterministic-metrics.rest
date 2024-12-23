@@ -47,3 +47,8 @@ Three types of correlation are supported:
 The first one is shown here:
 
 [[images/corr.png]]
+
+Standard deviation of errors
+---------
+
+It is identical to RMSE after the overall systematic bias is removed.
