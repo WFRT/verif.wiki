@@ -51,7 +51,7 @@ The first one is shown here:
 Standard deviation of errors
 ---------
 
-It is identical to RMSE after the overall systematic bias is removed.
+`-m stderror` computed the standard deviation of errors, and is identical to RMSE after the overall systematic bias is removed.
 
 .. code-block:: bash
 
