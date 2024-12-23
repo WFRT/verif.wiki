@@ -52,3 +52,7 @@ Standard deviation of errors
 ---------
 
 It is identical to RMSE after the overall systematic bias is removed.
+
+.. code-block:: bash
+
+   verif ECMWF.nc MEPS.nc -m stderror
