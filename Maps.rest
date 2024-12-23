@@ -1,4 +1,4 @@
-The ``-type map`` option plots verification scores separate for each location on a map.
+The ``-type map`` option plots verification scores separate for each location on a map. There are a.number of options that affect the way data is visualized.
 
 Colors
 ------
