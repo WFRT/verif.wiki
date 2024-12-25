@@ -12,8 +12,7 @@
     - [[Distribution differences]]
 * Visualization options
     - [[Colours and styles]]
-    - [[Axes]]
-    - [[Labels]]
+    - [[Axes and labels]]
     - [[Legend]]
     - [[Maps]]
 * Data manipulation options
