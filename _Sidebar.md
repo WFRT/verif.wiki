@@ -15,6 +15,7 @@
     - [[Axes and labels]]
     - [[Legend]]
     - [[Maps]]
+    - [[Annotations]]
 * Data manipulation options
     - [[Filtering]]
     - [[Anomaly scores]]
