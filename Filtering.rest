@@ -1,4 +1,4 @@
-By default, Verif uses all dates, leadtimes, and locations when computing a score. However, statistics on subsets of the full dataset can also be done.
+By default, Verif uses all dates, leadtimes, and locations that files have on common when computing a score. However, statistics on subsets of the full dataset can also be done by using filtering options.
 
 Filtering locations
 --------------------
