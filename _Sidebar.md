@@ -16,7 +16,7 @@
     - [[Legend]]
     - [[Maps]]
 * Data manipulation options
-    - [[Subsetting data]]
+    - [[Filtering]]
     - [[Anomaly scores]]
     - [[Aggregating in time]]
 * Datasets
