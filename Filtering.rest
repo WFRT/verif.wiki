@@ -17,7 +17,7 @@ Other subsetting options include ``-latrange``, ``-lonrange``, and ``-elevrange`
 
    verif ECMWF.nc MEPS.nc -m obsfcst -latrange 50,70 -lonrange 4,6 -elevrange 0,50
 
-To exclude a set of stations, use `-lx`.
+To exclude a set of stations, use ``-lx``. This is a good option to use for excluding a small number of stations, instead of having to provide a long listing of stations to ``-l``.
 
 Filtering leadtimes
 --------------------
