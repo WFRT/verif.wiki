@@ -20,6 +20,8 @@ To set the x-axis limits when the x-axis is a date, use the YYYYMMDD format for 
 
    verif ECMWF.nc MEPS.nc -m obsfcst -x time -xlim 20161101,20161130
 
+As with ``-xlim``, use the YYYYMMDD format for specifying ticks on date axes.
+
 Mathematical expression in labels
 ---------------------------------
 Verif supports the use of Latex expressions in all labeling (-title, -xlabel, -ylabel, -leg). Simply wrap the expression with $ signs. Here is an example:
@@ -54,13 +56,3 @@ There are three types of font sizes that can be specified:
 .. code-block:: bash
 
    verif ECMWF.nc MEPS.nc -m obsfcst -legfs 20 -labfs 8 -tickfs 15
-
-Mathematical expression in labels
----------------------------------
-Verif supports the use of Latex expressions in all labeling (-title, -xlabel, -ylabel, -leg). Simply wrap the expression with $ signs. Here is an example:
-
-.. code-block:: bash
-
-   verif ECMWF.nc MEPS.nc -m obsfcst -title "Example title $\sum_{i=0}^3$"
-
-As with ``-xlim``, use the YYYYMMDD format for specifying ticks on date axes.
