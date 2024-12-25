@@ -46,8 +46,6 @@ Forecast systems can initialize the forecast multiple times a day. To subset bas
 
    verif ECMWF.nc MEPS.nc -m obsfcst -tod 0
 
-The example data only has one initialization hour (0), so this has no effect in this case.
-
 Filtering based on observed values
 -----------------------------------
 
