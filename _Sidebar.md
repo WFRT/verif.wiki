@@ -13,6 +13,7 @@
 * Visualization options
     - [[Colours and styles]]
     - [[Axes]]
+    - [[Labels]]
     - [[Legend]]
     - [[Maps]]
 * Data manipulation options
