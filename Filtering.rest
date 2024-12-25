@@ -1,6 +1,6 @@
 By default, Verif uses all dates, leadtimes, and locations when computing a score. However, statistics on subsets of the full dataset can also be done.
 
-Subsetting locations
+Filtering locations
 --------------------
 
 Use the ``-l`` option to select a subset of stations:
@@ -17,7 +17,7 @@ Other subsetting options include ``-latrange``, ``-lonrange``, and ``-elevrange`
 
    verif ECMWF.nc MEPS.nc -m obsfcst -latrange 50,70 -lonrange 4,6 -elevrange 0,50
 
-Subsetting leadtimes
+Filtering leadtimes
 --------------------
 
 .. code-block:: bash
@@ -26,7 +26,7 @@ Subsetting leadtimes
 
 This selects lead-times 12, 18 and 36 (in this case these two lead-times represent precipitation during the daytime only). 
 
-Subsetting dates
+Filtering dates
 ----------------
 
 .. code-block:: bash
