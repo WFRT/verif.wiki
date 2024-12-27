@@ -29,6 +29,5 @@
   - [[Useful scripts]]
   - [[Using Verif as a module]]
   - [[Tab completion]]
-
   - [[Release history]]
   - [[Developer notes]]
