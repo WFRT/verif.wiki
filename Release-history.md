@@ -44,7 +44,7 @@ This version was released October 2, 2019.
 - Added python 3.7 support (thanks to [@tommz9](https://github.com/tommz9))
 - Support for reading OpenDAP files, meaning that verif can read files directly from a remote server supporting OpenDAP (for example [thredds](https://www.unidata.ucar.edu/software/thredds/current/tds)).
 - Read arbitrary fields (such as pre-computed CRPS) from file
-- Added `helper scripts <https://github.com/WFRT/verif/wiki/Useful-scripts>`_ to convert ensemble data to probabilistic information.
+- Added [helper scripts](https://github.com/WFRT/verif/wiki/Useful-scripts) to convert ensemble data to probabilistic information.
 - Added axes: ``-x leadtimeday``, ``-x timeofday``, ``-x dayofyear``, ``-x monthofyear``, ``-x dayofmonth``, ``-x day``
 - Added ``-a`` to [annotate](https://github.com/WFRT/verif/wiki/Annotations) graphs (put text next to each data point)
 - Added ``-x obs`` and ``-x fcst`` to plot scores as a function of observed or forecasted value
