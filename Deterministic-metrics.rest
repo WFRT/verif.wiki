@@ -56,15 +56,3 @@ Standard deviation of errors
 .. code-block:: bash
 
    verif ECMWF.nc MEPS.nc -m stderror
-
-Frequency of errors
--------------------
-Use `-m within` to measure the fraction of forecasts that have errors less than a threshold. At MET Norway, we often define a large forecast error for temperature to be +/-3°C. 
-
-Use `-r` to specify one or more thresholds. By default, the metric puts the threshold dimension on the x-axis. As expected, this shows that a higher fraction of forecasts are below the higher thresholds. Use `-b` to set the bin definitions. By default, this is below. The following:
-
-.. code-block:: bash
-
-   verif ECMWF.nc MEPS.nc -m within -r 3 -x leadtime
-
-shows the frequency of forecast errors that are below 3 m/s, for different leadtimes.
