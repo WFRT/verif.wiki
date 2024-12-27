@@ -24,10 +24,11 @@
    - [[Arranging my own data]]
    - [[Example datasets]]
 * Other
+  - [[FAQ]]
   - [[List of metrics]]
   - [[Useful scripts]]
   - [[Using Verif as a module]]
   - [[Tab completion]]
-  - [[Developer notes]]
-  - [[FAQ]]
+
   - [[Release history]]
+  - [[Developer notes]]
