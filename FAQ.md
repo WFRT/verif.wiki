@@ -14,7 +14,7 @@ Not really. Verif was designed for verification at point locations and many spat
 
 **How can I avoid the "double-penalty" problem with precipitation verification?**
 
-Verif does not support spatial scores like fractions skill score, which can be used to alleviate the problem. The other option is to aggregate observations and forecasts in time. This will partially solve this issue. In version 1.3 this is [[supported|Aggregating-in-time]]. Alternatively, create new input files by aggregating the data yourself. Check out [[Useful-scripts]] for a helper program to create aggregated Verif files.
+Verif does not support spatial scores like fractions skill score, which can be used to alleviate the problem. The other option is to aggregate observations and forecasts in time. This will partially solve this issue. In version 1.3 this is [[supported|Aggregating-in-time]].
 
 **If I have multiple verif files, do all files need to contain observations?**
 
