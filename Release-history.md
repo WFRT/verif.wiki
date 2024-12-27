@@ -10,7 +10,7 @@ This version was released March 10, 2024.
 - ``-m quantile`` to plot specific forecast quantiles
 - ``-m threshold`` to plot specific threshold probabilities
 - ``-m murphy`` to show a Murphy diagram
-- ``-m bsdecomp`` to show a Broer score decomposition diagram
+- ``-m bsdecomp`` to show a Brier score decomposition diagram
 
 **Updated metrics and diagrams**
 
