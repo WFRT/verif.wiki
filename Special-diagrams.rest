@@ -13,6 +13,8 @@ The scatter plot (``-m scatter``) shows observations on the x-axis and correspon
 
 The black lines show the distribution (in terms of percentiles) of the observations for different forecast values. These can be hidden by using ``-simple``.
 
+By default, all observation/forecast points are shown in the plot. Use `-x` to aggregate the pairs along a dimension. On this case, one point is shown for each value along the aggregation dimension. Use `-agg` to specify how to aggregate the points.
+
 Quantile-quantile plot
 ----------------------
 
