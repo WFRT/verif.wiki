@@ -6,6 +6,7 @@ Verif is a command-line tool, which is run as follows:
    
 where **files** refer to one or more [[specially formatted input files|Arranging-my-own-data]] with forecast and observation data, **metric** is one of over 90 verification metrics and diagrams, and **options** are a combination of over 60 different flags that modify the output plot.
 
+Verif sends data from the input files though a set of processing steps:
 .. image:: https://github.com/user-attachments/assets/3bc7da55-039e-4a73-9e50-89450425f45a
    :width: 200px
 
