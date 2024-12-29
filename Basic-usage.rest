@@ -6,6 +6,8 @@ Verif is a command-line tool, which is run as follows:
    
 where **files** refer to one or more [[specially formatted input files|Arranging-my-own-data]] with forecast and observation data, **metric** is one of over 90 verification metrics and diagrams, and **options** are a combination of over 60 different flags that modify the output plot.
 
+![1000012544](https://github.com/user-attachments/assets/3bc7da55-039e-4a73-9e50-89450425f45a)
+
 The first diagram we will look at is ``-m obsfcst``, which plots observations and forecasts together. By default, this is shown as a function of lead-time where data is averaged across all locations and forecast dates.
 
 .. code-block:: bash
