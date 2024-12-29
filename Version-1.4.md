@@ -1,6 +1,6 @@
-This is an unpublished release
-
 ## Version 1.4
+
+This is an unpublished release. This version allows ensemble data stored in files to be used by the metrics. This is an alternative to storing probabilistic forecasts on quantile and threshold probability form. The advantage of ensembles is that they can be aggregated in time with ``-T``.
 
 **New metrics and diagrams**
 - ``-m spreadskillratio``
