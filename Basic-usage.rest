@@ -13,7 +13,7 @@ Verif sends data from the input files though a set of processing steps:
 
 After input data is parsed, it is passed through optional anomaly, time aggregation, and filtering steps. Data is then stratified, scores computed, and finally visualized.
 
-The first diagram we will look at is ``-m obsfcst``, which plots observations and forecasts together. By default, this is shown as a function of lead-time where data is averaged across all locations and forecast dates.
+The first diagram we will look at is ``-m obsfcst``, which plots observations and forecasts together. By default, this is shown as a function of lead-time where data is averaged across all locations and forecast dates. In this lead-time us the stratification dimension.
 
 .. code-block:: bash
 
