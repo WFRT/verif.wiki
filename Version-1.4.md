@@ -4,7 +4,7 @@ This is an unpublished release. This version allows ensemble data stored in file
 
 **New metrics and diagrams**
 - ``-m spreadskillratio``
-- ``-m obsstddev`` Calculates the standard deviation of observations
+- ``-m obsstddev`` Calculates the standard deviation of observations. Thanks to @mokrzesa.
 - ``- m fcststddev`` Calculates the standard deviation of forecasts
 
 **Updated metrics and diagrams**
