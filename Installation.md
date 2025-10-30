@@ -32,7 +32,7 @@ If you want to install Verif from source (e.g. you want the latest code that has
 Then install Verif by executing the following inside the extracted folder:
 
 ```bash
-  python setup.py install
+  pip install -e .
 ```
 
 Troubleshooting
