@@ -134,14 +134,4 @@ The PIT histogram shows if the observation tends to fall evenly across different
 CRPS
 ----
 
-The continuous ranked probability score can be computed in two ways.
-
-1. Precompute CRPS on your own and include it as a variable in the input files. If the field is called 'crps', then use the following:
-
-```bash
-verif file.nc -m crps
-```
-
-Any name can be used for these pre-computed fields, but it has to match the name used after ``-m`` and it cannot be the name of an existing metric (e.g. rmse).
-
-2. Use the Brier score for multiple thresholds. 
+The continuous ranked probability score requires input files to have ensembles available.
