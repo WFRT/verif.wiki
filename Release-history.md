@@ -5,8 +5,8 @@ This version is under development
 - ``-m crps`` computes the continuous ranked probability score from an ensemble
 - ``-m rankhist`` shows a rank histogram
 - ``-m spreadskillratio`` computes the ratio of ensemble standard deviation to the root mean squared error of the ensemble mean
-- ``-m obsstddev` computes the standard deviation of observations
-- ``-m fcststddev` computes the standard deviation of forecasts
+- ``-m obsstddev`` computes the standard deviation of observations
+- ``-m fcststddev`` computes the standard deviation of forecasts
 
 **Updated metrics and diagrams**
 - ``-m spreadskill`` now uses the ensemble standard deviation as spread (instead of the spread between two quantiles)
