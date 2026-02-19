@@ -3,6 +3,7 @@ This version is under development
 
 **New metrics and diagrams**
 - ``-m crps`` computes the continuous ranked probability score from an ensemble
+- ``-m rankhist`` shows a rank histogram
 - ``-m spreadskillratio`` computes the ratio of ensemble standard deviation to the root mean squared error of the ensemble mean
 
 **Updated metrics and diagrams**
