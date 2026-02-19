@@ -1,3 +1,13 @@
+## Version 1.4
+This version is under development
+
+**New metrics and diagrams**
+- ``-m crps`` computes the continuous ranked probability score from an ensemble
+- ``-m spreadskillratio`` computes the ratio of ensemble standard deviation to the root mean squared error of the ensemble mean
+
+**Updated metrics and diagrams**
+- ``-m spreadskill`` now uses the ensemble standard deviation as spread (instead of the spread between two quantiles)
+
 ## Version 1.3
 This version was released March 10, 2024.
 
