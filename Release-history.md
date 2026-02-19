@@ -8,6 +8,7 @@ This version is under development
 
 **Updated metrics and diagrams**
 - ``-m spreadskill`` now uses the ensemble standard deviation as spread (instead of the spread between two quantiles)
+- ``-m spread`` now uses the ensemble standard deviation as spread (instead of the spread between two quantiles)
 
 ## Version 1.3
 This version was released March 10, 2024.
