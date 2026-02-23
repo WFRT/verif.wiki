@@ -6,6 +6,8 @@ To look at timeseries of forecasts (both deterministic and quantiles) and observ
 
 [[images/timeseries.png]]
 
+If the input files have ensemble members, these will be shown as well. To hide ensemble members, showing only the determinstic forecast, use ``-simple``.
+
 Showing forecast quantiles
 --------------------------
 
