@@ -1,5 +1,7 @@
 ## Version 1.4
-This version is under development
+This version is under development.
+
+This version actively uses ensemble members from the input files. 
 
 **New metrics and diagrams**
 - ``-m fcrps`` computes the fair continuous ranked probability score from an ensemble
