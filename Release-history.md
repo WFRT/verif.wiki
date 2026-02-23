@@ -17,6 +17,7 @@ This version actively uses ensemble members from the input files.
 
 **New data manipulation options**
 - ``-Tagg`` accepts change and abschange
+- ``-fcst`` accepts `ensemble:mean` and `ensemble:variance
 
 ## Version 1.3
 This version was released March 10, 2024.
