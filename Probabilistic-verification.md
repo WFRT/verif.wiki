@@ -134,4 +134,8 @@ The PIT histogram shows if the observation tends to fall evenly across different
 Fair CRPS
 ---------
 
-The continuous ranked probability score requires input files to have ensembles available.
+The fair continuous ranked probability score requires input files to have ensembles available. It can be computed using:
+
+```bash
+verif ECMWF.nc MEPS.nc -m fcrps
+```
