@@ -6,7 +6,7 @@
 [Discrimination diagram](#Discrimination-diagram) &#x2022;
 [Murphy diagram](#Murphy-diagram) &#x2022;
 [PIT-histogram](#PIT-histogram) &#x2022;
-[CRPS](#CRPS)
+[Fair CRPS](#Fair-CRPS)
 
 Probabilistic verification requires the input files to have fields that represent forecast uncertainty, which there are three ways:
 - ensemble members
@@ -131,7 +131,7 @@ PIT-histogram
 
 The PIT histogram shows if the observation tends to fall evenly across different quantiles in the forecast distributions. It is analogous to the rank histogram for ensembles. Use the ``-m pithist`` to plot the PIT-histogram. The example dataset does not contain the PIT values and therefore this diagram cannot be shown. The ``-r`` option sets the edges for the bins.
 
-CRPS
-----
+Fair CRPS
+---------
 
 The continuous ranked probability score requires input files to have ensembles available.
