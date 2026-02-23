@@ -90,7 +90,7 @@ variables, and attributes are understood by Verif:
       : verif_version = "1.0.0";                        // Not required, but will be parsed in the future if format changes
       }
 
-Note that `ensemble_mean` will be computed on the fly (from ensemble) if not provided. For large datasets, it can be convenient to include pre-computed ensemble_mean and ensemble_variance to quickly create spread-skill plots.
+Note that all probabilistic verification can be done if `ensemble` is provided, since quantiles and exceedance probabilities can be computed. In many situations, it may be more convenient to provide quantile and exceedance probabilities directly. Some metrics use ensemble mean and ensemble variance. These can be precomputed and provided in the input file. If not, they will automatically be computed on the fly. For large datasets, it may be convenient to precompute ensemble mean/variance and quantile/exceedance probabilities.
 
 Example code for generating a verif file
 --------------------------
