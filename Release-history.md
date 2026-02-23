@@ -2,7 +2,7 @@
 This version is under development
 
 **New metrics and diagrams**
-- ``-m crps`` computes the continuous ranked probability score from an ensemble
+- ``-m fcrps`` computes the fair continuous ranked probability score from an ensemble
 - ``-m rankhist`` shows a rank histogram
 - ``-m spreadskillratio`` computes the ratio of ensemble standard deviation to the root mean squared error of the ensemble mean
 - ``-m obsstddev`` computes the standard deviation of observations
@@ -12,6 +12,9 @@ This version is under development
 - ``-m spreadskill`` now uses the ensemble standard deviation as spread (instead of the spread between two quantiles)
 - ``-m spread`` now uses the ensemble standard deviation as spread (instead of the spread between two quantiles)
 - ``-m timeseries`` now also shows ensemble members
+
+**New data manipulation options**
+- ``-Tagg`` accepts change and abschange
 
 ## Version 1.3
 This version was released March 10, 2024.
