@@ -19,6 +19,8 @@ This version actively uses ensemble members from the input files.
 - ``-Tagg`` accepts change and abschange
 - ``-fcst`` accepts `ensemble:mean`, `ensemble:variance`, and `ensemble:<number>` (where number is an ensemble member index)
 
+Input files can now have a time axis with units other than seconds since 1970-01-01.
+
 ## Version 1.3
 This version was released March 10, 2024.
 
