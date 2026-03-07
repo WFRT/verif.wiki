@@ -16,4 +16,6 @@ Change in time
 --------------
 `-Tagg` additionally supports ``change``, which computes the change in value between the last and first value in the time interval. If the file has 6 hours timesteps, then `-T 12 -Tagg change` effectively gives you the 6 hour rate of change. This may be confusing, but the point is that there are only two timesteps within that time period, and therefore it becomes a 6 hour rate of change.
 
+A particularly useful verification metric for temperature in 6-hour files is `-T 30 -Tagg change`, as this rate of change is not affected by diurnal signals, and measures how good the forecasting system is at forecasting how different tomorrow's weather is than today's.
+
 ``-Tagg abschange`` gives the absolute value of change in time.
