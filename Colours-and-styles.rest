@@ -3,7 +3,7 @@ Lines in the graph can be customized
 Line colors, styles, and markers
 --------------------------------
 
-The lines are cycled through a set of predefined colors and styles. These can be overridden using ``-lc`` (line colors), ``-ls`` (line styles), ``-ms`` (market size), and ``-ma`` (markers) for example:
+The lines are cycled through a set of predefined colors and styles. These can be overridden using ``-lc`` (line colors), ``-ls`` (line styles), ``-ms`` (market size), and ``-ma`` (markers). Here is an example:
 
 .. code-block:: bash
 
