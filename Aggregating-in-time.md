@@ -14,4 +14,6 @@ By default, aggregation is performed across leadtimes, however you can also aggr
 
 Change in time
 --------------
-  `-Tagg` additionally supports ``change`` and ``abschange``, which computed the change and absolute value of change in time.
+`-Tagg` additionally supports ``change``, which computes the change in value between the last and first value in the time interval. If the file has 6 hours timesteps, then `-T 12 -Tagg change` effectively gives you the 6 hour rate of change.
+
+``-Tagg abschange`` gives the absolute value of change in time.
