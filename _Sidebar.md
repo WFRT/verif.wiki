@@ -1,5 +1,6 @@
 * [[Introduction|https://github.com/WFRT/verif/wiki]]
 * [[Installation]]
+* [[Release history]]
 * [[Basic usage]]
 * Metrics and diagrams
     - [[Deterministic metrics]]
@@ -29,5 +30,4 @@
   - [[Useful scripts]]
   - [[Using Verif as a module]]
   - [[Tab completion]]
-  - [[Release history]]
   - [[Developer notes]]
