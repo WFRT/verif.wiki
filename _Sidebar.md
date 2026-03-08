@@ -2,11 +2,11 @@
 * [[Installation]]
 * [[Release history]]
 * [[Basic usage]]
-* Deterministic metrics and diagrams
+* Deterministic verification
     - [[Deterministic metrics]]
     - [[Threshold-based metrics]]
     - [[Timeseries diagram]]
-* Probabilistic metrics and diagrams
+* Probabilistic verification
     - [[Probabilistic verification]]
     - Quantile metrics
     - Threshold metrics
