@@ -6,13 +6,13 @@
     - [[Deterministic metrics]]
     - [[Threshold-based metrics]]
     - [[Timeseries diagram]]
+    - [[Special diagrams]]
 * Probabilistic verification
     - [[Probabilistic verification]]
     - Quantile metrics
     - Threshold metrics
     - Ensemble metrics
 * Special diagrams
-    - [[Special diagrams]]
     - [[Rank plots]]
     - [[Impact plots]]
     - [[Distribution differences]]
