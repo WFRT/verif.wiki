@@ -2,11 +2,13 @@
 * [[Installation]]
 * [[Release history]]
 * [[Basic usage]]
-* Metrics and diagrams
+* Deterministic metrics and diagrams
     - [[Deterministic metrics]]
     - [[Threshold-based metrics]]
-    - [[Probabilistic verification]]
     - [[Timeseries diagram]]
+* Probabilistic metrics and diagrams
+    - [[Probabilistic verification]]
+* Special diagrams
     - [[Special diagrams]]
     - [[Rank plots]]
     - [[Impact plots]]
