@@ -1,6 +1,6 @@
 
 Probabilistic verification requires the input files to have fields that represent forecast uncertainty, which there are three ways:
-- [[Ensemble members]]
+- [Ensemble metrics](Ensemble members)
 - exceedance probabilities for thresholds
 - quantile forecasts
 
