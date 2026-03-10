@@ -7,8 +7,7 @@
     - [[Threshold-based metrics]]
     - [[Timeseries diagram]]
     - [[Special diagrams]]
-* Probabilistic verification
-    - [[Probabilistic verification]]
+* [[Probabilistic verification]]
     - Quantile metrics
     - Threshold metrics
     - Ensemble metrics
