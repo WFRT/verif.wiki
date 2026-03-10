@@ -1,5 +1,5 @@
 
-Probabilistic verification requires the input files to have fields that represent forecast uncertainty. There are three types of metrics in Verif:
+Probabilistic verification requires the input files to have fields that represent forecast uncertainty. There are three ways to provide this in Verif:
 - [Ensemble members](Ensemble-metrics)
 - [Exceedance probabilities for thresholds](Threshold-metrics)
 - [Quantile forecasts](Quantile-metrics)
