@@ -8,9 +8,9 @@
     - [[Timeseries diagram]]
     - [[Special diagrams]]
 * [[Probabilistic verification]]
-    - Quantile metrics
-    - Threshold metrics
-    - Ensemble metrics
+    - [[Quantile metrics]]
+    - [[Threshold metrics]]
+    - [[Ensemble metrics]]
 * Special diagrams
     - [[Rank plots]]
     - [[Impact plots]]
