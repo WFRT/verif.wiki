@@ -7,6 +7,7 @@
     - [[Threshold-based metrics]]
     - [[Timeseries diagram]]
     - [[Special diagrams]]
+    - [[Distribution differences]]
 * [[Probabilistic verification]]
     - [[Quantile metrics]]
     - [[Threshold metrics]]
@@ -14,7 +15,6 @@
 * Special diagrams
     - [[Rank plots]]
     - [[Impact plots]]
-    - [[Distribution differences]]
 * Visualization options
     - [[Colours and styles]]
     - [[Axes and labels]]
