@@ -2,11 +2,8 @@
 [Brier score and its decomposition](#Brier-score-and-its-decomposition) &#x2022;
 [Brier skill score](#Brier-skill-score) &#x2022;
 [Economic value](#Economic-value) &#x2022;
-[Spread-skill diagram](#Spread-skill-diagram) &#x2022;
 [Discrimination diagram](#Discrimination-diagram) &#x2022;
 [Murphy diagram](#Murphy-diagram) &#x2022;
-[PIT-histogram](#PIT-histogram) &#x2022;
-[Fair CRPS](#Fair-CRPS)
 
 Probabilistic verification requires the input files to have fields that represent forecast uncertainty, which there are three ways:
 - ensemble members
@@ -92,21 +89,6 @@ verif ECMWF.nc MEPS.nc -m economicvalue -r 10.8
 
 [[images/economic.png]]
 
-Spread-skill diagram
---------------------
-
-The spread of a forecast's distribution should be an indicator of how skillful the (median of the) forecast is. A narrow distribution should correspond to forecasts that are more skilled. To check this, the spreadskill diagram can be used:
-
-```bash
-verif ECMWF.nc MEPS.nc -m spreadskill -sp
-```
-
-[[images/spread_skill.png]]
-
-Verif uses the quantile information in the files. As spread it will use the width of the largest quantiles available. In this case it is the width between the 10th and 90th percentile. As skill, Verif uses the RMSE of the median of the distribution. To change which quantiles are used, use ``-q``. As with some other metrics, this diagram bins the x-axis, and the edges can be specified using ``-r``.
-
-The ideal line (``-sp``) shows the expected RMSE of a Gaussian variable with the given width.
-
 Discrimination diagram
 ----------------------
 
@@ -125,17 +107,3 @@ verif ECMWF.nc MEPS.nc -m murphy -r 10.8
 ```
 
 [[images/murphy.png]]
-
-PIT-histogram
--------------
-
-The PIT histogram shows if the observation tends to fall evenly across different quantiles in the forecast distributions. It is analogous to the rank histogram for ensembles. Use the ``-m pithist`` to plot the PIT-histogram. The example dataset does not contain the PIT values and therefore this diagram cannot be shown. The ``-r`` option sets the edges for the bins.
-
-Fair CRPS
----------
-
-The fair continuous ranked probability score requires input files to have ensembles available. This is a "fair" version of the CRPS that takes into account the sampling uncertainty related to a limited number of ensemble members. It can be computed using:
-
-```bash
-verif ECMWF.nc MEPS.nc -m fcrps
-```
