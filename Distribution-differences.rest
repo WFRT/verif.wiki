@@ -12,7 +12,7 @@ The bias metric (``-m bias``) shows the aggregated difference between forecast a
 
 [[images/bias_diff.png]]
 
-The left figure shows that MEPS has lower standard deviation of forecast bias. The right figure shows that the MEPS has forecast variability that is closer to the observed whereas ECMWF has too little variability.
+The left figure shows that MEPS has lower standard deviation of forecast bias. The right figure shows that the MEPS has forecast variability that is closer to the observed whereas iFS has too little variability.
 
 Ratio
 -----
