@@ -92,6 +92,12 @@ mbias_month.$(EXT):
 corr.$(EXT):
 	verif $(F) -m corr -f $@ $(OPT)
 
+within.$(EXT):
+	verif $(F) -m within -r 3 -b above -x leadtime -f $@ $(OPT)
+
+stderror.$(EXT):
+	verif $(F) -m stderror -f $@ $(OPT)
+
 colors.$(EXT):
 	verif $(F) -m obsfcst -lc red,[0.1,0.1,0.9] -ls -,None -ma "*,s" -f $@ $(OPT)
 

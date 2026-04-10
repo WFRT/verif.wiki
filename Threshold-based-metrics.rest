@@ -47,6 +47,8 @@ Use `-r` to specify one or more thresholds. By default, the metric puts the thre
 
 .. code-block:: bash
 
-   verif IFS.nc MEPS.nc -m within -r 3 -x leadtime
+   verif IFS.nc MEPS.nc -m within -r 3 -b above -x leadtime
 
-shows the frequency of forecast errors that are below 3 m/s, for different leadtimes.
+[[images/within.png]]
+
+shows the frequency of forecast errors that are above 3 m/s, for different leadtimes.

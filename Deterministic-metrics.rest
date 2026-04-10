@@ -56,3 +56,5 @@ Standard deviation of errors
 .. code-block:: bash
 
    verif IFS.nc MEPS.nc -m stderror
+
+[[images/stderror.png]]
