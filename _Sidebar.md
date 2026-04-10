@@ -9,8 +9,8 @@
     - [[Special diagrams]]
     - [[Distribution differences]]
 * [[Probabilistic verification]]
-    - [[Quantile metrics]]
     - [[Threshold metrics]]
+    - [[Quantile metrics]]
     - [[Ensemble metrics]]
 * Special diagrams
     - [[Rank plots]]
