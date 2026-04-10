@@ -7,7 +7,7 @@ The scatter plot (``-m scatter``) shows observations on the x-axis and correspon
 
 .. code-block:: bash
 
-   verif ECMWF.nc -m scatter
+   verif IFS.nc -m scatter
 
 [[images/scatterplot.png]]
 
@@ -22,7 +22,7 @@ The quantile-quantile plot (``-m qq``) is similar to the scatter plot, except th
 
 .. code-block:: bash
 
-   verif ECMWF.nc MEPS.nc -m qq -sp
+   verif IFS.nc MEPS.nc -m qq -sp
 
 [[images/qq.png]]
 
@@ -35,7 +35,7 @@ The conditional plot (``-m cond``) shows the average forecast value issued for d
 
 .. code-block:: bash
 
-   verif ECMWF.nc MEPS.nc -m cond -sp -r 0:10,12:2:20,25,30
+   verif IFS.nc MEPS.nc -m cond -sp -r 0:10,12:2:20,25,30
 
 [[images/cond.png]]
 
@@ -48,7 +48,7 @@ The Taylor diagram combines information about correlation, standard error, and R
 
 .. code-block:: bash
 
-   verif ECMWF.nc MEPS.nc -m taylor
+   verif IFS.nc MEPS.nc -m taylor
 
 [[images/taylor.png]]
 

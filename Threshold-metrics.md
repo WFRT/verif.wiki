@@ -15,7 +15,7 @@ Having ensemble members is the most flexible approach, and will allow you to gen
 To see which thresholds and quantiles are available in your input files, use:
 
 ```bash
-verif ECMWF.nc MEPS.nc --list-thresholds --list-quantiles
+verif IFS.nc MEPS.nc --list-thresholds --list-quantiles
 ```
 
 The following metrics and diagrams require one or more thresholds or quantiles, which are specified using ``-r`` and ``-q`` respectively.
@@ -26,7 +26,7 @@ Reliability diagram
 The reliability diagram requires a single threshold, which must be specified using ``-r``.  To see a reliability diagram for the 2 mm threshold, use:
 
 ```bash
-verif ECMWF.nc MEPS.nc -m reliability -r 10.8
+verif IFS.nc MEPS.nc -m reliability -r 10.8
 ```
 
 [[images/reliability.png]]
@@ -37,7 +37,7 @@ Brier score and its decomposition
 -----------
 
 ```bash
-verif ECMWF.nc MEPS.nc -m bs
+verif IFS.nc MEPS.nc -m bs
 ```
 
 [[images/brier2.png]]
@@ -47,15 +47,15 @@ If no thresholds are specified, then all thresholds available as CDFs in the inp
 The Brier score decomposed into reliability, resolution, and uncertainty terms can be computed using:
 
 ```bash
-verif ECMWF.nc MEPS.nc -m bsrel -r 10.8
-verif ECMWF.nc MEPS.nc -m bsres -r 10.8
-verif ECMWF.nc MEPS.nc -m bsunc -r 10.8
+verif IFS.nc MEPS.nc -m bsrel -r 10.8
+verif IFS.nc MEPS.nc -m bsres -r 10.8
+verif IFS.nc MEPS.nc -m bsunc -r 10.8
 ```
 
 These  components can be visualized in a Brier score decomposition diagram. It plots the reliability component on the x-axis, and the resolution component on the y-axis. The diagonal lines represents the total Brier score. The yellow line represents the uncertainty. Forecasts below the yellow lines do not have any skill relative to climatology.
 
 ```bash
-verif ECMWF.nc MEPS.nc -m bsdecomp -r 10.8 
+verif IFS.nc MEPS.nc -m bsdecomp -r 10.8 
 ```
 
 [[images/bsdecomp.png]]
@@ -68,7 +68,7 @@ The Brier skill score is the fractional improvement of the Brier score relative 
 forecast (we have used the uncertainty for this):
 
 ```bash
-verif ECMWF.nc MEPS.nc -m bss
+verif IFS.nc MEPS.nc -m bss
 ```
 
 [[images/brier_skill_score.png]]
@@ -76,15 +76,15 @@ verif ECMWF.nc MEPS.nc -m bss
 The contribution of reliability and resolution to the brier skill score can be computed using:
 
 ```bash
-verif ECMWF.nc MEPS.nc -m bssrel -r 10.8
-verif ECMWF.nc MEPS.nc -m bssres -r 10.8
+verif IFS.nc MEPS.nc -m bssrel -r 10.8
+verif IFS.nc MEPS.nc -m bssres -r 10.8
 ```
 
 Economic value
 --------------
 
 ```bash
-verif ECMWF.nc MEPS.nc -m economicvalue -r 10.8
+verif IFS.nc MEPS.nc -m economicvalue -r 10.8
 ```
 
 [[images/economic.png]]
@@ -93,7 +93,7 @@ Discrimination diagram
 ----------------------
 
 ```bash
-verif ECMWF.nc MEPS.nc -m discrimination -r 10.8
+verif IFS.nc MEPS.nc -m discrimination -r 10.8
 ```
 
 [[images/discrimination2.png]]
@@ -103,7 +103,7 @@ Murphy diagram
 Available in v1.3. See https://arxiv.org/abs/2301.10803 for more details.
 
 ```bash
-verif ECMWF.nc MEPS.nc -m murphy -r 10.8
+verif IFS.nc MEPS.nc -m murphy -r 10.8
 ```
 
 [[images/murphy.png]]

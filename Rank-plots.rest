@@ -2,7 +2,7 @@ In some cases, aggregate forecast errors are dominated by a few poor forecasts. 
 
 .. code-block:: bash
 
-   verif ECMWF.nc MEPS.nc -m corr -type rank -x all
+   verif IFS.nc MEPS.nc -m corr -type rank -x all
 
 [[images/rank.png]]
 
@@ -12,6 +12,6 @@ The rank information can also be shown on a map:
 
 .. code-block:: bash
 
-   verif ECMWF.nc MEPS.nc -m corr -type maprank -maptype simple
+   verif IFS.nc MEPS.nc -m corr -type maprank -maptype simple
 
 [[images/maprank.png]]

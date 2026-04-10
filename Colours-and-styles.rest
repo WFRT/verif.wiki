@@ -7,7 +7,7 @@ The lines are cycled through a set of predefined colors and styles. These can be
 
 .. code-block:: bash
 
-   verif ECMWF.nc MEPS.nc -m obsfcst -lc red,[0.1,0.1,0.9] -ls -,None -ma *,s
+   verif IFS.nc MEPS.nc -m obsfcst -lc red,[0.1,0.1,0.9] -ls -,None -ma *,s
 
 [[images/colors.png]]
 
@@ -26,4 +26,4 @@ By default, a grid is plotted. To hide the grid, use `-nogrid`. To adjust the co
 
 .. code-block:: bash
 
-   verif ECMWF.nc MEPS.nc -m mae -gc red -gs -- -gw 2
+   verif IFS.nc MEPS.nc -m mae -gc red -gs -- -gw 2

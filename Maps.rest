@@ -9,7 +9,7 @@ Firstly, the colors can be set using ``-cmap``. Some useful ones include RdBu, w
 
 .. code-block:: bash
 
-   verif ECMWF.nc MEPS.nc -m mbias -type map -cmap RdBu_r -clim 0,2
+   verif IFS.nc MEPS.nc -m mbias -type map -cmap RdBu_r -clim 0,2
 
 [[images/map_colors.png]]
 
@@ -20,7 +20,7 @@ To add a background map, use ``-maptype``. Use -maptype simple to add coastline,
 
 .. code-block:: bash
 
-   verif ECMWF.nc MEPS.nc -m mbias -type map -maptype sat -cmap RdBu_r -clim 0,2
+   verif IFS.nc MEPS.nc -m mbias -type map -maptype sat -cmap RdBu_r -clim 0,2
 
 [[images/map_basemap.png]]
 

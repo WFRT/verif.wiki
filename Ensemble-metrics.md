@@ -12,5 +12,5 @@ Fair CRPS
 The fair continuous ranked probability score requires input files to have ensembles available. This is a "fair" version of the CRPS that takes into account the sampling uncertainty related to a limited number of ensemble members. It can be computed using:
 
 ```bash
-verif ECMWF.nc MEPS.nc -m fcrps
+verif IFS.nc MEPS.nc -m fcrps
 ```

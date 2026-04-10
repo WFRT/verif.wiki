@@ -10,7 +10,7 @@ Axes are automatically scaled to contained the data, however they can be overrid
 
 .. code-block:: bash
 
-   verif ECMWF.nc MEPS.nc -m obsfcst -xlim 20,30 -ylim 0,2
+   verif IFS.nc MEPS.nc -m obsfcst -xlim 20,30 -ylim 0,2
 
 The axes can be transformed to a logarithmic scale using ``-xlog`` and ``-ylog``.
 
@@ -18,7 +18,7 @@ To set the x-axis limits when the x-axis is a date, use the YYYYMMDD format for 
 
 .. code-block:: bash
 
-   verif ECMWF.nc MEPS.nc -m obsfcst -x time -xlim 20161101,20161130
+   verif IFS.nc MEPS.nc -m obsfcst -x time -xlim 20161101,20161130
 
 As with ``-xlim``, use the YYYYMMDD format for specifying ticks on date axes.
 
@@ -28,7 +28,7 @@ Verif supports the use of Latex expressions in all labeling (-title, -xlabel, -y
 
 .. code-block:: bash
 
-   verif ECMWF.nc MEPS.nc -m obsfcst -title "Example title $\sum_{i=0}^3$"
+   verif IFS.nc MEPS.nc -m obsfcst -title "Example title $\sum_{i=0}^3$"
 
 Axis ticks
 ----------
@@ -37,7 +37,7 @@ To override the default placements of ticks on the x and y-axis, use ``-xticks``
 
 .. code-block:: bash
 
-   verif ECMWF.nc MEPS.nc -m obsfcst -xticks 1:5,11,20
+   verif IFS.nc MEPS.nc -m obsfcst -xticks 1:5,11,20
 
 Figure title
 ------------
@@ -55,4 +55,4 @@ There are three types of font sizes that can be specified:
 
 .. code-block:: bash
 
-   verif ECMWF.nc MEPS.nc -m obsfcst -legfs 20 -labfs 8 -tickfs 15
+   verif IFS.nc MEPS.nc -m obsfcst -legfs 20 -labfs 8 -tickfs 15

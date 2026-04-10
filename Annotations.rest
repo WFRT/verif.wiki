@@ -26,7 +26,7 @@ For figures other than maps, the x and y coordinates are annotated:
 
 .. code-block:: bash
 
-   verif ECMWF.nc MEPS.nc -m mae -a
+   verif IFS.nc MEPS.nc -m mae -a
 
 [[images/annotate.png]]
 

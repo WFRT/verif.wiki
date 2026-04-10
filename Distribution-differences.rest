@@ -7,8 +7,8 @@ The bias metric (``-m bias``) shows the aggregated difference between forecast a
 
 .. code-block:: bash
 
-   verif ECMWF.nc MEPS.nc -m bias -agg std
-   verif ECMWF.nc MEPS.nc -m diff -agg std
+   verif IFS.nc MEPS.nc -m bias -agg std
+   verif IFS.nc MEPS.nc -m diff -agg std
 
 [[images/bias_diff.png]]
 
@@ -20,7 +20,7 @@ Ratio
 
 .. code-block:: bash
 
-   verif ECMWF.nc MEPS.nc -m ratio -agg variance
+   verif IFS.nc MEPS.nc -m ratio -agg variance
 
 [[images/ratio.png]]
 
@@ -31,7 +31,7 @@ The frequency diagram (``-m freq``) shows how often each value is observed and f
 
 .. code-block:: bash
 
-   verif ECMWF.nc MEPS.nc -m freq -r 0,0.00001,1:10 -b =within
+   verif IFS.nc MEPS.nc -m freq -r 0,0.00001,1:10 -b =within
 
 since this creates the bins [0,0.00001), [0.00001,1), [1,2), and so forth. The first bin shows the non-occurrence of precipitation.
 

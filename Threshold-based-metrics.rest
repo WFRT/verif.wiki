@@ -7,7 +7,7 @@ Numerous metrics exist that use the values of a, b, c, and d. Commonly used ones
 
 .. code-block:: bash
 
-   verif ECMWF.nc MEPS.nc -m threat
+   verif IFS.nc MEPS.nc -m threat
 
 [[images/threat.png]]
 
@@ -15,13 +15,13 @@ This shows the threat score as the threshold is varied. Notice that the default 
 
 .. code-block:: bash
 
-   verif ECMWF.nc MEPS.nc -m threat -r 0:30
+   verif IFS.nc MEPS.nc -m threat -r 0:30
 
 If a different axis is specified, then verif shows the average threat score across all thresholds, for example:
 
 .. code-block:: bash
 
-   verif ECMWF.nc MEPS.nc -m threat -r 0:30 -x leadtime
+   verif IFS.nc MEPS.nc -m threat -r 0:30 -x leadtime
 
 [[images/threat2.png]]
 
@@ -35,7 +35,7 @@ For metrics that have multiple thresholds, ``-b within`` forces Verif to conside
 
 .. code-block:: bash
 
-   verif ECMWF.nc MEPS.nc -m threat -r 0:5:30 -b within
+   verif IFS.nc MEPS.nc -m threat -r 0:5:30 -b within
 
 [[images/threat_within.png]]
 
@@ -47,6 +47,6 @@ Use `-r` to specify one or more thresholds. By default, the metric puts the thre
 
 .. code-block:: bash
 
-   verif ECMWF.nc MEPS.nc -m within -r 3 -x leadtime
+   verif IFS.nc MEPS.nc -m within -r 3 -x leadtime
 
 shows the frequency of forecast errors that are below 3 m/s, for different leadtimes.

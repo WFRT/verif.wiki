@@ -5,7 +5,7 @@ Verif can aggregate scores in time. This can be useful if you have hourly data a
 It typically makes sense to exclude the leadtimes that are shorter than the aggregation period (using -o).
 
 ```bash
-verif ECMWF.nc MEPS.nc -m mae -T 24 -Tagg max -o 24:48
+verif IFS.nc MEPS.nc -m mae -T 24 -Tagg max -o 24:48
 ```
 
 ![](images/aggregate.png)

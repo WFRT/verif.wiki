@@ -4,7 +4,7 @@ The impact diagram is invoked by the ``-type impact`` option. It is applied to w
 
 .. code-block:: bash
 
-   verif ECMWF.nc MEPS.nc -m mae -type impact -sp -r 0:0.5:10
+   verif IFS.nc MEPS.nc -m mae -type impact -sp -r 0:0.5:10
 
 [[images/impact.png]]
 
@@ -12,6 +12,6 @@ To show the impact on a map use:
 
 .. code-block:: bash
 
-   verif ECMWF.nc MEPS.nc -m mae -type mapimpact -maptype simple
+   verif IFS.nc MEPS.nc -m mae -type mapimpact -maptype simple
 
 [[images/mapimpact.png]]

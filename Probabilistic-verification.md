@@ -9,6 +9,6 @@ Having ensemble members is the most flexible approach, and will allow you to gen
 To see which thresholds and quantiles are available in your input files, use:
 
 ```bash
-verif ECMWF.nc MEPS.nc --list-thresholds --list-quantiles
+verif IFS.nc MEPS.nc --list-thresholds --list-quantiles
 ```
 

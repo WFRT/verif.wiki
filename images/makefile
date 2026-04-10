@@ -1,10 +1,15 @@
-RAW=ECMWF.nc
+RAW=IFS.nc
 CAL=MEPS.nc
 F=$(RAW) $(CAL)
 EXT=png
 OPT=-dpi 75
 THRESHOLD=5
 THRESHOLD=10.8
+
+run_all_plots.sh:
+	grep png ../* | cut -d':' -f2 | grep images | cut -d'/' -f2 | cut -d']' -f 1 | cut -d')' -f 1| sort | uniq > $@
+	echo "Run 'for target in `cat run_all_plots.sh`; do make -B \$target; done'"
+
 
 obsfcst2.$(EXT):
 	verif $(F) -m obsfcst -f $@

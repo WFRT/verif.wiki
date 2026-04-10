@@ -2,7 +2,7 @@ To look at timeseries of forecasts (both deterministic and quantiles) and observ
 
 .. code-block:: bash
 
-   verif ECMWF.nc MEPS.nc -m timeseries -d 20211101:20211110
+   verif IFS.nc MEPS.nc -m timeseries -d 20211101:20211110
 
 [[images/timeseries.png]]
 
@@ -18,6 +18,6 @@ Forecast quantiles can also be plotted in the same graph by using ``-q``:
 
 .. code-block:: bash
 
-   verif ECMWF.nc -m timeseries -d 20211101:20211110 -q 0.1,0.9
+   verif IFS.nc -m timeseries -d 20211101:20211110 -q 0.1,0.9
 
 [[images/timeseries_with_quantiles.png]]

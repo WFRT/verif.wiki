@@ -8,7 +8,7 @@ forecast minus the average observed:
 
 .. code-block:: bash
 
-   verif ECMWF.nc MEPS.nc -m bias
+   verif IFS.nc MEPS.nc -m bias
 
 [[images/bias.png]]
 
@@ -16,7 +16,7 @@ As is clear from this figure, the ECMWF model underestimates wind slightly. For 
 
 .. code-block:: bash
 
-   verif ECMWF.nc MEPS.nc -m mbias
+   verif IFS.nc MEPS.nc -m mbias
 
 [[images/mbias.png]]
 
@@ -25,7 +25,7 @@ Forecast errors
 
 .. code-block:: bash
 
-   verif ECMWF.nc MEPS.nc -m mae
+   verif IFS.nc MEPS.nc -m mae
 
 MEPS has lower mean absolute error (MAE). Also note the gradual increase in error with increasing leadtime.
 
@@ -40,9 +40,9 @@ Three types of correlation are supported:
 
 .. code-block:: bash
 
-   verif ECMWF.nc MEPS.nc -m corr
-   verif ECMWF.nc MEPS.nc -m rankcorr
-   verif ECMWF.nc MEPS.nc -m kendallcorr
+   verif IFS.nc MEPS.nc -m corr
+   verif IFS.nc MEPS.nc -m rankcorr
+   verif IFS.nc MEPS.nc -m kendallcorr
 
 The first one is shown here:
 
@@ -55,4 +55,4 @@ Standard deviation of errors
 
 .. code-block:: bash
 
-   verif ECMWF.nc MEPS.nc -m stderror
+   verif IFS.nc MEPS.nc -m stderror

@@ -17,7 +17,7 @@ The first diagram we will look at is ``-m obsfcst``, which plots observations an
 
 .. code-block:: bash
 
-   verif ECMWF.nc MEPS.nc -m obsfcst
+   verif IFS.nc MEPS.nc -m obsfcst
 
 This opens a graphical display like this:
 
@@ -43,13 +43,13 @@ Verif can aggregate the values across these other dimensions, such as:
 
 .. code-block:: bash
 
-   verif ECMWF.nc MEPS.nc -m obsfcst -x time
-   verif ECMWF.nc MEPS.nc -m obsfcst -x leadtime
-   verif ECMWF.nc MEPS.nc -m obsfcst -x location
-   verif ECMWF.nc MEPS.nc -m obsfcst -x lat
-   verif ECMWF.nc MEPS.nc -m obsfcst -x lon
-   verif ECMWF.nc MEPS.nc -m obsfcst -x elev
-   verif ECMWF.nc MEPS.nc -m obsfcst -x no
+   verif IFS.nc MEPS.nc -m obsfcst -x time
+   verif IFS.nc MEPS.nc -m obsfcst -x leadtime
+   verif IFS.nc MEPS.nc -m obsfcst -x location
+   verif IFS.nc MEPS.nc -m obsfcst -x lat
+   verif IFS.nc MEPS.nc -m obsfcst -x lon
+   verif IFS.nc MEPS.nc -m obsfcst -x elev
+   verif IFS.nc MEPS.nc -m obsfcst -x no
 
 For example, if ``-x time`` is selected, then the average observation is computed across all lead-times and locations separately for each forecast initialization date. The default dimension is ``-x leadtime``. The option ``-x no`` specifies no aggregation dimension, meaning that all values are aggregated into one number. The plot turns into a bar graph, with one bar for each input.
 
@@ -57,11 +57,11 @@ The date dimension can be further aggregated by averaging all dates within (for 
 
 .. code-block:: bash
 
-   verif ECMWF.nc MEPS.nc -m obsfcst -x timeofday
-   verif ECMWF.nc MEPS.nc -m obsfcst -x day
-   verif ECMWF.nc MEPS.nc -m obsfcst -x week
-   verif ECMWF.nc MEPS.nc -m obsfcst -x month
-   verif ECMWF.nc MEPS.nc -m obsfcst -x year
+   verif IFS.nc MEPS.nc -m obsfcst -x timeofday
+   verif IFS.nc MEPS.nc -m obsfcst -x day
+   verif IFS.nc MEPS.nc -m obsfcst -x week
+   verif IFS.nc MEPS.nc -m obsfcst -x month
+   verif IFS.nc MEPS.nc -m obsfcst -x year
 
 ``-x timeofday`` slices the dataset based on what time of day each forecast was initialized on (not the time of day the forecast was valid for).
 
@@ -88,9 +88,9 @@ The aggregator will work in combination with the specified dimension (``-x``). S
 
 .. code-block:: bash
 
-   verif ECMWF.nc MEPS.nc -m obsfcst -agg median
-   verif ECMWF.nc MEPS.nc -m obsfcst -agg max -x location
-   verif ECMWF.nc MEPS.nc -m obsfcst -agg 0.9 -x month
+   verif IFS.nc MEPS.nc -m obsfcst -agg median
+   verif IFS.nc MEPS.nc -m obsfcst -agg max -x location
+   verif IFS.nc MEPS.nc -m obsfcst -agg 0.9 -x month
 
 Quantiles are specified by using any number between 0 and 1, as in the example above. Note that not every metric supports this option. For example, ``-m corr`` does not support this as there is no natural way that an aggregator can be used in the calculation of correlation.
 
@@ -101,11 +101,11 @@ To see what is available in the files, run one or more of the following:
 
 .. code-block:: bash
 
-   verif ECMWF.nc MEPS.nc --list-times
-   verif ECMWF.nc MEPS.nc --list-dates
-   verif ECMWF.nc MEPS.nc --list-locations
-   verif ECMWF.nc MEPS.nc --list-quantiles
-   verif ECMWF.nc MEPS.nc --list-tresholds
+   verif IFS.nc MEPS.nc --list-times
+   verif IFS.nc MEPS.nc --list-dates
+   verif IFS.nc MEPS.nc --list-locations
+   verif IFS.nc MEPS.nc --list-quantiles
+   verif IFS.nc MEPS.nc --list-tresholds
 
 Plotting on maps
 ----------------
@@ -114,7 +114,7 @@ By default, Verif plots graphs, however you can use the -type options to plot da
 
 .. code-block:: bash
 
-   verif ECMWF.nc MEPS.nc -m obs -type map
+   verif IFS.nc MEPS.nc -m obs -type map
 
 [[images/map.png]]
 
@@ -129,9 +129,9 @@ To create formatted text output, use ``-type text``:
 
 .. code-block:: bash
 
-   verif ECMWF.nc MEPS.nc -m obsfcst -type text
+   verif IFS.nc MEPS.nc -m obsfcst -type text
 
-   Leadtime            | obs        | ECMWF.nc   | MEPS.nc    | 
+   Leadtime            | obs        | IFS.nc   | MEPS.nc    | 
    6                   | 4.175      | 3.706      | 4.167      | 
    12                  | 3.831      | 3.531      | 3.915      | 
    18                  | 3.912      | 3.594      | 3.999      | 
@@ -145,9 +145,9 @@ or comma-separated output, use ``-type csv``:
 
 .. code-block:: bash
 
-   verif ECMWF.nc MEPS.nc -m obsfcst -type csv
+   verif IFS.nc MEPS.nc -m obsfcst -type csv
 
-   Leadtime,obs,ECMWF.nc,MEPS.nc
+   Leadtime,obs,IFS.nc,MEPS.nc
    6.0,4.17528,3.70597,4.1672
    12.0,3.83089,3.53139,3.91493
    18.0,3.91156,3.59399,3.99921
@@ -163,7 +163,7 @@ By default, the plot is shown in a graphical window that pops up. Verif can also
 
 .. code-block:: bash
 
-   verif ECMWF.nc MEPS.nc -m obsfcst -f image.png -fs 10,5 -dpi 300
+   verif IFS.nc MEPS.nc -m obsfcst -f image.png -fs 10,5 -dpi 300
 
 The file extension determines what type of image is saved. Verif will recognize standard file types such as pdf, gif, jpeg, png, eps, ps, svg, and tiff. The size of the figure is set by -fs width,heigh (in inches). The default resolution is 100 dots per inch, but this can be overridden by the -dpi flag.
 
