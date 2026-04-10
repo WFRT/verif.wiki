@@ -60,10 +60,10 @@ discrimination2.$(EXT):
 	verif $(F) -m discrimination -f $@ $(OPT) -r $(THRESHOLD)
 
 brier2.$(EXT):
-	verif $(F) -m bs -f $@ $(OPT)
+	verif $(F) -m bs -r 0:30 -f $@ $(OPT)
 
 brier_skill_score.$(EXT):
-	verif $(F) -m bss -f $@ $(OPT)
+	verif $(F) -m bss -r 0:30 -f $@ $(OPT)
 
 bsdecomp.$(EXT):
 	verif $(F) -m bsdecomp -r $(THRESHOLD) -f $@ $(OPT)
@@ -129,7 +129,7 @@ annotate.$(EXT):
 	verif $(F) -m mae -a -f $@ $(OPT)
 
 annotate_af.$(EXT):
-	verif $(RAW) -m mae -type map -a -af value,elev -f $@ $(OPT) -latrange 59,61 -lonrange 5,8 -maptype simple
+	verif $(RAW) -m mae -type map -a -af score,elev -f $@ $(OPT) -latrange 59,61 -lonrange 5,8 -maptype simple
 
 impact.$(EXT):
 	verif $(F) -m mae -type impact -f $@ $(OPT) -r 0:25
@@ -159,10 +159,10 @@ freq2.$(EXT):
 	verif $(F) -m freq -f freq2.$(EXT) -r 0,0.00001,1:10 -b =within $(OPT)
 
 timeseries.$(EXT):
-	verif $(F) -m timeseries -f timeseries.$(EXT) $(OPT) -d 20211101:20211110 -fs 10,5
+	verif $(F) -m timeseries -f timeseries.$(EXT) $(OPT) -d 20251101:20251110 -fs 10,5
 
 timeseries_with_quantiles.$(EXT):
-	verif $(RAW) -m timeseries -f timeseries_with_quantiles.$(EXT) $(OPT) -q 0.1,0.9 -d 20211101:20211110 -fs 10,5
+	verif $(RAW) -m timeseries -f timeseries_with_quantiles.$(EXT) $(OPT) -q 0.1,0.9 -d 20251101:20251110 -fs 10,5
 
 aggregate.$(EXT):
 	verif $(F) -m mae -T 24 -o 24:48 -Tagg max -f $@ $(OPT)

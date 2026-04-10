@@ -18,7 +18,7 @@ elevation, use this:
 
 .. code-block:: bash
 
-   verif raw.nc -m mae -type map -latrange 59,61 -lonrange 5,8 -maptype simple -a -af value,elev
+   verif raw.nc -m mae -type map -latrange 59,61 -lonrange 5,8 -maptype simple -a -af score,elev
 
 [[images/annotate_af.png]]
 

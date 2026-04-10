@@ -37,7 +37,7 @@ Brier score and its decomposition
 -----------
 
 ```bash
-verif IFS.nc MEPS.nc -m bs
+verif IFS.nc MEPS.nc -m bs -r 0:30
 ```
 
 [[images/brier2.png]]
@@ -68,7 +68,7 @@ The Brier skill score is the fractional improvement of the Brier score relative 
 forecast (we have used the uncertainty for this):
 
 ```bash
-verif IFS.nc MEPS.nc -m bss
+verif IFS.nc MEPS.nc -m bss -r 0:30
 ```
 
 [[images/brier_skill_score.png]]
