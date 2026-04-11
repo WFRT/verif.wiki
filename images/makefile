@@ -172,3 +172,6 @@ timeseries_with_quantiles.$(EXT):
 
 aggregate.$(EXT):
 	verif $(F) -m mae -T 24 -o 24:48 -Tagg max -f $@ $(OPT)
+
+quantile_score.$(EXT):
+	verif $(F) -m quantilescore -q 0.1:0.1:0.9 -x threshold -f $@ $(OPT)
