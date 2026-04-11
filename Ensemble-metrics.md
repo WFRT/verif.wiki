@@ -42,3 +42,5 @@ verif IFS.nc MEPS.nc -m spreadskillratio
 ```
 
 [[images/spreadskillratio.png]]
+
+Note that from this and the previous figure, it is clear that both models have too little spread.
