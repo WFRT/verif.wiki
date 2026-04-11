@@ -8,4 +8,4 @@ verif IFS.nc MEPS.nc -m quantilescore -q 0.1:0.1:0.9 -x threshold
 
 [[images/quantile_score.png]]
 
-The quantile score for quantile level 0.5 equals the mean absolute error.
+The quantile score for quantile level 0.5 equals the half of the mean absolute error.
