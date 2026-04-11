@@ -1,6 +1,6 @@
 UNDER CONSTRUCTION
 
-[PIT-histogram](#PIT-histogram) &#x2022;
+[Rank histogram](#Rank-histogram) &#x2022;
 [Fair CRPS](#Fair-CRPS)
 
 Rank histogram
