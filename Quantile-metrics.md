@@ -2,7 +2,7 @@ Quantile metrics assess quantiles of the probability distribution. The quantile 
 
 ## Inverse reliability diagram
 
-The  [[reliability diagram|Threshold-metrics#reliability-diagram]] looks at exceedance probabilities for a specific threshold. The inverse reliability diagram on the other hand looks at the frequency of observations e
+The  [[reliability diagram|Threshold-metrics#reliability-diagram]] looks at exceedance probabilities for a specific threshold. The inverse reliability diagram on the other hand looks at the frequency of observations that are below a specific quantile level, as a function of threshold.
 
 ```bash
 verif IFS.nc MEPS.nc -m invreliability -q 0.9
