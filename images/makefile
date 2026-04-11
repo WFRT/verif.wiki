@@ -50,6 +50,9 @@ economic.$(EXT):
 reliability.$(EXT):
 	verif $(F) -m reliability -f $@ $(OPT) -r $(THRESHOLD) -legloc "lower center"
 
+invreliability.$(EXT):
+	verif $(F) -m invreliability -f $@ $(OPT) -q 0.9 -legloc "lower center"
+
 # pithist.$(EXT):
 # 	verif $(F) -m pithist -f $@ $(OPT)
 
