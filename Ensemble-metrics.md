@@ -20,3 +20,5 @@ The fair continuous ranked probability score requires input files to have ensemb
 ```bash
 verif IFS.nc MEPS.nc -m fcrps
 ```
+
+[[images/fcrps.png]]
