@@ -8,7 +8,7 @@ THRESHOLD=10.8
 
 run_all_plots.sh:
 	grep png ../* | cut -d':' -f2 | grep images | cut -d'/' -f2 | cut -d']' -f 1 | cut -d')' -f 1| sort | uniq > $@
-	echo "Run 'for target in `cat run_all_plots.sh`; do make -B \$target; done'"
+	echo "Run 'for target in \`cat run_all_plots.sh\`; do make -B \$target; done'"
 
 
 obsfcst2.$(EXT):
@@ -175,3 +175,6 @@ aggregate.$(EXT):
 
 quantile_score.$(EXT):
 	verif $(F) -m quantilescore -q 0.1:0.1:0.9 -x threshold -f $@ $(OPT)
+
+rankhist.$(EXT):
+	verif $(F) -m rankhist -f $@ $(OPT) 
