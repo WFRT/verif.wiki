@@ -24,10 +24,21 @@ verif IFS.nc MEPS.nc -m fcrps
 Spread skill
 ------------
 
-This diagram shows the skill of the model (RMSE of the ensemble mean) as a function of spread (ensemble standard deviation):
+This diagram shows the skill of the model (RMSE of the ensemble mean) as a function of spread (ensemble standard deviation). Use `-sp`to show the 1-to-1 line, indicating that spread matches skill on average.
 
 ```bash
-verif IFS.nc MEPS.nc -m spreadskill
+verif IFS.nc MEPS.nc -m spreadskill -sp
 ```
 
 [[images/spreadskill.png]]
+
+Spread skill ratio
+------------------
+
+This diagram plots the ratio of spread to skill. Ideally, this should be 1.
+
+```bash
+verif IFS.nc MEPS.nc -m spreadskillratio
+```
+
+[[images/spreadskillratio.png]]
