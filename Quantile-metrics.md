@@ -2,6 +2,7 @@ Quantile metrics assess quantiles of the probability distribution. The quantile 
 
 ## Inverse reliability diagram
 
+The reliability diagram
 ```bash
 verif IFS.nc MEPS.nc -m invreliability -q 0.9
 ```
