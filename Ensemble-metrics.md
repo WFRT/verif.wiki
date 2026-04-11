@@ -3,10 +3,12 @@ UNDER CONSTRUCTION
 [PIT-histogram](#PIT-histogram) &#x2022;
 [Fair CRPS](#Fair-CRPS)
 
-PIT-histogram
+Rank histogram
 -------------
 
-The PIT histogram shows if the observation tends to fall evenly across different quantiles in the forecast distributions. It is analogous to the rank histogram for ensembles. Use the ``-m pithist`` to plot the PIT-histogram. The example dataset does not contain the PIT values and therefore this diagram cannot be shown. The ``-r`` option sets the edges for the bins.
+The rank histogram shows between which ensemble members the observation tends to fall between. For each case, the ensemble is sorted and the observation is given a rank based on where it ranks relative to the members:
+
+[[images/rankhist.png]]
 
 Fair CRPS
 ---------
