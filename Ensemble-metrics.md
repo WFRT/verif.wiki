@@ -20,3 +20,14 @@ verif IFS.nc MEPS.nc -m fcrps
 ```
 
 [[images/fcrps.png]]
+
+Spread skill
+------------
+
+This diagram shows the skill of the model (RMSE of the ensemble mean) as a function of spread (ensemble standard deviation):
+
+```bash
+verif IFS.nc MEPS.nc -m spreadskill
+```
+
+[[images/spreadskill.png]]
