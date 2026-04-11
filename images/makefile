@@ -184,3 +184,9 @@ rankhist.$(EXT):
 
 fcrps.$(EXT):
 	verif $(F) -m fcrps -f $@ $(OPT)
+
+spreadskill.$(EXT):
+	verif $(F) -m spreadskill -sp -f $@ $(OPT)
+
+spreadskillratio.$(EXT):
+	verif $(F) -m spreadskillratio -f $@ $(OPT)
