@@ -178,3 +178,6 @@ quantile_score.$(EXT):
 
 rankhist.$(EXT):
 	verif $(F) -m rankhist -f $@ $(OPT) 
+
+fcrps.$(EXT):
+	verif $(F) -m fcrps -f $@ $(OPT)
