@@ -1,5 +1,7 @@
 [Rank histogram](#Rank-histogram) &#x2022;
 [Fair CRPS](#Fair-CRPS)
+[Spread skill](#Spread-skill)
+[Spread skill ratio](#Spread-skill-ratio)
 
 Rank histogram
 -------------
