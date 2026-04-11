@@ -3,7 +3,9 @@ Quantile metrics assess quantiles of the probability distribution. The quantile 
 ## Quantile score
 
 ```bash
-verif IFS.nc MEPS.nc -m quantilescore -r 0.1:0.1:0.9 -x threshold
+verif IFS.nc MEPS.nc -m quantilescore -q 0.1:0.1:0.9 -x threshold
 ```
 
 [[images/quantile_score.png]]
+
+The quantile score for quantile level 0.5 equals the mean absolute error.
