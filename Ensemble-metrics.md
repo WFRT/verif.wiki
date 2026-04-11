@@ -10,7 +10,7 @@ The rank histogram shows between which ensemble members the observation tends to
 
 [[images/rankhist.png]]
 
-This plot shows that the observation too often fall in the lower and upper ranks of the ensembles. The ensembles likely has too little spread.
+This plot shows that the observation too often fall in the lower and upper ranks of the ensembles. Both ensemble systems likely have too little spread.
 
 Fair CRPS
 ---------
