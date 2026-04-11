@@ -5,9 +5,7 @@
 [Discrimination diagram](#Discrimination-diagram) &#x2022;
 [Murphy diagram](#Murphy-diagram) &#x2022;
 
-Threshold metrics look at the probability of 
-
-To specify the threshold, use ``-r``.
+Threshold metrics look at the probability of exceeding a given threshold (e.g probability of no rain). To specify the threshold, use ``-r``. By default, the event is defined as exceeding the threshold. Use ``-b below`` to define the event as not exceeding the threshold.
 
 Reliability diagram
 -------------------
