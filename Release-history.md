@@ -14,6 +14,7 @@ This version actively uses ensemble members from the input files.
 - ``-m spreadskill`` now uses the ensemble standard deviation as spread (instead of the spread between two quantiles)
 - ``-m spread`` now uses the ensemble standard deviation as spread (instead of the spread between two quantiles)
 - ``-m timeseries`` now also shows ensemble members
+- ``-m obsfcst`` now supports ``-type map`
 
 **New data manipulation options**
 - ``-Tagg`` accepts change and abschange
