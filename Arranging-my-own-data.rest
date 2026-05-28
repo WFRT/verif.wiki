@@ -13,7 +13,6 @@ variables, and attributes are understood by Verif:
       time = UNLIMITED;
       leadtime  = 48;
       location = 10;
-      ensemble = 21;
       threshold = 11;
       quantile = 11;
       ensemble_member = 5;
@@ -35,8 +34,8 @@ variables, and attributes are understood by Verif:
       float x(time, leadtime, location, quantile);      // Threshold corresponding to quantile
       float pit(time, leadtime, location);              // CDF for threshold=observation
       float ensemble(time, leadtime, location, ensemble_member); // Ensemble forecasts
-      float ensemble_mean(time, leadtime, location);    // Mean of ensemble forecasts
-      float ensemble_variance(time, leadtime, location);// Variance of ensemble forecasts
+      float ensemble_mean(time, leadtime, location);    // Mean of ensemble forecasts (optional)
+      float ensemble_variance(time, leadtime, location);// Variance of ensemble forecasts (optional)
 
    // global attributes:
       : long_name = "Precipitation";                    // Used to label axes in plots
