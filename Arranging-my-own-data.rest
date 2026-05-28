@@ -1,10 +1,11 @@
 The Verif input file formats support deterministic, probabilistic and ensemble forecast. Note that as of version 1.3, ensemble information is not actively used in Verif (but might in the future). To convert the ensemble forecasts to probabilistic forecasts, see the [[useful scripts|Useful-scripts]] page.
 
+The recommended format for input data is NetCDF, as this is much faster to read. Verif also supports a text format, which is easier to write to, but much slower to read. Both are described next.
+
 NetCDF-based input
 ------------------
 
-For larger datasets, the files in NetCDF are much quicker to read. If you have existing text files, you can either rewrite them into NetCDF or use this conversion [[script|Useful Scripts]]. The following dimensions,
-variables, and attributes are understood by Verif:
+NetCDF is an excellent file format for supporting multi-dimensional data, such as is used in Verif. The following dimensions, variables, and attributes are understood by Verif:
 
 .. code-block:: bash
 
