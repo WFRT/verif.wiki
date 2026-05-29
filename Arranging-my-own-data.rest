@@ -1,6 +1,4 @@
-The Verif input file formats support deterministic, probabilistic and ensemble forecast. Note that as of version 1.3, ensemble information is not actively used in Verif (but might in the future). To convert the ensemble forecasts to probabilistic forecasts, see the [[useful scripts|Useful-scripts]] page.
-
-The recommended format for input data is NetCDF, as this is much faster to read. Verif also supports a text format, which is easier to write to, but much slower to read. Both are described next.
+The Verif input file formats support deterministic, probabilistic and ensemble forecast. The recommended format for input data is NetCDF, as this is much faster to read. Verif also supports a text format, which is easier to write to, but much slower to read. Both are described next.
 
 NetCDF-based input
 ------------------
@@ -11,30 +9,30 @@ NetCDF is an excellent file format for supporting multi-dimensional data, such a
 
    netcdf format {
    dimensions:
-      time = UNLIMITED;
+      time = UNLIMITED;  
       leadtime  = 48;
       location = 10;
-      threshold = 11;
-      quantile = 11;
-      ensemble_member = 5;
+      ensemble_member = 5;                              // Optional
+      threshold = 11;                                   // Optional
+      quantile = 11;                                    // Optional
    variables:
       int time(time);                                   // Valid time of forecast initialization in
                                                         // number of seconds since 1970-01-01 00:00:00 +00:00
       float leadtime(leadtime);                         // Number of hours since forecast init
       int location(location);                           // Id for each station location
-      float threshold(threshold);
-      float quantile(quantile);                         // Numbers between 0 and 1
-      int ensemble_member(ensemble_member);             // Ensemble member number
+      float threshold(threshold);                       // Describes the threshold for exceedance probabilities (optional)
+      float quantile(quantile);                         // Describes the quantile levels. Numbers between 0 and 1  (optional)
+      int ensemble_member(ensemble_member);             // Ensemble member number (optional)
       float lat(location);                              // Decimal degrees latitude
       float lon(location);                              // Decimal degrees longitude
-      float altitude(location);                         // Altitude in meters
+      float altitude(location);                         // Altitude in meters (optional)
       float obs(time, leadtime, location);              // Observations
       float fcst(time, leadtime, location);             // Deterministic forecast
-      float cdf(time, leadtime, location, threshold);   // Accumulated prob at threshold
-      float pdf(time, leadtime, location, threshold);   // Probability density at threshold
-      float x(time, leadtime, location, quantile);      // Threshold corresponding to quantile
-      float pit(time, leadtime, location);              // CDF for threshold=observation
-      float ensemble(time, leadtime, location, ensemble_member); // Ensemble forecasts
+      float cdf(time, leadtime, location, threshold);   // Accumulated prob at threshold (optional)
+      float pdf(time, leadtime, location, threshold);   // Probability density at threshold (optional)
+      float x(time, leadtime, location, quantile);      // Threshold corresponding to quantile (optional)
+      float pit(time, leadtime, location);              // CDF for threshold=observation (optional)
+      float ensemble(time, leadtime, location, ensemble_member); // Ensemble forecasts (optional)
       float ensemble_mean(time, leadtime, location);    // Mean of ensemble forecasts (optional)
       float ensemble_variance(time, leadtime, location);// Variance of ensemble forecasts (optional)
 
@@ -46,7 +44,12 @@ NetCDF is an excellent file format for supporting multi-dimensional data, such a
       : verif_version = "1.0.0";                        // Not required, but will be parsed in the future if format changes
       }
 
-Note that all probabilistic verification can be done if `ensemble` is provided, since quantiles and exceedance probabilities can be computed. In many situations, it may be more convenient to provide quantile and exceedance probabilities directly. Some metrics use ensemble mean and ensemble variance. These can be precomputed and provided in the input file. If not, they will automatically be computed on the fly. For large datasets, it may be convenient to precompute ensemble mean/variance and quantile/exceedance probabilities.
+Deterministic forecasts are provided in `fcst`. To provide probabilistic forecasts, there are three options:
+* As probabilities of exceeding a given threshold (e.g probability of no rain). This requires the `threshold`and the `cdf` variable to be defined.
+* As quantiles of the forecast distribution (e.g. 90th percentile). This requires the `quantile`dimension and the `x` variable to be defined.
+* As ensemble members. This requires the `ensemble_member` dimension and the `ensemble`variable to be defined.
+
+Note that the most flexible approach is to provide ensemble members, since exceedance probabilities and quantiles can be computed on the fly by Verif. However, in some cases you may not have members available, in which case the exceedance probabilities and/or quantiles are better options. Some metrics use ensemble mean and ensemble variance. These can be precomputed and provided as ènsemble_mean`and ènsemble_variable`in the input file. If not, they will automatically be computed on the fly. For large datasets, it may be convenient to precompute these.
 
 Text-based input
 ----------------
