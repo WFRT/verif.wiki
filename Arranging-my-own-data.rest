@@ -53,7 +53,7 @@ Note that the most flexible approach is to provide ensemble members, since excee
 Text-based input
 ----------------
 
-The easiest option is to put your data into a text file that looks like this:
+Verif also supports a simple text format that looks like this:
 
 .. code-block:: bash
 
