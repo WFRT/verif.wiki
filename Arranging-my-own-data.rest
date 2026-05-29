@@ -29,7 +29,6 @@ NetCDF is an excellent file format for supporting multi-dimensional data, such a
       float obs(time, leadtime, location);              // Observations
       float fcst(time, leadtime, location);             // Deterministic forecast
       float cdf(time, leadtime, location, threshold);   // Accumulated prob at threshold (optional)
-      float pdf(time, leadtime, location, threshold);   // Probability density at threshold (optional)
       float x(time, leadtime, location, quantile);      // Threshold corresponding to quantile (optional)
       float pit(time, leadtime, location);              // CDF for threshold=observation (optional)
       float ensemble(time, leadtime, location, ensemble_member); // Ensemble forecasts (optional)
