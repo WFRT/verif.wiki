@@ -1,5 +1,5 @@
 ## Version 1.4
-This version is under development.
+This version was released May 29, 2026.
 
 This version actively uses ensemble members from the input files. 
 
