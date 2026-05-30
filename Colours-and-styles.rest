@@ -22,7 +22,7 @@ Line styles, colors, and markers are cycled. That is, if there are two linestyle
 Grid lines (v1.3.0)
 ----------
 
-By default, a grid is plotted. To hide the grid, use `-nogrid`. To adjust the color, style, and line width, use `-gc`, `-gs`, `-gw` respectively. For example:
+By default, a grid is plotted. To hide the grid, use ``-nogrid``. To adjust the color, style, and line width, use ``-gc``, ``-gs``, ``-gw`` respectively. For example:
 
 .. code-block:: bash
 
