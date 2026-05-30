@@ -159,15 +159,15 @@ or comma-separated output, use ``-type csv``:
 
 Saving a plot as an image
 -------------------------
-By default, the plot is shown in a graphical window that pops up. Verif can also save the image directly to file using the -f flag:
+By default, the plot is shown in a graphical window that pops up. Verif can also save the image directly to file using the ``-f`` flag:
 
 .. code-block:: bash
 
    verif IFS.nc MEPS.nc -m obsfcst -f image.png -fs 10,5 -dpi 300
 
-The file extension determines what type of image is saved. Verif will recognize standard file types such as pdf, gif, jpeg, png, eps, ps, svg, and tiff. The size of the figure is set by -fs width,heigh (in inches). The default resolution is 100 dots per inch, but this can be overridden by the -dpi flag.
+The file extension determines what type of image is saved. Verif will recognize standard file types such as pdf, gif, jpeg, png, eps, ps, svg, and tiff. The size of the figure is set by ``-fs width,heigh`` (in inches). The default resolution is 100 dots per inch, but this can be overridden by the ``-dpi`` flag.
 
-When -type text or -type csv is chosen, then -f will write the text to file. Any file extension can be used as the extension is not used to determine how to write the file.
+When ``-type text`` or ``-type csv`` is chosen, then ``-f`` will write the text to file. Any file extension can be used as the extension is not used to determine how to write the file.
 
 Fair comparison
 ---------------
