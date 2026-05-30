@@ -39,7 +39,7 @@ Specifying x-axis dimension
 
 Verif works with 3 dimensional data. One dimension relates to the **initialization time** of the forecasts. Forecasts can be initialized several times a day. The second dimension relates to the forecast **lead time**, that is how many hours into the future the forecast is valid for relative to the initialization time. Finally, the **location** dimension represents a set of locations in space. This can either be a set of point locations, or a 2D grid of locations serialized into a single dimension.
 
-Verif can aggregate the values across these other dimensions, such as:
+Use ``-x`` to specify which dimension to stratify the data for. Here are some examples:
 
 .. code-block:: bash
 
