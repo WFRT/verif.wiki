@@ -1,4 +1,4 @@
-Deterministic metrics compute scores based on the observation and (deterministic) forecast fields from the input files.
+Deterministic metrics compute scores based on the observation and deterministic forecast fields from the input files.
 
 Forecast biases
 ---------------
@@ -12,7 +12,7 @@ forecast minus the average observed:
 
 [[images/bias.png]]
 
-As is clear from this figure, IFS underestimates wind slightly. For variables such as wind speed and precipitation, multiplicative bias (-m mbias) is likely more meaningful:
+As is clear from this figure, IFS underestimates wind slightly. For variables such as wind speed and precipitation, multiplicative bias (``-m mbias``) is likely more meaningful:
 
 .. code-block:: bash
 
