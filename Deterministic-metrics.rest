@@ -51,7 +51,7 @@ The first one is shown here:
 Standard deviation of errors
 ---------
 
-``-m stderror`` computed the standard deviation of errors, and is identical to RMSE after the overall systematic bias is removed.
+``-m stderror`` computed the standard deviation of errors, and is identical to RMSE after the overall systematic bias is removed. Note that the systematic error is heavily dependent on the stratification dimension used (``-x``). For example, a forecasting system may have large varied systematic errors for each location, but these cancel out when s pres are stratified by lead time.
 
 .. code-block:: bash
 
