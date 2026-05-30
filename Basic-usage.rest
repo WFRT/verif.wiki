@@ -110,7 +110,7 @@ To see what is available in the files, run one or more of the following:
 Plotting on maps
 ----------------
 
-By default, Verif plots graphs, however you can use the -type options to plot data on a map or export to text. To plot the average observed values on a map use:
+By default, Verif plots graphs, however you can use the ``-type`` options to plot data on a map or export to text. To plot the average observed values on a map use:
 
 .. code-block:: bash
 
