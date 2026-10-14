@@ -44,6 +44,7 @@ NetCDF is an excellent file format for supporting multi-dimensional data, such a
       }
 
 Deterministic forecasts are provided in `fcst`. To provide probabilistic forecasts, there are three options:
+
 * As probabilities of exceeding a given threshold (e.g probability of no rain). This requires the `threshold`and the `cdf` variable to be defined.
 * As quantiles of the forecast distribution (e.g. 90th percentile). This requires the `quantile`dimension and the `x` variable to be defined.
 * As ensemble members. This requires the `ensemble_member` dimension and the `ensemble`variable to be defined.
