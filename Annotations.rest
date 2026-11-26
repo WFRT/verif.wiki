@@ -13,7 +13,7 @@ This labels each data point with the location id and its verification score. Thi
 location ids and then do a separate verification for that point.
 
 (From v1.3.0) To set what fields are shown in the map annotations, use ``-af`` followed by a comma-separated
-list of fields. Supported fields are value,lat,lon,elev. To only show the verification score and the station
+list of fields. Supported fields are value,lat,lon,elev,location. Location shows the station id. To only show the verification score and the station
 elevation, use this:
 
 .. code-block:: bash
